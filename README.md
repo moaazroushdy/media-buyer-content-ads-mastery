@@ -9,6 +9,13 @@ Built from the Qotp-Marketing reel thesis «من الصفر لأول عميل ف
 - `playbooks/PLAYBOOKS.md` — checklists & templates
 - `research/` — BOOKS_50, PEOPLE_50, VIDEOS_COURSES_50, REPOS_50 (essence-level, honest coverage)
 - `course/` — 8-part English explainer course: videos + scripts + thumbnails
+- `AUDIT_VS_COMPETITOR_AR.md` — honest coverage audit vs Abdulrahman Alaa MBP claims (before/after % by topic)
+- `modules/` — 12 deep modules: foundations, Meta, Google, TikTok, Snapchat, LinkedIn, campaign SOP, verticals, AI tools/prompts, community plan, updates changelog system, offer/refund positioning
+
+## Playlist (placeholder — not published yet)
+> YouTube playlist: `TBD — add playlist URL here after upload. Do not share a placeholder link as live.`
+>
+> Planned playlist order: Parts 1–8 (current explainer videos) → Modules 01–12 practical lessons (to be recorded; docs exist in `modules/`, videos do not yet — see audit for the honest gap).
 
 ## Course parts (English voiceover)
 1. From Zero to First Client — strategy before tactics
