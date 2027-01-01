@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Same budget, two machines. Ecommerce sells products to strangers at scale. Lead generation sells conversations that sales teams must close. Confuse the two scoreboards and you will optimize the wrong thing beautifully, all the way to zero.",
+    "arabic": "نفس الميزانية وماكينتين. التجارة الإلكترونية بتبيع منتجات لغرباء على مقاس كبير. وتوليد الليدز بيبيع محادثات فرق المبيعات لازم تقفلها. اخلط لوحتي النتائج وهتحسّن الحاجة الغلط بجمال لحد الصفر.",
+    "headline": "Ecommerce sells products",
+    "rehook": "WRONG SCOREBOARD = WRONG DECISIONS",
+    "kpi_label": "Machines",
+    "kpi": "2",
+    "template": "funnel",
+    "viz_items": [
+      "Ecommerce sells products",
+      "Lead gen sells conversations"
+    ],
+    "bubble": "two machines",
+    "en_words": 37,
+    "ar_words": 28,
+    "ratio": 0.757
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "In ecommerce the product page is the salesperson: offer, proof, delivery time, returns, payment options, all above the fold on mobile. Ads rent the visit. The page must close it, because no human will rescue a confused buyer.",
+    "arabic": "في التجارة الإلكترونية صفحة المنتج هي البائع: عرض ودليل ووقت تسليم ومرتجعات وخيارات دفع كلها فوق الطية على الموبايل. الإعلانات بتأجر الزيارة. الصفحة لازم تقفلها لأن مفيش إنسان هينقذ مشتري محتار.",
+    "headline": "Product page is the salesperson",
+    "rehook": "PAGE SELLS",
+    "kpi_label": "Page jobs",
+    "kpi": "5",
+    "template": "cards",
+    "viz_items": [
+      "Product page is the salesperson",
+      "Offer, proof, delivery, returns"
+    ],
+    "bubble": "page sells",
+    "en_words": 38,
+    "ar_words": 31,
+    "ratio": 0.816
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Catalog campaigns live or die on feed discipline: searchable titles, clean images, correct prices, real availability. A broken feed quietly taxes every platform at once. Fix the feed and Meta, Google, and TikTok all get smarter together.",
+    "arabic": "حملات الكتالوج بتعيش أو بتموت بانضباط الفيد: عناوين قابلة للبحث وصور نظيفة وأسعار صح وتوفر حقيقي. فيد مكسور بيفرض ضريبة صامتة على كل منصة مع بعض. صلّح الفيد وميتا وجوجل وتيك توك كلهم بيبقوا أذكى مع بعض.",
+    "headline": "Titles, images, price, availability",
+    "rehook": "FEED DISCIPLINE",
+    "kpi_label": "Feed fields",
+    "kpi": "4",
+    "template": "steps",
+    "viz_items": [
+      "Titles, images, price, availability",
+      "Feed quality is free performance"
+    ],
+    "bubble": "feed discipline",
+    "en_words": 37,
+    "ar_words": 37,
+    "ratio": 1.0
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Engineer average order value with bundles, thresholds, and free shipping lines. Raising A O V by twenty percent can turn losing campaigns profitable without touching the ad account. The cheapest C P A improvement often lives in the cart.",
+    "arabic": "هندس متوسط قيمة الطلب بحزم وعتبات وخطوط شحن مجاني. رفع المتوسط عشرين في المية يقدر يحول حملات خسرانة لرابحة من غير ما تلمس حساب الإعلانات. أرخص تحسين تكلفة استحواذ غالبا عايش في السلة.",
+    "headline": "Bundles raise order value",
+    "rehook": "RAISE AOV",
+    "kpi_label": "AOV lift",
+    "kpi": "20%",
+    "template": "gauge",
+    "viz_items": [
+      "Bundles raise order value",
+      "Thresholds lift basket size"
+    ],
+    "bubble": "raise AOV",
+    "en_words": 39,
+    "ar_words": 33,
+    "ratio": 0.846
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Lead gen anatomy: magnet, form, qualification questions, instant notification, speed to lead. Answering in five minutes versus five hours can multiply close rate. Media buying ends at the form. Revenue begins at the first reply.",
+    "arabic": "تشريح توليد الليدز: مغناطيس ونموذج وأسئلة تأهيل وتنبيه فوري وسرعة للّيد. الرد في خمس دقايق مقابل خمس ساعات يقدر يضاعف نسبة القفل. الميديا باينج بيخلص عند النموذج. والإيراد بيبدأ عند أول رد.",
+    "headline": "Magnet, form, qualification",
+    "rehook": "SPEED TO LEAD",
+    "kpi_label": "Reply window",
+    "kpi": "5 min",
+    "template": "vs",
+    "viz_items": [
+      "Magnet, form, qualification",
+      "Speed to lead decides close rate"
+    ],
+    "bubble": "speed to lead",
+    "en_words": 35,
+    "ar_words": 32,
+    "ratio": 0.914
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Cheap leads burn expensive sales time. Add qualification friction on purpose: budget, timeline, need. Fewer, better leads close at higher rates and keep sales teams believing in marketing. Optimize cost per qualified meeting, never cost per form.",
+    "arabic": "الليدز الرخيصة بتحرق وقت مبيعات غالي. ضيف احتكاك تأهيل بقصد: ميزانية وجدول زمني وحاجة. ليدز أقل وأحسن بتقفل بنسب أعلى وبتخلي فرق المبيعات مصدقة التسويق. حسّن تكلفة الاجتماع المؤهل وعمرك ما تحسّن تكلفة النموذج.",
+    "headline": "Cheap leads, expensive sales time",
+    "rehook": "QUALITY > COST",
+    "kpi_label": "Qualified",
+    "kpi": "30%",
+    "template": "bars",
+    "viz_items": [
+      "Cheap leads, expensive sales time",
+      "Qualify with friction on purpose"
+    ],
+    "bubble": "quality > cost",
+    "en_words": 37,
+    "ar_words": 34,
+    "ratio": 0.919
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Close the loop: send qualified, won, and revenue events from your C R M back to the platforms. You teach the algorithm what a real buyer looks like, not just a form filler. This single integration separates amateurs from operators.",
+    "arabic": "اقفل الحلقة: ابعت أحداث مؤهل وكسبان وإيراد من نظام عملائك رجوعا للمنصات. بتعلم الخوارزمية شكل المشتري الحقيقي مش مجرد معبئ نموذج. التكامل الواحد ده بيفرق الهواة عن المشغلين.",
+    "headline": "Send outcomes back to platforms",
+    "rehook": "CLOSE THE LOOP",
+    "kpi_label": "Events back",
+    "kpi": "3",
+    "template": "ladder",
+    "viz_items": [
+      "Send outcomes back to platforms",
+      "Teach algorithms what a buyer is"
+    ],
+    "bubble": "close the loop",
+    "en_words": 40,
+    "ar_words": 28,
+    "ratio": 0.7
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Pick by reality: product margin and operations for ecommerce, sales capacity and follow up for lead gen. Then set the scoreboard to match the machine. Right machine, right numbers, right decisions. That is applied media buying.",
+    "arabic": "اختار حسب الواقع: هامش منتج وعمليات للتجارة الإلكترونية وسعة مبيعات ومتابعة لتوليد الليدز. بعدين حط لوحة النتائج تطابق الماكينة. ماكينة صح وأرقام صح وقرارات صح. ده ميديا باينج تطبيقي.",
+    "headline": "Product margin or sales capacity?",
+    "rehook": "RIGHT SCOREBOARD",
+    "kpi_label": "Scoreboards",
+    "kpi": "2",
+    "template": "checklist",
+    "viz_items": [
+      "Product margin or sales capacity?",
+      "Scoreboard matches the machine"
+    ],
+    "bubble": "right scoreboard",
+    "en_words": 36,
+    "ar_words": 29,
+    "ratio": 0.806
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Pharma Supplements Compliant + Local Business.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: المكملات بامتثال والبيزنس المحلي.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 18",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 17,
+    "ar_words": 11,
+    "ratio": 0.647
+  }
+]
