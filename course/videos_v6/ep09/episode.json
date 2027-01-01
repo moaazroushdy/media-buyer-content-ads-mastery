@@ -1,0 +1,189 @@
+{
+  "episode": 9,
+  "part_label": "PART 09 / 21",
+  "title": "Marketing Foundations Deep",
+  "subtitle": "Strategy before a single ad dollar",
+  "stakes": "FOUNDATION BEFORE BUDGET",
+  "hook": "Spending on ads before foundations. Expensive lesson or smart shortcut?",
+  "summary_ar": "الجزء ده بيبني الأساس قبل أي إعلان: تقسيم السوق واستهدافه والتموضع، الـ4Ps والـ7Ps، رحلة العميل والقمع، البحث من كلام العملاء الحقيقي، بناء العرض بمعادلة القيمة، وحساب اقتصاديات الوحدة وسقف تكلفة الاستحواذ. القاعدة: الإعلان بيضخّم النظام الموجود، مش بيصلّح نظام ضعيف.",
+  "checklist": [
+    "STP written in one page",
+    "4Ps/7Ps audit done",
+    "Journey map with metric per stage",
+    "Voice-of-customer file from reviews/comments",
+    "CAC ceiling calculated from margin"
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "voice": "Laomedeia",
+      "english": "Welcome to part nine, marketing foundations, deep. Ads do not fix a weak business. They amplify whatever already exists. A clear offer, a real audience, and a working funnel turn spend into sales. Without them, ads only buy expensive lessons faster.",
+      "arabic": "أهلا بيك في الجزء التاسع أساسيات التسويق بعمق. الإعلانات مش بتصلح بيزنس ضعيف. بتكبر أي حاجة موجودة خلاص. عرض واضح وجمهور حقيقي وقمع شغال بيحولوا الصرف لمبيعات. من غيرهم الإعلانات بتشتري دروس غالية أسرع بس.",
+      "headline": "Ads amplify a system",
+      "rehook": "FOUNDATION BEFORE BUDGET",
+      "kpi_label": "System",
+      "kpi": "1",
+      "template": "funnel",
+      "viz_items": [
+        "Ads amplify a system",
+        "Weak system = expensive lessons"
+      ],
+      "bubble": "system first",
+      "en_words": 41,
+      "ar_words": 35,
+      "ratio": 0.854
+    },
+    {
+      "scene_id": "S02",
+      "voice": "Charon",
+      "english": "Start with S T P. Segment the market by need, behavior, and ability to pay. Target the segment you can win first. Then position: one sharp sentence that answers why you, why now, and why not the competitor next door.",
+      "arabic": "ابدأ بالتقسيم والاستهداف والتموضع. قسّم السوق حسب الحاجة والسلوك والقدرة على الدفع. استهدف الشريحة اللي تقدر تكسبها الأول. بعدين التموضع: جملة حادة واحدة بتجاوب ليه انت وليه دلوقتي وليه مش المنافس اللي جنبك.",
+      "headline": "Segment by need and ability to pay",
+      "rehook": "STP",
+      "kpi_label": "STP steps",
+      "kpi": "3",
+      "template": "cards",
+      "viz_items": [
+        "Segment by need and ability to pay",
+        "Position: why you, why now"
+      ],
+      "bubble": "STP",
+      "en_words": 40,
+      "ar_words": 33,
+      "ratio": 0.825
+    },
+    {
+      "scene_id": "S03",
+      "voice": "Laomedeia",
+      "english": "Audit the four Ps before any campaign. Product, price, place, and promotion must agree with each other. Services add people, process, and physical proof. If price says premium but the landing page looks cheap, the market believes the page.",
+      "arabic": "اعمل تدقيق للعناصر الأربعة قبل أي حملة. المنتج والسعر والمكان والترويج لازم يتفقوا مع بعض. الخدمات بتضيف الناس والعملية والدليل المادي. لو السعر بيقول بريميوم وصفحة الهبوط شكلها رخيص السوق بيصدق الصفحة.",
+      "headline": "Product, Price, Place, Promotion",
+      "rehook": "4PS / 7PS",
+      "kpi_label": "Ps audited",
+      "kpi": "7",
+      "template": "steps",
+      "viz_items": [
+        "Product, Price, Place, Promotion",
+        "Services add People, Process, Proof"
+      ],
+      "bubble": "4Ps / 7Ps",
+      "en_words": 39,
+      "ar_words": 32,
+      "ratio": 0.821
+    },
+    {
+      "scene_id": "S04",
+      "voice": "Charon",
+      "english": "Map the journey: awareness, consideration, conversion, retention, advocacy. Each stage needs a different message and a different metric. Most beginners spend everything on conversion and starve the stages that feed it. Retention is usually the cheapest growth you own.",
+      "arabic": "ارسم الرحلة: وعي واعتبار وتحويل واحتفاظ ومناصرة. كل مرحلة محتاجة رسالة مختلفة ومقياس مختلف. أغلب المبتدئين بيصرفوا كل حاجة على التحويل وبيجوّعوا المراحل اللي بتغذيه. الاحتفاظ غالبا أرخص نمو تملكه.",
+      "headline": "Awareness, consideration, conversion",
+      "rehook": "JOURNEY",
+      "kpi_label": "Journey stages",
+      "kpi": "5",
+      "template": "gauge",
+      "viz_items": [
+        "Awareness, consideration, conversion",
+        "Retention is the cheapest growth"
+      ],
+      "bubble": "journey",
+      "en_words": 39,
+      "ar_words": 30,
+      "ratio": 0.769
+    },
+    {
+      "scene_id": "S05",
+      "voice": "Laomedeia",
+      "english": "Research is free media buying. Read reviews, comments, competitor ads, and search suggestions. Steal the customer's exact words for your hooks. Voice of customer beats your opinion every time, because the market already wrote your best copy.",
+      "arabic": "البحث ميديا باينج مجاني. اقرأ التقييمات والتعليقات وإعلانات المنافسين واقتراحات البحث. اسرق كلمات العميل بالظبط لهوكاتك. صوت العميل بيكسب رأيك كل مرة لأن السوق كتب أحسن نسخة إعلانية ليك خلاص.",
+      "headline": "Reviews, comments, competitors, search",
+      "rehook": "RESEARCH",
+      "kpi_label": "Reviews read",
+      "kpi": "100",
+      "template": "vs",
+      "viz_items": [
+        "Reviews, comments, competitors, search",
+        "Voice of customer beats opinions"
+      ],
+      "bubble": "research",
+      "en_words": 37,
+      "ar_words": 30,
+      "ratio": 0.811
+    },
+    {
+      "scene_id": "S06",
+      "voice": "Charon",
+      "english": "Build the offer with the value equation: dream outcome times perceived likelihood, divided by time delay and effort. Then reverse the risk with a clear guarantee. A strong offer makes average ads work. A weak offer kills great ads.",
+      "arabic": "ابني العرض بمعادلة القيمة: النتيجة الحلم مضروبة في احتمال التصديق مقسومة على تأخير الوقت والمجهود. بعدين اقلب المخاطرة بضمان واضح. العرض القوي بيخلي إعلانات متوسطة تشتغل. والعرض الضعيف بيقتل إعلانات عظيمة.",
+      "headline": "Dream outcome, likelihood, speed, effort",
+      "rehook": "OFFER",
+      "kpi_label": "Value levers",
+      "kpi": "4",
+      "template": "bars",
+      "viz_items": [
+        "Dream outcome, likelihood, speed, effort",
+        "Guarantee reverses the risk"
+      ],
+      "bubble": "offer",
+      "en_words": 39,
+      "ar_words": 31,
+      "ratio": 0.795
+    },
+    {
+      "scene_id": "S07",
+      "voice": "Laomedeia",
+      "english": "Know your numbers before launch: average order value, margin, repeat rate, and the maximum cost per acquisition you can survive. That ceiling decides your bids, your budget, and how patient you can be while the algorithm learns.",
+      "arabic": "اعرف أرقامك قبل الإطلاق: متوسط قيمة الطلب والهامش ومعدل التكرار وأقصى تكلفة استحواذ تقدر تنجو بيها. السقف ده بيقرر عروضك وميزانيتك ومدى صبرك وانت الخوارزمية بتتعلم.",
+      "headline": "Know CAC ceiling before launch",
+      "rehook": "UNIT ECONOMICS",
+      "kpi_label": "CAC ceiling",
+      "kpi": "25$",
+      "template": "ladder",
+      "viz_items": [
+        "Know CAC ceiling before launch",
+        "Margin decides how aggressive you can be"
+      ],
+      "bubble": "unit economics",
+      "en_words": 37,
+      "ar_words": 26,
+      "ratio": 0.703
+    },
+    {
+      "scene_id": "S08",
+      "voice": "Charon",
+      "english": "Your foundation checklist: one segment, one promise, one funnel, one tracking setup, one number that defines success. Lock these five, and every platform in the next parts becomes a tool. Skip them, and every platform becomes a slot machine.",
+      "arabic": "قائمة الأساس بتاعتك: شريحة واحدة ووعد واحد وقمع واحد وإعداد تتبع واحد ورقم واحد بيعرّف النجاح. اقفل الخمسة دول وكل منصة في الأجزاء الجاية بتبقى أداة. تخطاهم وكل منصة بتبقى ماكينة قمار.",
+      "headline": "One segment, one promise, one funnel",
+      "rehook": "CHECKLIST",
+      "kpi_label": "Locks",
+      "kpi": "5",
+      "template": "checklist",
+      "viz_items": [
+        "One segment, one promise, one funnel",
+        "Then, and only then, buy traffic"
+      ],
+      "bubble": "checklist",
+      "en_words": 39,
+      "ar_words": 32,
+      "ratio": 0.821
+    },
+    {
+      "scene_id": "S09",
+      "voice": "Laomedeia",
+      "english": "Subscribe to the channel and turn on the bell. Next episode: Meta Ads 2026: Andromeda and Advantage+.",
+      "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: إعلانات ميتا ألفين ستة وعشرين.",
+      "headline": "اشتركوا في القناة",
+      "rehook": "NEXT: PART 10",
+      "kpi_label": "Subscribe",
+      "kpi": "▶",
+      "template": "cta",
+      "viz_items": [
+        "Subscribe",
+        "Turn on the bell"
+      ],
+      "bubble": "Subscribe!",
+      "en_words": 17,
+      "ar_words": 12,
+      "ratio": 0.706
+    }
+  ]
+}
