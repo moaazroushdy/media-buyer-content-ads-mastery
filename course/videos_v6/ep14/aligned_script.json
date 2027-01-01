@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Part fourteen: LinkedIn Ads for B two B. You are not buying cheap clicks, you are buying access to specific roles inside specific companies. A fifty dollar click is cheap if it puts you in front of the one person who signs.",
+    "arabic": "الجزء الرابع عشر إعلانات لينكدإن لبيزنس لبيزنس. انت مش بتشتري نقرات رخيصة انت بتشتري وصول لأدوار محددة جوه شركات محددة. نقرة بخمسين دولار رخيصة لو حطتك قدام الشخص الواحد اللي بيوقع.",
+    "headline": "Job title, seniority, company, industry",
+    "rehook": "ROLES, NOT CLICKS",
+    "kpi_label": "Click",
+    "kpi": "50$",
+    "template": "funnel",
+    "viz_items": [
+      "Job title, seniority, company, industry",
+      "Expensive clicks, valuable people"
+    ],
+    "bubble": "roles not clicks",
+    "en_words": 42,
+    "ar_words": 31,
+    "ratio": 0.738
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Formats that work: lead gen forms prefilled from profiles, document ads that deliver a report inside the feed, conversation ads for direct offers, and event ads for webinars. Match format to funnel stage, not to what the sales team asked for this week.",
+    "arabic": "صيغ بتشتغل: نماذج ليدز معبأة من البروفايلات وإعلانات مستندات بتسلم تقرير جوه الخلاصة وإعلانات محادثة لعروض مباشرة وإعلانات فعاليات لندوات. طابق الصيغة مع مرحلة القمع مش مع اللي فريق المبيعات طلبه الأسبوع ده.",
+    "headline": "Lead gen forms, document ads",
+    "rehook": "FORMATS",
+    "kpi_label": "Formats",
+    "kpi": "4",
+    "template": "cards",
+    "viz_items": [
+      "Lead gen forms, document ads",
+      "Conversation ads, event ads"
+    ],
+    "bubble": "formats",
+    "en_words": 43,
+    "ar_words": 33,
+    "ratio": 0.767
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Account based marketing segments let you upload target company lists and advertise only to people inside them. Layer role and seniority on top, so finance sees the R O I message and operations sees the workflow message. Same account, different doors.",
+    "arabic": "شرائح التسويق للحسابات بتخليك ترفع قوائم شركات مستهدفة وتعلن بس للناس جواها. حط دور وأقدمية فوقها عشان المالية تشوف رسالة العائد والعمليات تشوف رسالة سير العمل. نفس الحساب وأبواب مختلفة.",
+    "headline": "Upload target account lists",
+    "rehook": "ABM",
+    "kpi_label": "Accounts",
+    "kpi": "100",
+    "template": "steps",
+    "viz_items": [
+      "Upload target account lists",
+      "Segment by company, then role"
+    ],
+    "bubble": "ABM",
+    "en_words": 41,
+    "ar_words": 30,
+    "ratio": 0.732
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "LinkedIn C T V extends campaigns to connected television, reaching verified professional audiences on the big screen at home. Use it for brand and category creation around your account list, then retarget viewers with lead gen formats inside the feed.",
+    "arabic": "تلفزيون لينكدإن المتصل بيوسع الحملات لتلفزيون متصل وبيوصل لجماهير مهنية موثقة على الشاشة الكبيرة في البيت. استخدمه لخلق براند وفئة حوالين قائمة حساباتك وبعدين أعد استهداف المشاهدين بصيغ ليدز جوه الخلاصة.",
+    "headline": "Connected TV reaching professionals",
+    "rehook": "CTV",
+    "kpi_label": "CTV reach",
+    "kpi": "1000",
+    "template": "gauge",
+    "viz_items": [
+      "Connected TV reaching professionals",
+      "Big screen, verified audience"
+    ],
+    "bubble": "CTV",
+    "en_words": 40,
+    "ar_words": 31,
+    "ratio": 0.775
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "The Audience Network extends reach beyond LinkedIn, so monitor placement quality and exclude what does not fit. Retarget website visitors, video viewers, and document readers with proof: case studies, numbers, and customer names your buyer recognizes.",
+    "arabic": "شبكة الجمهور بتوسع الوصول برا لينكدإن فراقب جودة المواضع واستبعد اللي ما يناسبش. أعد استهداف زوار الموقع ومشاهدي الفيديو وقراء المستندات بدليل: دراسات حالة وأرقام وأسماء عملاء مشتريك يعرفها.",
+    "headline": "Extend beyond the feed carefully",
+    "rehook": "RETARGETING",
+    "kpi_label": "Retargeting",
+    "kpi": "3 pools",
+    "template": "vs",
+    "viz_items": [
+      "Extend beyond the feed carefully",
+      "Website, video, and list retargeting"
+    ],
+    "bubble": "retargeting",
+    "en_words": 36,
+    "ar_words": 29,
+    "ratio": 0.806
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Nobody wakes up wanting a sales call. Offer a benchmark report, an audit, a calculator, or a working session with real value. The first conversion buys permission for the second conversation. Make the asset genuinely useful and qualification gets easier.",
+    "arabic": "محدش بيصحى عايز مكالمة مبيعات. اعرض تقرير معايير أو تدقيق أو حاسبة أو جلسة عمل بقيمة حقيقية. أول تحويل بيشتري إذن للمحادثة التانية. خلي الأصل مفيد فعلا والتأهيل بيبقى أسهل.",
+    "headline": "Reports, audits, calculators, demos",
+    "rehook": "OFFER FIRST",
+    "kpi_label": "Offer value",
+    "kpi": "1 asset",
+    "template": "bars",
+    "viz_items": [
+      "Reports, audits, calculators, demos",
+      "Nobody wants a sales call first"
+    ],
+    "bubble": "offer first",
+    "en_words": 40,
+    "ar_words": 30,
+    "ratio": 0.75
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Measure beyond cost per lead. Track cost per qualified meeting, pipeline created, and revenue influenced, with C R M stages synced back. Cheap leads that sales rejects are the most expensive leads you can buy. Optimize for the meeting, not the form.",
+    "arabic": "قيس برا تكلفة الليد. تتبع تكلفة الاجتماع المؤهل وخط الأنابيب المخلوق والإيراد المتأثر بمراحل نظام عملاء متزامنة رجوعا. الليدز الرخيصة اللي المبيعات بترفضها أغلى ليدز تقدر تشتريها. حسّن للاجتماع مش للنموذج.",
+    "headline": "Cost per qualified meeting",
+    "rehook": "PIPELINE",
+    "kpi_label": "Meetings",
+    "kpi": "10",
+    "template": "ladder",
+    "viz_items": [
+      "Cost per qualified meeting",
+      "Pipeline and revenue attribution"
+    ],
+    "bubble": "pipeline",
+    "en_words": 42,
+    "ar_words": 31,
+    "ratio": 0.738
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "LinkedIn checklist: target account list uploaded, role based segments, proof assets ready, C T V for air cover, lead gen for capture, and C R M feedback closing the loop. Precision is the whole point of this platform. Use it.",
+    "arabic": "قائمة لينكدإن: قائمة حسابات مستهدفة مرفوعة وشرائح حسب الدور وأصول دليل جاهزة وتلفزيون متصل لغطاء جوي وليدز للاصطياد وتغذية نظام عملاء بتقفل الحلقة. الدقة هي نقطة المنصة كلها. استخدمها.",
+    "headline": "Account list, role segments",
+    "rehook": "CHECKLIST",
+    "kpi_label": "Checks",
+    "kpi": "5",
+    "template": "checklist",
+    "viz_items": [
+      "Account list, role segments",
+      "Proof assets, CRM feedback loop"
+    ],
+    "bubble": "checklist",
+    "en_words": 40,
+    "ar_words": 29,
+    "ratio": 0.725
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Campaign Build SOP.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: إجراء بناء الحملة.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 15",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 14,
+    "ar_words": 10,
+    "ratio": 0.714
+  }
+]
