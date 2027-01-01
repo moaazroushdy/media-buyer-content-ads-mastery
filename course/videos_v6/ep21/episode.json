@@ -1,0 +1,189 @@
+{
+  "episode": 21,
+  "part_label": "PART 21 / 21",
+  "title": "BONUS: Retention Marketing + Best Sources",
+  "subtitle": "Sell to existing data: flows, popups, RPR and CLV",
+  "stakes": "SELL TO EXISTING DATA FIRST",
+  "hook": "Growth is not only new customers. Who already trusts you?",
+  "summary_ar": "حلقة بونس الاحتفاظ بالعملاء من ريل Yozo: النمو مش عملاء جداد بس، بيع لبياناتك الحالية. جدار شعارات كدليل اجتماعي مع تنبيه إن العلاقات غير موثقة، ومنصة واحدة لرسائل SMS وواتساب وإيميل، تدفقات ترحيب وسلة متروكة وما بعد الشراء، التقاط نية وتقييمات، ووكيل محادثة ذكي بحراس واضحة. القياس بمعدل إعادة الشراء وقيمة العميل مدى الحياة، والتعلم من مصادر رسمية زي Klaviyo Academy.",
+  "checklist": [
+    "Retention audit: RPR and CLV baselined",
+    "Core 5 flows live (welcome/abandon/post-purchase/replenish/win-back)",
+    "Popup intent + review requests running",
+    "Agentic chat guardrails + human handoff",
+    "Logo-wall claims labelled unverified"
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "voice": "Laomedeia",
+      "english": "Growth is not only new customers. Who already trusts you? A forty six second Yozo reel opens with a logo wall: O R, Elsewedy, Converse, SEKEM. Social proof first, argument second. Identity caveat: brands as shown in the reel, relationships unverified independently.",
+      "arabic": "النمو مش عملاء جدد بس. مين بيثق فيك خلاص؟ ريل يوزو ستة وأربعين ثانية بيفتح بجدار شعارات: أو آر والسويدي وكونفيرس وسيكم. دليل اجتماعي الأول وحجة التاني. تنبيه هوية: براندات زي ما باينة في الريل والعلاقات غير متأكد منها مستقلا.",
+      "headline": "46-second retention pitch",
+      "rehook": "SELL TO EXISTING DATA FIRST",
+      "kpi_label": "Reel length",
+      "kpi": "46s",
+      "template": "funnel",
+      "viz_items": [
+        "46-second retention pitch",
+        "Brand wall as social proof"
+      ],
+      "bubble": "logo wall proof",
+      "en_words": 42,
+      "ar_words": 40,
+      "ratio": 0.952
+    },
+    {
+      "scene_id": "S02",
+      "voice": "Charon",
+      "english": "The core argument: sell to existing data. Your customer list, phone numbers, emails, and purchase history are an asset you already paid to build. Repeat buyers convert faster, complain less, and cost a fraction of cold acquisition.",
+      "arabic": "الحجة الأساسية: بيع للبيانات الموجودة. قائمة عملائك وأرقام موبايلاتهم وإيميلاتهم وتاريخ شرائهم أصل دفعت تمن بنائه خلاص. المشترين المتكررين بيتحولوا أسرع وبيشتكوا أقل وبيكلفوا جزء من الاستحواذ البارد.",
+      "headline": "Your customer list is an asset",
+      "rehook": "EXISTING DATA",
+      "kpi_label": "Repeat cost",
+      "kpi": "20%",
+      "template": "cards",
+      "viz_items": [
+        "Your customer list is an asset",
+        "Repeat buyers cost less"
+      ],
+      "bubble": "existing data",
+      "en_words": 37,
+      "ar_words": 28,
+      "ratio": 0.757
+    },
+    {
+      "scene_id": "S03",
+      "voice": "Laomedeia",
+      "english": "The pitch is all in one: S M S, WhatsApp, and email flows in a single platform at one price, instead of five disconnected tools. Consolidation matters because fragmented data means fragmented customer experience and blind spots everywhere.",
+      "arabic": "العرض الكل في واحد: تدفقات رسائل وواتساب وإيميل في منصة واحدة بسعر واحد بدل خمس أدوات منفصلة. التجميع مهم لأن بيانات مجزأة يعني تجربة عميل مجزأة ونقط عمياء في كل مكان.",
+      "headline": "SMS, WhatsApp, email flows",
+      "rehook": "ALL-IN-ONE",
+      "kpi_label": "Channels",
+      "kpi": "3",
+      "template": "steps",
+      "viz_items": [
+        "SMS, WhatsApp, email flows",
+        "One platform, one price"
+      ],
+      "bubble": "all-in-one",
+      "en_words": 38,
+      "ar_words": 31,
+      "ratio": 0.816
+    },
+    {
+      "scene_id": "S04",
+      "voice": "Charon",
+      "english": "Flows that print repeat sales: welcome series, browse and cart abandonment, post purchase education, replenishment reminders, and win back campaigns. Set them once, improve monthly. Automation sends while you sleep, relevance decides whether anyone cares.",
+      "arabic": "تدفقات بتطبع مبيعات متكررة: سلسلة ترحيب وهجر تصفح وسلة وتعليم بعد الشراء وتذكيرات إعادة تعبئة وحملات استرجاع. حطها مرة وحسّن شهريا. الأتمتة بتبعت وانت نايم والصلة بتقرر حد هيهتم ولا لأ.",
+      "headline": "Welcome, abandon, post-purchase",
+      "rehook": "FLOWS PRINT",
+      "kpi_label": "Core flows",
+      "kpi": "5",
+      "template": "gauge",
+      "viz_items": [
+        "Welcome, abandon, post-purchase",
+        "Win-back and replenishment"
+      ],
+      "bubble": "flows print",
+      "en_words": 35,
+      "ar_words": 31,
+      "ratio": 0.886
+    },
+    {
+      "scene_id": "S05",
+      "voice": "Laomedeia",
+      "english": "Popup intent capture turns leaving visitors into subscribers with a real value exchange, not a desperate discount. Reviews then build the next sale: request them after delivery, display them at decision points, answer every negative one publicly.",
+      "arabic": "اصطياد نية النافذة المنبثقة بيحول زوار ماشيين لمشتركين بتبادل قيمة حقيقي مش خصم يائس. التقييمات بعدين بتبني البيع الجاي: اطلبها بعد التسليم واعرضها عند نقط القرار ورد على كل سلبية علنا.",
+      "headline": "Capture intent before exit",
+      "rehook": "CAPTURE + REVIEWS",
+      "kpi_label": "Capture rate",
+      "kpi": "8%",
+      "template": "vs",
+      "viz_items": [
+        "Capture intent before exit",
+        "Reviews build the next sale"
+      ],
+      "bubble": "capture + reviews",
+      "en_words": 37,
+      "ar_words": 31,
+      "ratio": 0.838
+    },
+    {
+      "scene_id": "S06",
+      "voice": "Charon",
+      "english": "The newest layer is an agentic chat sales agent: it answers product questions, recommends, recovers carts, and hands hard cases to humans. Guardrails decide success: accurate stock, honest prices, clear escalation. A lying agent burns trust fast.",
+      "arabic": "أحدث طبقة وكيل مبيعات شات ذكي: بيجاوب أسئلة منتج وبيوصي وبيسترجع سلال وبيسلم الحالات الصعبة لبشر. الحواجز بتقرر النجاح: مخزون دقيق وأسعار صادقة وتصعيد واضح. وكيل بيكذب بيحرق الثقة بسرعة.",
+      "headline": "AI agent answers and sells",
+      "rehook": "SALES AGENT",
+      "kpi_label": "Reply time",
+      "kpi": "5s",
+      "template": "bars",
+      "viz_items": [
+        "AI agent answers and sells",
+        "Human handoff for hard cases"
+      ],
+      "bubble": "sales agent",
+      "en_words": 37,
+      "ar_words": 30,
+      "ratio": 0.811
+    },
+    {
+      "scene_id": "S07",
+      "voice": "Laomedeia",
+      "english": "Measure retention with two numbers: Repeat Purchase Rate, how many buyers come back, and Customer Lifetime Value, what a customer is worth over time. Testimonial claims in reels are hypotheses. Your R P R and C L V are facts.",
+      "arabic": "قيس الاحتفاظ برقمين: معدل الشراء المتكرر كام مشتري بيرجع وقيمة عمر العميل العميل يساوي كام عبر الوقت. ادعاءات شهادات في ريلز فرضيات. معدل تكرارك وقيمة عمرك حقائق.",
+      "headline": "Repeat Purchase Rate",
+      "rehook": "RPR + CLV",
+      "kpi_label": "RPR target",
+      "kpi": "30%",
+      "template": "ladder",
+      "viz_items": [
+        "Repeat Purchase Rate",
+        "Customer Lifetime Value"
+      ],
+      "bubble": "RPR + CLV",
+      "en_words": 40,
+      "ar_words": 27,
+      "ratio": 0.675
+    },
+    {
+      "scene_id": "S08",
+      "voice": "Charon",
+      "english": "Learn from the best sources: Klaviyo Academy and official retention playbooks first, then our fifty people and fifty courses map. And steal the reel's closing lesson: one clear call to action, book a demo. Retention audit this week. That is the bonus.",
+      "arabic": "اتعلم من أحسن المصادر: أكاديمية كلافيو وأدلة احتفاظ رسمية الأول وبعدين خريطة خمسين شخص وخمسين كورس بتاعتنا. واسرق درس ختام الريل: دعوة إجراء واحدة واضحة احجز عرض. تدقيق احتفاظ الأسبوع ده. ده البونص.",
+      "headline": "Klaviyo Academy, official first",
+      "rehook": "BOOK THE DEMO",
+      "kpi_label": "Sources mapped",
+      "kpi": "50",
+      "template": "checklist",
+      "viz_items": [
+        "Klaviyo Academy, official first",
+        "One clear CTA: book a demo"
+      ],
+      "bubble": "book the demo",
+      "en_words": 42,
+      "ar_words": 33,
+      "ratio": 0.786
+    },
+    {
+      "scene_id": "S09",
+      "voice": "Laomedeia",
+      "english": "Subscribe to the channel and turn on the bell. The full course playlist is ready. Start again from part one and build.",
+      "arabic": "اشتركوا في القناة وفعلوا الجرس. بلاي ليست الكورس الكاملة جاهزة. ابدأوا من الجزء الأول تاني وابنوا.",
+      "headline": "اشتركوا في القناة",
+      "rehook": "FULL PLAYLIST READY",
+      "kpi_label": "Subscribe",
+      "kpi": "▶",
+      "template": "cta",
+      "viz_items": [
+        "Subscribe",
+        "Turn on the bell"
+      ],
+      "bubble": "Subscribe!",
+      "en_words": 22,
+      "ar_words": 16,
+      "ratio": 0.727
+    }
+  ]
+}
