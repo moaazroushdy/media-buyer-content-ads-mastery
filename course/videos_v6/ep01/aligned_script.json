@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "No client, no portfolio, no budget. How do you start? Look at this promise: finish the course, and if you do not get your first client, take your money back. That is not a feature list. That is risk reversal, and it sells.",
+    "arabic": "لا عميل ولا أعمال سابقة ولا ميزانية. تبدأ إزاي؟ بص على الوعد ده: خلّص الكورس ولو ما جبتش أول عميل خد فلوسك. دي مش قائمة مميزات. ده قلب للمخاطرة وهو اللي بيبيع.",
+    "headline": "Risk reversal beats features",
+    "rehook": "FIRST CLIENT OR MONEY BACK?",
+    "kpi_label": "Guarantee",
+    "kpi": "100%",
+    "template": "funnel",
+    "viz_items": [
+      "Risk reversal beats features",
+      "Guarantee = confidence signal"
+    ],
+    "bubble": "risk reversal",
+    "en_words": 43,
+    "ar_words": 32,
+    "ratio": 0.744
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Buttons in Ads Manager are easy to copy. Tutorials are free everywhere. What clients actually pay for is judgment: which lever, in which order, for this business, right now. That judgment is the product you are building in this course.",
+    "arabic": "أزرار مدير الإعلانات سهلة تتقلد والدروس مجانية في كل مكان. اللي العميل بيدفع تمنه فعلا هو الحكم الصح: أنهي رافعة وبأنهي ترتيب للبيزنس ده دلوقتي. الحكم ده هو المنتج اللي بتبنيه في الكورس ده.",
+    "headline": "Buttons are free to copy",
+    "rehook": "JUDGMENT PAYS",
+    "kpi_label": "Tutorials",
+    "kpi": "0$",
+    "template": "cards",
+    "viz_items": [
+      "Buttons are free to copy",
+      "Judgment is what clients pay for"
+    ],
+    "bubble": "judgment pays",
+    "en_words": 40,
+    "ar_words": 34,
+    "ratio": 0.85
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Heavyweight media buyers build a map before they spend a pound. Market, offer, funnel, creative, numbers. Strategy is the map, tactics are the footsteps. Without the map, every campaign is a guess wearing a dashboard costume.",
+    "arabic": "الميديا باير التقيل بيبني خريطة قبل ما يصرف جنيه. سوق وعرض وقمع وكريتيف وأرقام. الاستراتيجية هي الخريطة والتكتيك هو الخطوات. من غير خريطة كل حملة تخمين لابس بدلة داشبورد.",
+    "headline": "Market, offer, funnel, creative",
+    "rehook": "MAP FIRST",
+    "kpi_label": "Map steps",
+    "kpi": "5",
+    "template": "steps",
+    "viz_items": [
+      "Market, offer, funnel, creative",
+      "Numbers decide the sequence"
+    ],
+    "bubble": "map first",
+    "en_words": 36,
+    "ar_words": 29,
+    "ratio": 0.806
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Every client is a different situation. A new brand needs proof and first sales. A scaling brand needs creative volume and retention. Same tools, completely different sequence. Copying another brand's campaign without its context is how budgets die quietly.",
+    "arabic": "كل عميل له وضعه المختلف. البراند الجديد محتاج إثبات وأول مبيعات. والبراند اللي بيكبر محتاج كريتيف كتير واحتفاظ بالعملاء. نفس الأدوات وترتيب مختلف تماما. تقليد حملة براند تاني من غير سياقها هو اللي بيموّت الميزانية في صمت.",
+    "headline": "New brand: proof and first sales",
+    "rehook": "CONTEXT WINS",
+    "kpi_label": "Sequences",
+    "kpi": "2",
+    "template": "gauge",
+    "viz_items": [
+      "New brand: proof and first sales",
+      "Scaling brand: creative volume"
+    ],
+    "bubble": "context wins",
+    "en_words": 39,
+    "ar_words": 37,
+    "ratio": 0.949
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Here is the starter move. Pick one niche. Audit ten businesses for free. Show each owner one leak and one fix, with numbers. Specific insight opens doors that generic pitching never will, because you already did the thinking for them.",
+    "arabic": "دي حركة البداية. اختار نيش واحد. اعمل تدقيق مجاني لعشرة بيزنس. ورّي كل مالك تسريب واحد وحل واحد بالأرقام. البصيرة المحددة بتفتح أبواب العرض العام عمره ما هيفتحها لأنك فكرت مكانهم خلاص.",
+    "headline": "Find one leak, show one fix",
+    "rehook": "AUDIT 10 FREE",
+    "kpi_label": "Free audits",
+    "kpi": "10",
+    "template": "vs",
+    "viz_items": [
+      "Find one leak, show one fix",
+      "Specific beats generic pitching"
+    ],
+    "bubble": "audit 10 free",
+    "en_words": 40,
+    "ar_words": 32,
+    "ratio": 0.8
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Then sell a paid test with a clear budget cap and one success metric agreed in writing. A small yes is easy to give and easy to deliver. Prove value on the test, and the retainer conversation becomes a formality, not a fight.",
+    "arabic": "بعدين بيع اختبار مدفوع بسقف ميزانية واضح ومقياس نجاح واحد متفق عليه كتابة. الموافقة الصغيرة سهلة تتقال وسهلة تتنفذ. اثبت القيمة في الاختبار وكلام التعاقد الشهري بيبقى إجراء شكلي مش خناقة.",
+    "headline": "Clear cap, clear success metric",
+    "rehook": "PAID TEST",
+    "kpi_label": "Test cap",
+    "kpi": "500 EGP",
+    "template": "bars",
+    "viz_items": [
+      "Clear cap, clear success metric",
+      "Small yes before big yes"
+    ],
+    "bubble": "paid test",
+    "en_words": 43,
+    "ar_words": 31,
+    "ratio": 0.721
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Report in plain language: what happened, what it means, what you will test next. Clients renew clarity, not screenshots. The media buyer who explains numbers simply becomes the advisor the owner calls before every big decision.",
+    "arabic": "اشرح بلغة بسيطة: حصل إيه ومعناه إيه وهتختبر إيه بعد كده. العملاء بيجددوا عشان الوضوح مش عشان لقطات الشاشة. الميديا باير اللي بيشرح الأرقام ببساطة بيبقى المستشار اللي المالك بيكلمه قبل كل قرار كبير.",
+    "headline": "What happened, what it means",
+    "rehook": "PLAIN REPORTS",
+    "kpi_label": "Report lines",
+    "kpi": "3",
+    "template": "ladder",
+    "viz_items": [
+      "What happened, what it means",
+      "What you test next"
+    ],
+    "bubble": "plain reports",
+    "en_words": 36,
+    "ar_words": 34,
+    "ratio": 0.944
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "That is how zero becomes one: niche, audit, paid test, proof, clear report. Then referrals compound, prices rise, and you choose clients instead of chasing them. Next part, we study the business before touching a single ad.",
+    "arabic": "كده الصفر بيبقى واحد: نيش وتدقيق واختبار مدفوع وإثبات وتقرير واضح. بعدين الإحالات بتتراكم والأسعار بتعلى وانت بتختار العملاء بدل ما تجري وراهم. الجزء الجاي هندرس البيزنس قبل ما نلمس أي إعلان.",
+    "headline": "Niche, audit, test, proof",
+    "rehook": "ZERO TO ONE",
+    "kpi_label": "Clients",
+    "kpi": "1+",
+    "template": "checklist",
+    "viz_items": [
+      "Niche, audit, test, proof",
+      "Then referrals compound"
+    ],
+    "bubble": "zero to one",
+    "en_words": 37,
+    "ar_words": 32,
+    "ratio": 0.865
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Study the Business First.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: هندرس البيزنس قبل الإعلان.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 02",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 15,
+    "ar_words": 11,
+    "ratio": 0.733
+  }
+]
