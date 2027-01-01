@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Ninety days from now: operator or still guessing? Operators watch seven numbers weekly: spend, C P A, R O A S, conversion rate, average order, repeat rate, and contribution. Each number has a decision attached before the meeting starts.",
+    "arabic": "بعد تسعين يوم: مشغل ولا لسه بتخمن؟ المشغلين بيراقبوا سبعة أرقام أسبوعيا: الصرف وتكلفة الاستحواذ والعائد على الصرف ونسبة التحويل ومتوسط الطلب ومعدل التكرار والمساهمة. كل رقم مربوط بقرار قبل ما الاجتماع يبدأ.",
+    "headline": "Spend, CPA, ROAS, conversion",
+    "rehook": "SYSTEM BEATS TALENT",
+    "kpi_label": "Numbers",
+    "kpi": "7",
+    "template": "funnel",
+    "viz_items": [
+      "Spend, CPA, ROAS, conversion",
+      "Order value, repeat, contribution"
+    ],
+    "bubble": "7 numbers",
+    "en_words": 39,
+    "ar_words": 33,
+    "ratio": 0.846
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Report what happened, what it means, and what you will test next. Clients renew clarity, not screenshots. The report is where your judgment becomes visible, and visible judgment is what justifies premium fees month after month.",
+    "arabic": "اشرح حصل إيه ومعناه إيه وهتختبر إيه بعد كده. العملاء بيجددوا عشان الوضوح مش لقطات الشاشة. التقرير هو مكان ما حكمك بيبقى باين والحكم الباين هو اللي بيبرر أتعاب عالية شهر بعد شهر.",
+    "headline": "Happened, means, next test",
+    "rehook": "CLARITY RENEWS",
+    "kpi_label": "Report parts",
+    "kpi": "3",
+    "template": "cards",
+    "viz_items": [
+      "Happened, means, next test",
+      "Clarity renews contracts"
+    ],
+    "bubble": "clarity renews",
+    "en_words": 36,
+    "ar_words": 33,
+    "ratio": 0.917
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Charge for outcome and responsibility: setup, management, creative strategy, and performance bonus where measurable. Cheap media buyers get blamed for everything and trusted with nothing. Pricing is positioning, and positioning decides which clients you attract.",
+    "arabic": "احسب تمن النتيجة والمسؤولية: إعداد وإدارة واستراتيجية كريتيف ومكافأة أداء لما تتقاس. الميديا باير الرخيص بيتلوم على كل حاجة ومش بيتوثق فيه في حاجة. التسعير تموضع والتموضع بيقرر أنهي عملاء هتجذب.",
+    "headline": "Setup, management, creative strategy",
+    "rehook": "PRICE = POSITION",
+    "kpi_label": "Fee parts",
+    "kpi": "4",
+    "template": "steps",
+    "viz_items": [
+      "Setup, management, creative strategy",
+      "Performance bonus where measurable"
+    ],
+    "bubble": "price = position",
+    "en_words": 35,
+    "ar_words": 31,
+    "ratio": 0.886
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Days one to thirty: learn and audit. Study businesses, build maps, master one platform deeply instead of five shallowly. Depth creates the judgment clients pay for. Shallow breadth creates confident guessing with better vocabulary.",
+    "arabic": "من يوم واحد لتلاتين: اتعلم واعمل تدقيق. ادرس بيزنس وابني خرائط واتقن منصة واحدة بعمق بدل خمسة بسطحية. العمق بيخلق الحكم اللي العملاء بيدفعوا تمنه. والعرض السطحي بيخلق تخمين واثق بمفردات أحلى.",
+    "headline": "Audit businesses, build the map",
+    "rehook": "LEARN DEEP",
+    "kpi_label": "Days",
+    "kpi": "30",
+    "template": "gauge",
+    "viz_items": [
+      "Audit businesses, build the map",
+      "Master one platform deeply"
+    ],
+    "bubble": "learn deep",
+    "en_words": 34,
+    "ar_words": 32,
+    "ratio": 0.941
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Days thirty one to sixty: paid tests and proof. Document everything as a case study while you work: starting point, decisions, numbers, lessons. Proof you can show beats promises you can say, in every sales conversation forever.",
+    "arabic": "من يوم واحد وتلاتين لستين: اختبارات مدفوعة وإثبات. وثّق كل حاجة كدراسة حالة وانت شغال: نقطة البداية والقرارات والأرقام والدروس. الإثبات اللي تقدر توريه بيكسب الوعود اللي تقدر تقولها في كل محادثة بيع للأبد.",
+    "headline": "Paid tests, documented proof",
+    "rehook": "PROVE IT",
+    "kpi_label": "Tests",
+    "kpi": "5",
+    "template": "vs",
+    "viz_items": [
+      "Paid tests, documented proof",
+      "Case study while you work"
+    ],
+    "bubble": "prove it",
+    "en_words": 37,
+    "ar_words": 34,
+    "ratio": 0.919
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Days sixty one to ninety: case study published, referrals requested, prices raised, delivery systemized with S O Ps. You stop selling hours and start selling a system with evidence. That shift is where income and freedom both change.",
+    "arabic": "من يوم واحد وستين لتسعين: دراسة حالة منشورة وإحالات مطلوبة وأسعار مرفوعة وتسليم منظم بإجراءات مكتوبة. بتبطل تبيع ساعات وبتبدأ تبيع نظام بدليل. التحول ده هو مكان ما الدخل والحرية بيتغيروا مع بعض.",
+    "headline": "Referrals, raise prices, choose",
+    "rehook": "RAISE PRICES",
+    "kpi_label": "Price raise",
+    "kpi": "30%",
+    "template": "bars",
+    "viz_items": [
+      "Referrals, raise prices, choose",
+      "Systemize delivery with SOPs"
+    ],
+    "bubble": "raise prices",
+    "en_words": 38,
+    "ar_words": 33,
+    "ratio": 0.868
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Operator habits are boring and undefeated: log decisions, review weekly, change one lever, measure, record. Talent starts campaigns. Systems compound them. Your future self is built from the logs you write when nobody is watching.",
+    "arabic": "عادات المشغل مملة وما بتتغلبش: سجل القرارات وراجع أسبوعيا وغيّر رافعة واحدة وقيس وسجل. الموهبة بتبدأ الحملات. والأنظمة بتضاعفها. نفسك في المستقبل بتتبني من السجلات اللي بتكتبها ومحدش بيراقب.",
+    "headline": "Log decisions, review weekly",
+    "rehook": "BORING WINS",
+    "kpi_label": "Habits",
+    "kpi": "5",
+    "template": "ladder",
+    "viz_items": [
+      "Log decisions, review weekly",
+      "One lever, measured, recorded"
+    ],
+    "bubble": "boring wins",
+    "en_words": 35,
+    "ar_words": 29,
+    "ratio": 0.829
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Final rule of the foundation: study business, study marketing, then media buying becomes a weapon instead of a gamble. Build the map, earn the client, scale the brand. Next, we go deep into foundations and every platform, one by one.",
+    "arabic": "القاعدة الأخيرة في الأساس: ادرس البيزنس وادرس التسويق وبعدين الميديا باينج بيبقى سلاح بدل مقامرة. ابني الخريطة واكسب العميل وكبّر البراند. بعد كده هنغوص في الأساسيات وكل منصة واحدة واحدة.",
+    "headline": "Business, marketing, then media",
+    "rehook": "FINAL RULE",
+    "kpi_label": "Order",
+    "kpi": "3 steps",
+    "template": "checklist",
+    "viz_items": [
+      "Business, marketing, then media",
+      "Build the map, earn the client"
+    ],
+    "bubble": "final rule",
+    "en_words": 40,
+    "ar_words": 30,
+    "ratio": 0.75
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Marketing Foundations Deep.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: أساسيات التسويق بعمق.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 09",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 14,
+    "ar_words": 10,
+    "ratio": 0.714
+  }
+]
