@@ -1,0 +1,188 @@
+{
+  "episode": 4,
+  "part_label": "PART 04 / 21",
+  "title": "Meta and TikTok Media Buying",
+  "subtitle": "Campaign architecture that scales",
+  "stakes": "STRUCTURE DECIDES SCALE",
+  "hook": "Two platforms, one budget. Where does the money work harder?",
+  "summary_ar": "هيكل بسيط وهدف واحد وميزانية تخرج من التعلم، اختبار متغير واحد وقتل بعتبات صرف، وكريتيف بيحسم في أول ثانيتين. ميتا للعمق وإعادة الاستهداف وتيك توك للاكتشاف، والتكبير بخطوات محسوبة. الاحتفاظ بالعميل أرخص ميديا هتشتريها.",
+  "checklist": [
+    "Simple consolidated structure",
+    "Testing matrix with kill thresholds",
+    "Native creative per platform",
+    "Weekly test/kill/scale rhythm"
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "voice": "Laomedeia",
+      "english": "Two platforms, one budget. Where does the money work harder? Start simple: one objective, clean naming, enough budget per ad set to exit learning, creative separated by angle. Complexity is not sophistication. It is usually fear with extra steps.",
+      "arabic": "منصتين وميزانية واحدة. الفلوس بتشتغل أقوى فين؟ ابدأ بسيط: هدف واحد وتسمية نظيفة وميزانية كفاية لكل مجموعة إعلانية عشان تخرج من التعلم وكريتيف منفصل حسب الزاوية. التعقيد مش احتراف. غالبا خوف بخطوات زيادة.",
+      "headline": "One objective per campaign",
+      "rehook": "STRUCTURE DECIDES SCALE",
+      "kpi_label": "Objectives",
+      "kpi": "1",
+      "template": "funnel",
+      "viz_items": [
+        "One objective per campaign",
+        "Budget enough to exit learning"
+      ],
+      "bubble": "simple structure",
+      "en_words": 39,
+      "ar_words": 33,
+      "ratio": 0.846
+    },
+    {
+      "scene_id": "S02",
+      "voice": "Charon",
+      "english": "Test one variable at a time: hook, angle, format, offer, audience. Kill by spend thresholds agreed before launch, not by feelings at midnight. Keep winners, iterate their children, and log every result so learning compounds across campaigns.",
+      "arabic": "اختبر متغير واحد كل مرة: هوك وزاوية وصيغة وعرض وجمهور. اقتل بعتبات صرف متفق عليها قبل الإطلاق مش بالمشاعر نص الليل. خلي الفائزين وطوّر أولادهم وسجل كل نتيجة عشان التعلم يتراكم عبر الحملات.",
+      "headline": "One variable at a time",
+      "rehook": "ONE VARIABLE",
+      "kpi_label": "Variables",
+      "kpi": "5",
+      "template": "cards",
+      "viz_items": [
+        "One variable at a time",
+        "Hook, angle, format, offer"
+      ],
+      "bubble": "one variable",
+      "en_words": 37,
+      "ar_words": 33,
+      "ratio": 0.892
+    },
+    {
+      "scene_id": "S03",
+      "voice": "Laomedeia",
+      "english": "The first two seconds decide everything. Show the problem, the product in use, proof, and a reason to stay. Native, specific, and human beats polished and generic on both Meta and TikTok, because the algorithm follows human attention.",
+      "arabic": "أول ثانيتين بيقرروا كل حاجة. ورّي المشكلة والمنتج وهو شغال والدليل وسبب للبقاء. الطبيعي والمحدد والإنساني بيكسب المصقول والعام على ميتا وتيك توك لأن الخوارزمية بتتبع انتباه الإنسان.",
+      "headline": "First two seconds decide",
+      "rehook": "2 SECONDS",
+      "kpi_label": "Hook window",
+      "kpi": "2s",
+      "template": "steps",
+      "viz_items": [
+        "First two seconds decide",
+        "Problem, product, proof, reason"
+      ],
+      "bubble": "2 seconds",
+      "en_words": 38,
+      "ar_words": 28,
+      "ratio": 0.737
+    },
+    {
+      "scene_id": "S04",
+      "voice": "Charon",
+      "english": "Give each platform a job. Meta brings catalog depth, retargeting, and broad Advantage plus scale. TikTok brings discovery, native creators, and shop commerce. Same offer, different native language. Copy pasting creative between them wastes both.",
+      "arabic": "ادي كل منصة وظيفة. ميتا بتجيب عمق الكتالوج وإعادة الاستهداف والنمو الواسع. وتيك توك بيجيب الاكتشاف وصناع محتوى طبيعيين وتجارة المتجر. نفس العرض بلغة طبيعية مختلفة. نسخ الكريتيف بينهم بيضيع الاتنين.",
+      "headline": "Meta: intent + retargeting depth",
+      "rehook": "EACH HAS A JOB",
+      "kpi_label": "Platforms",
+      "kpi": "2",
+      "template": "gauge",
+      "viz_items": [
+        "Meta: intent + retargeting depth",
+        "TikTok: discovery + native proof"
+      ],
+      "bubble": "each has a job",
+      "en_words": 35,
+      "ar_words": 31,
+      "ratio": 0.886
+    },
+    {
+      "scene_id": "S05",
+      "voice": "Laomedeia",
+      "english": "Scale winners horizontally with new creatives and angles, vertically with measured budget steps. Watch frequency, C P A, and post click conversion together, never click through rate alone. Scaling is a system, not a slider you drag in panic.",
+      "arabic": "كبّر الفائزين أفقيا بكريتيف وزوايا جديدة وعموديا بخطوات ميزانية محسوبة. راقب التكرار وتكلفة الاستحواذ والتحويل بعد النقرة مع بعض وعمرك ما تراقب نسبة النقر لوحدها. التكبير نظام مش منزلق بتسحبه في ذعر.",
+      "headline": "Horizontal: new creative angles",
+      "rehook": "SCALE IN STEPS",
+      "kpi_label": "Scale levers",
+      "kpi": "2",
+      "template": "vs",
+      "viz_items": [
+        "Horizontal: new creative angles",
+        "Vertical: measured budget steps"
+      ],
+      "bubble": "scale in steps",
+      "en_words": 39,
+      "ar_words": 32,
+      "ratio": 0.821
+    },
+    {
+      "scene_id": "S06",
+      "voice": "Charon",
+      "english": "Warm audiences already know you. They need proof and urgency, not introduction. Show reviews, demonstrations, guarantees, and honest deadlines. Retargeting with the same cold ad is shouting the same sentence louder at someone who already heard it.",
+      "arabic": "الجمهور الدافئ يعرفك خلاص. محتاج دليل وإلحاح مش تعريف من الأول. ورّي تقييمات وعروض عملية وضمانات ومواعيد نهائية صادقة. إعادة الاستهداف بنفس إعلان البارد صريخ بنفس الجملة أعلى لحد سمعها خلاص.",
+      "headline": "Warm audiences need evidence",
+      "rehook": "PROOF FOR WARM",
+      "kpi_label": "Proof types",
+      "kpi": "4",
+      "template": "bars",
+      "viz_items": [
+        "Warm audiences need evidence",
+        "Reviews, demos, guarantees"
+      ],
+      "bubble": "proof for warm",
+      "en_words": 37,
+      "ar_words": 31,
+      "ratio": 0.838
+    },
+    {
+      "scene_id": "S07",
+      "voice": "Laomedeia",
+      "english": "Existing customers need a second product and a reason to return. Retention is the cheapest media you will ever buy, because trust is already paid for. Email, WhatsApp, and customer audiences turn one purchase into lifetime value.",
+      "arabic": "العملاء الحاليين محتاجين منتج تاني وسبب يرجعوا. الاحتفاظ أرخص ميديا هتشتريها في حياتك لأن الثقة مدفوعة خلاص. الإيميل وواتساب وجماهير العملاء بيحولوا عملية شراء واحدة لقيمة عمر كامل.",
+      "headline": "Second product, reason to return",
+      "rehook": "RETENTION WINS",
+      "kpi_label": "Repeat value",
+      "kpi": "3x",
+      "template": "ladder",
+      "viz_items": [
+        "Second product, reason to return",
+        "Existing buyers trust you already"
+      ],
+      "bubble": "retention wins",
+      "en_words": 37,
+      "ar_words": 28,
+      "ratio": 0.757
+    },
+    {
+      "scene_id": "S08",
+      "voice": "Charon",
+      "english": "Run the weekly rhythm: launch tests, kill losers by threshold, scale winners in steps, refresh creative before fatigue. Log decisions with dates. That rhythm, repeated calmly, is what separates media buyers from gamblers with dashboards.",
+      "arabic": "شغّل الإيقاع الأسبوعي: أطلق اختبارات واقتل الخاسرين بالعتبة وكبّر الفائزين بخطوات وجدّد الكريتيف قبل التعب. سجل القرارات بالتواريخ. الإيقاع ده وهو بيتكرر بهدوء هو اللي بيفرق الميديا باير عن المقامر اللي معاه داشبورد.",
+      "headline": "Test, kill, scale, refresh",
+      "rehook": "WEEKLY RHYTHM",
+      "kpi_label": "Rhythm",
+      "kpi": "7 days",
+      "template": "checklist",
+      "viz_items": [
+        "Test, kill, scale, refresh",
+        "Log decisions every week"
+      ],
+      "bubble": "weekly rhythm",
+      "en_words": 35,
+      "ar_words": 33,
+      "ratio": 0.943
+    },
+    {
+      "scene_id": "S09",
+      "voice": "Laomedeia",
+      "english": "Subscribe to the channel and turn on the bell. Next episode: Content Creator System.",
+      "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: نظام صانع المحتوى.",
+      "headline": "اشتركوا في القناة",
+      "rehook": "NEXT: PART 05",
+      "kpi_label": "Subscribe",
+      "kpi": "▶",
+      "template": "cta",
+      "viz_items": [
+        "Subscribe",
+        "Turn on the bell"
+      ],
+      "bubble": "Subscribe!",
+      "en_words": 14,
+      "ar_words": 10,
+      "ratio": 0.714
+    }
+  ]
+}
