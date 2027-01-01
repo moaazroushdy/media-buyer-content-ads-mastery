@@ -1,0 +1,188 @@
+{
+  "episode": 19,
+  "part_label": "PART 19 / 21",
+  "title": "Apps and B2B Applications",
+  "subtitle": "Installs that retain, pipeline that closes",
+  "stakes": "RETENTION AND PIPELINE DECIDE",
+  "hook": "Cheap installs, empty app. Expensive leads, full pipeline. Which wins?",
+  "summary_ar": "التطبيقات بتكسب بالاحتفاظ مش بالتثبيت الرخيص: حدث إيراد حقيقي، كريتيف استخدام فعلي، صفحة متجر بتبيع، وقياس كوهرت أسبوعي في زمن الخصوصية. الشركات ماكينة بايبلاين بحسابات مستهدفة ورعاية شهور. النسبة بين قيمة العميل وتكلفة الاستحواذ بتحكم الكل.",
+  "checklist": [
+    "Revenue event optimized",
+    "Store page conversion audited",
+    "Weekly cohort review",
+    "B2B pipeline reviewed with sales"
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "voice": "Laomedeia",
+      "english": "Cheap installs, empty app. Expensive leads, full pipeline. Which wins? Cost per install misleads everyone. Retained, paying users pay the bills. Optimize for the event that predicts revenue: activation, trial start, first purchase, day seven retention.",
+      "arabic": "تثبيتات رخيصة وتطبيق فاضي. ليدز غالية وخط أنابيب مليان. مين بيكسب؟ تكلفة التثبيت بتضلل الكل. المستخدمين المحتفظ بيهم والدافعين بيدفعوا الفواتير. حسّن للحدث اللي بيتنبأ بالإيراد: تفعيل وبداية تجربة وأول شراء واحتفاظ يوم سبعة.",
+      "headline": "Cost per install misleads",
+      "rehook": "RETENTION AND PIPELINE DECIDE",
+      "kpi_label": "Installs Are Vanity",
+      "kpi": "Day-7 retained 30%",
+      "template": "funnel",
+      "viz_items": [
+        "Cost per install misleads",
+        "Retained users pay the bills"
+      ],
+      "bubble": "retention pays",
+      "en_words": 36,
+      "ar_words": 34,
+      "ratio": 0.944
+    },
+    {
+      "scene_id": "S02",
+      "voice": "Charon",
+      "english": "App campaigns on Meta, Google, and TikTok automate placements and bidding toward your chosen event. Creative must show real use in the first seconds: the actual screen, the actual payoff. Fake gameplay buys installs that uninstall angry.",
+      "arabic": "حملات التطبيقات على ميتا وجوجل وتيك توك بتأتمت المواضع والمزايدة ناحية حدثك المختار. الكريتيف لازم يوري استخدام حقيقي في أول ثواني: الشاشة الفعلية والمكافأة الفعلية. اللعب المزيف بيشتري تثبيتات بتلغي بغضب.",
+      "headline": "App campaigns across platforms",
+      "rehook": "SHOW REAL USE",
+      "kpi_label": "Hook window",
+      "kpi": "3s",
+      "template": "cards",
+      "viz_items": [
+        "App campaigns across platforms",
+        "Creative shows real gameplay/use"
+      ],
+      "bubble": "show real use",
+      "en_words": 37,
+      "ar_words": 31,
+      "ratio": 0.838
+    },
+    {
+      "scene_id": "S03",
+      "voice": "Laomedeia",
+      "english": "The store page closes the install: first screenshots tell the story, ratings prove trust, preview video shows payoff, keywords capture search. Paid traffic to a weak store page is pouring water into a leaking bucket, expensively.",
+      "arabic": "صفحة المتجر بتقفل التثبيت: أول لقطات شاشة بتحكي القصة والتقييمات بتثبت الثقة وفيديو المعاينة بيوري المكافأة والكلمات بتصطاد البحث. ترافيك مدفوع لصفحة متجر ضعيفة صب مية في جردل بيسرب وبتكلفة غالية.",
+      "headline": "Screenshots sell the install",
+      "rehook": "STORE PAGE CLOSES",
+      "kpi_label": "Screenshots",
+      "kpi": "5",
+      "template": "steps",
+      "viz_items": [
+        "Screenshots sell the install",
+        "Ratings, preview video, keywords"
+      ],
+      "bubble": "store page closes",
+      "en_words": 36,
+      "ar_words": 31,
+      "ratio": 0.861
+    },
+    {
+      "scene_id": "S04",
+      "voice": "Charon",
+      "english": "Privacy measurement means aggregated, delayed, modeled data. Triangulate platform reports, store analytics, and revenue. Never trust one number, and never make daily panic decisions on delayed signals. Weekly cohorts tell the truth that daily dashboards hide.",
+      "arabic": "قياس الخصوصية يعني بيانات مجمعة ومتأخرة وممذجة. ثلّث تقارير المنصات وتحليلات المتجر والإيراد. عمرك ما تثق في رقم واحد وعمرك ما تاخد قرارات ذعر يومية على إشارات متأخرة. مجموعات أسبوعية بتقول الحقيقة اللي داشبورد يومية بتخبيها.",
+      "headline": "Aggregated signals, modeled data",
+      "rehook": "TRIANGULATE",
+      "kpi_label": "Sources",
+      "kpi": "3",
+      "template": "gauge",
+      "viz_items": [
+        "Aggregated signals, modeled data",
+        "Triangulate, never trust one number"
+      ],
+      "bubble": "triangulate",
+      "en_words": 36,
+      "ar_words": 36,
+      "ratio": 1.0
+    },
+    {
+      "scene_id": "S05",
+      "voice": "Laomedeia",
+      "english": "B two B is a pipeline machine: target account list, role segments, valuable offer, qualified meeting, opportunity, revenue. Every stage has an owner and a conversion rate. Marketing owns the top, sales owns the close, both own the number.",
+      "arabic": "بيزنس لبيزنس ماكينة خط أنابيب: قائمة حسابات مستهدفة وشرائح دور وعرض قيم واجتماع مؤهل وفرصة وإيراد. كل مرحلة عندها مالك ونسبة تحويل. التسويق مالك القمة والمبيعات مالكة القفل والاتنين مالكين الرقم.",
+      "headline": "Account list, role segments",
+      "rehook": "PIPELINE MACHINE",
+      "kpi_label": "Stages",
+      "kpi": "5",
+      "template": "vs",
+      "viz_items": [
+        "Account list, role segments",
+        "Offer, meeting, opportunity, revenue"
+      ],
+      "bubble": "pipeline machine",
+      "en_words": 39,
+      "ar_words": 31,
+      "ratio": 0.795
+    },
+    {
+      "scene_id": "S06",
+      "voice": "Charon",
+      "english": "B two B cycles run for months, not clicks. Nurture with content, retargeting, webinars, and proof while sales works the account. The ad that started it rarely gets credit. The system that stayed present gets the contract.",
+      "arabic": "دورات بيزنس لبيزنس بتمشي شهور مش نقرات. غذّي بمحتوى وإعادة استهداف وندوات ودليل والمبيعات شغالة على الحساب. الإعلان اللي بدأها نادرا بياخد الفضل. النظام اللي فضل حاضر بياخد العقد.",
+      "headline": "Months of touches, not one click",
+      "rehook": "STAY PRESENT",
+      "kpi_label": "Cycle",
+      "kpi": "90 days",
+      "template": "bars",
+      "viz_items": [
+        "Months of touches, not one click",
+        "Content, retargeting, events"
+      ],
+      "bubble": "stay present",
+      "en_words": 37,
+      "ar_words": 29,
+      "ratio": 0.784
+    },
+    {
+      "scene_id": "S07",
+      "voice": "Laomedeia",
+      "english": "Both worlds obey unit economics. Apps live on L T V to C A C ratio and payback. B two B lives on pipeline value per dollar and win rate. Know your ratio before scaling, or scale simply accelerates the loss.",
+      "arabic": "العالمين بيطيعوا اقتصاديات الوحدة. التطبيقات عايشة على نسبة قيمة العمر لتكلفة الاستحواذ والاسترداد. وبيزنس لبيزنس عايش على قيمة خط أنابيب لكل دولار ونسبة كسب. اعرف نسبتك قبل التكبير ولا التكبير بيسرع الخسارة بس.",
+      "headline": "LTV to CAC ratio rules apps",
+      "rehook": "KNOW THE RATIO",
+      "kpi_label": "LTV:CAC",
+      "kpi": "3x",
+      "template": "ladder",
+      "viz_items": [
+        "LTV to CAC ratio rules apps",
+        "Pipeline value rules B2B"
+      ],
+      "bubble": "know the ratio",
+      "en_words": 41,
+      "ar_words": 33,
+      "ratio": 0.805
+    },
+    {
+      "scene_id": "S08",
+      "voice": "Charon",
+      "english": "Checklist: revenue event chosen, real use creative, store page converting, cohort measurement weekly. For B two B: accounts listed, offer valuable, nurture running, pipeline reviewed with sales. Applications reward operators who measure the end, not the click.",
+      "arabic": "قائمة: حدث إيراد مختار وكريتيف استخدام حقيقي وصفحة متجر بتحول وقياس مجموعات أسبوعيا. لبيزنس لبيزنس: حسابات مدرجة وعرض قيم وتغذية شغالة وخط أنابيب مراجع مع المبيعات. التطبيقات بتكافئ المشغلين اللي بيقيسوا النهاية مش النقرة.",
+      "headline": "Event, creative, store, cohorts",
+      "rehook": "MEASURE THE END",
+      "kpi_label": "Checks",
+      "kpi": "8",
+      "template": "checklist",
+      "viz_items": [
+        "Event, creative, store, cohorts",
+        "Accounts, offer, nurture, pipeline"
+      ],
+      "bubble": "measure the end",
+      "en_words": 37,
+      "ar_words": 34,
+      "ratio": 0.919
+    },
+    {
+      "scene_id": "S09",
+      "voice": "Laomedeia",
+      "english": "Subscribe to the channel and turn on the bell. Next episode: AI Tools, Smart Assistant, Community Updates.",
+      "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: أدوات الذكاء الاصطناعي والمساعد الذكي.",
+      "headline": "اشتركوا في القناة",
+      "rehook": "NEXT: PART 20",
+      "kpi_label": "Subscribe",
+      "kpi": "▶",
+      "template": "cta",
+      "viz_items": [
+        "Subscribe",
+        "Turn on the bell"
+      ],
+      "bubble": "Subscribe!",
+      "en_words": 17,
+      "ar_words": 12,
+      "ratio": 0.706
+    }
+  ]
+}
