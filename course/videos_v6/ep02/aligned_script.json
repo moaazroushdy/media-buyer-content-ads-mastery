@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Ads are running, sales are not. Where is the money leaking? Before targeting anyone, ask how this company makes money, who delivers, where operations break, and what margin survives after ads, shipping, returns, and salaries.",
+    "arabic": "الإعلانات شغالة والمبيعات واقفة. الفلوس بتتسرب منين؟ قبل ما تستهدف أي حد اسأل الشركة دي بتكسب إزاي ومين بيسلم والعمليات بتتكسر فين والهامش اللي بيتبقى بعد الإعلانات والشحن والمرتجعات والمرتبات كام.",
+    "headline": "Where is the money leaking?",
+    "rehook": "THE LEAK IS RARELY THE AD",
+    "kpi_label": "Margin left",
+    "kpi": "18%",
+    "template": "funnel",
+    "en_words": 35,
+    "ar_words": 31,
+    "ratio": 0.886,
+    "viz_items": [
+      "How does it make money?",
+      "What margin survives everything?"
+    ],
+    "bubble": "money first"
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Every business is five departments: sales, marketing, operations, finance, and service. Ads cannot fix a broken warehouse, slow replies, or a product nobody wants twice. Find which department is actually broken before you blame the campaign.",
+    "arabic": "كل بيزنس خمس إدارات: مبيعات وتسويق وعمليات ومالية وخدمة عملاء. الإعلانات مش هتصلح مخزن بايظ ولا ردود بطيئة ولا منتج محدش عايزه مرتين. اعرف أنهي إدارة مكسورة فعلا قبل ما تلوم الحملة.",
+    "headline": "Five departments. One is broken.",
+    "rehook": "BLAME THE RIGHT DEPARTMENT",
+    "kpi_label": "Departments",
+    "kpi": "5",
+    "template": "departments",
+    "en_words": 36,
+    "ar_words": 32,
+    "ratio": 0.889,
+    "viz_items": [
+      "Sales, marketing, operations",
+      "Finance and service close the loop"
+    ],
+    "bubble": "5 departments"
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Map the journey: impression, click, page, message, order, delivery, repeat. Measure every step with real numbers. The smallest conversion with the biggest volume is usually the first fix, and it is often free compared to buying more traffic.",
+    "arabic": "ارسم الرحلة: ظهور ونقرة وصفحة ورسالة وطلب وتسليم وإعادة شراء. قيس كل خطوة بأرقام حقيقية. أصغر تحويل مع أكبر حجم هو عادة أول إصلاح وغالبا مجاني مقارنة بشراء ترافيك أكتر.",
+    "headline": "Map the journey. Measure every step.",
+    "rehook": "FIND THE LEAK",
+    "kpi_label": "Journey steps",
+    "kpi": "7",
+    "template": "journey",
+    "en_words": 38,
+    "ar_words": 30,
+    "ratio": 0.789,
+    "viz_items": [
+      "Impression to repeat purchase",
+      "Measure every single step"
+    ],
+    "bubble": "find the leak"
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Know contribution per order, break even cost per acquisition, and lifetime value. If break even C P A is ten dollars, a twelve dollar C P A is not scaling. It is losing money politely, with better charts.",
+    "arabic": "اعرف مساهمة كل طلب وتكلفة الاستحواذ عند التعادل وقيمة العميل طول عمره. لو التعادل عشرة دولار وانت بتدفع اتناشر ده مش نمو. دي خسارة بأدب ورسوم بيانية أحلى.",
+    "headline": "Break-even CPA is a hard wall.",
+    "rehook": "$10 WALL · $12 = LOSING",
+    "kpi_label": "Break-even CPA",
+    "kpi": "$10",
+    "template": "gauge",
+    "en_words": 38,
+    "ar_words": 28,
+    "ratio": 0.737,
+    "viz_items": [
+      "Contribution per order first",
+      "Break-even CPA is a hard wall"
+    ],
+    "bubble": "break-even CPA"
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Here is a classic hidden leak: messages answered after two days. Intent cools, buyers move to competitors, and the ad gets blamed. Reply speed is a media buying metric, because you paid for that conversation to happen.",
+    "arabic": "ده تسريب خفي كلاسيكي: رسايل بتترد بعد يومين. النية بتبرد والمشترين بيروحوا للمنافسين والإعلان بيتلوم. سرعة الرد مقياس ميديا باينج لأنك دفعت عشان المحادثة دي تحصل.",
+    "headline": "Slow replies kill hot intent.",
+    "rehook": "MINUTES, NOT DAYS",
+    "kpi_label": "Reply time",
+    "kpi": "2 days",
+    "template": "inbox",
+    "en_words": 37,
+    "ar_words": 26,
+    "ratio": 0.703,
+    "viz_items": [
+      "Slow replies kill hot intent",
+      "Minutes matter, not days"
+    ],
+    "bubble": "reply fast"
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Count delivered orders, not placed orders. Refusals, returns, and failed deliveries eat margin silently, especially in cash on delivery markets. A campaign that looks profitable on orders can be losing on deliveries. Always reconcile with operations.",
+    "arabic": "احسب الطلبات المستلمة مش الطلبات المسجلة. الرفض والمرتجعات والتسليم الفاشل بياكلوا الهامش في صمت خصوصا في أسواق الدفع عند الاستلام. حملة شكلها رابحة بالطلبات ممكن تخسر بالتسليم. دايما طابق مع العمليات.",
+    "headline": "Delivered orders pay salaries.",
+    "rehook": "DELIVERED = REAL",
+    "kpi_label": "Return rate",
+    "kpi": "25%",
+    "template": "vs",
+    "en_words": 36,
+    "ar_words": 31,
+    "ratio": 0.861,
+    "viz_items": [
+      "Delivered orders pay salaries",
+      "Refused orders eat the margin"
+    ],
+    "bubble": "delivered = real"
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Real brands from zero teach sequence: validate the offer, prove the creative, stabilize operations, then scale spend. Each stage earns the next. Skipping stages feels fast and costs double, because scale amplifies whatever is already broken.",
+    "arabic": "البراندات الحقيقية من الصفر بتعلمك الترتيب: تحقق من العرض واثبت الكريتيف وثبت العمليات وبعدين كبر الصرف. كل مرحلة بتكسب اللي بعدها. تخطي المراحل شكله سريع وبيكلف الضعف لأن النمو بيكبر أي حاجة مكسورة.",
+    "headline": "Validate. Prove. Stabilize. Scale.",
+    "rehook": "NEVER SCALE CHAOS",
+    "kpi_label": "Stages",
+    "kpi": "4",
+    "template": "ladder",
+    "en_words": 36,
+    "ar_words": 33,
+    "ratio": 0.917,
+    "viz_items": [
+      "Validate, prove, stabilize, scale",
+      "Never scale chaos"
+    ],
+    "bubble": "sequence"
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Your audit this week: five departments, seven journey steps, one leak, one fix. Bring the owner numbers, not opinions. That single page makes you look like an operator, and operators get hired while button pushers get replaced.",
+    "arabic": "تدقيقك الأسبوع ده: خمس إدارات وسبع خطوات رحلة وتسريب واحد وحل واحد. هات للمالك أرقام مش آراء. الصفحة الواحدة دي بتخليك شكلك مشغل حقيقي والمشغلين بيشتغلوا ودافعين الزراير بيتبدلوا.",
+    "headline": "One leak. One fix. This week.",
+    "rehook": "OPERATORS WIN",
+    "kpi_label": "Fixes",
+    "kpi": "1",
+    "template": "checklist",
+    "en_words": 37,
+    "ar_words": 29,
+    "ratio": 0.784,
+    "viz_items": [
+      "Five departments, seven steps",
+      "One leak, one fix, this week"
+    ],
+    "bubble": "one leak one fix"
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode, we build the offer that makes ads work.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية هنبني العرض اللي بيخلي الإعلانات تشتغل.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: THE OFFER",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "en_words": 19,
+    "ar_words": 13,
+    "ratio": 0.684,
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!"
+  }
+]
