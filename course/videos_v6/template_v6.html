@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<!-- Parameterized v6 template, generalized from owner-approved ep02_v6.html.
+     Renderer replaces __EPISODE_JSON__ with episode.json content, then calls
+     window.frameAt(sceneIndex, localSeconds, captionText) per frame (deterministic GSAP seek). -->
+<style>
+*{margin:0;box-sizing:border-box;font-family:'Noto Sans','DejaVu Sans',sans-serif}
+body{width:1920px;height:1080px;overflow:hidden;background:linear-gradient(135deg,#FFF8EC,#EAF6FF 60%,#E6F7F2);color:#0F172A;transform-origin:0 0}
+body::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);background-size:48px 48px}
+.glow{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(120px);opacity:.5}
+#g1{background:#FDE68A;top:-350px;left:-200px}#g2{background:#99F6E4;bottom:-400px;right:-150px}
+header{position:absolute;top:28px;left:72px;right:72px;height:48px;display:flex;align-items:center;gap:24px;z-index:5}
+.pill{background:#0F172A;color:#fff;padding:10px 22px;border-radius:999px;font-weight:800;font-size:22px;letter-spacing:1px}
+.dots{display:flex;gap:10px}.dot{width:14px;height:14px;border-radius:50%;background:#CBD5E1}.dot.on{background:#F59E0B;transform:scale(1.35)}
+.series{margin-left:auto;font-weight:800;font-size:22px;color:#475569;letter-spacing:2px}
+#headline{position:absolute;top:96px;left:72px;width:960px;font-size:60px;font-weight:900;line-height:1.08;letter-spacing:-1px;z-index:5}
+#rehook{position:absolute;top:268px;left:72px;background:#BE123C;color:#fff;font-size:24px;font-weight:900;padding:12px 26px;border-radius:999px;letter-spacing:1px;box-shadow:0 14px 34px rgba(190,18,60,.35);z-index:5;max-width:900px}
+#hosts{position:absolute;left:72px;bottom:190px;width:760px;height:430px;z-index:4}
+.host{position:absolute;bottom:0;width:330px;text-align:center}
+#hostA{left:0}#hostB{right:0}
+.host svg{width:300px;height:380px;filter:drop-shadow(0 24px 28px rgba(15,23,42,.18))}
+.name{font-size:26px;font-weight:900;margin-top:2px}
+.bubble{position:absolute;bottom:420px;left:50%;transform:translateX(-50%);background:#fff;border:3px solid #0F172A;border-radius:22px;padding:12px 24px;font-size:27px;font-weight:900;white-space:nowrap;box-shadow:0 16px 34px rgba(15,23,42,.16);opacity:0}
+.bubble::after{content:'';position:absolute;left:50%;bottom:-16px;width:26px;height:26px;background:#fff;border-right:3px solid #0F172A;border-bottom:3px solid #0F172A;transform:translateX(-50%) rotate(45deg)}
+#dash{position:absolute;right:72px;top:140px;width:760px;height:580px;background:rgba(255,255,255,.92);border-radius:28px;box-shadow:0 34px 80px rgba(15,23,42,.18),inset 0 1px 0 #fff;overflow:hidden;z-index:4}
+#dashbar{height:58px;background:#0F172A;color:#fff;display:flex;align-items:center;gap:10px;padding:0 24px;font-weight:900;letter-spacing:2px;font-size:20px}
+.tl{width:16px;height:16px;border-radius:50%}
+#stage{position:absolute;inset:58px 0 0 0;padding:36px 44px}
+.kpilabel{font-size:26px;font-weight:800;color:#64748B;text-transform:uppercase;letter-spacing:2px}
+.kpi{font-size:112px;font-weight:900;letter-spacing:-3px;line-height:1;color:#0B3B45}
+.kpi .unit{font-size:52px;color:#F59E0B}
+#viz{margin-top:26px;height:330px;position:relative}
+.bar-row{display:flex;align-items:center;gap:18px;margin:20px 0;font-size:27px;font-weight:800}
+.bar-row .lab{width:300px;text-align:right}
+.track{flex:1;height:38px;background:#E2E8F0;border-radius:999px;overflow:hidden}
+.fill{height:100%;border-radius:999px;width:0}
+.step{display:inline-flex;flex-direction:column;align-items:center;gap:10px;margin:14px 10px;font-size:24px;font-weight:800;max-width:200px;text-align:center}
+.step .n{width:76px;height:76px;border-radius:50%;background:#0B3B45;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;box-shadow:0 14px 28px rgba(11,59,69,.3)}
+.card{display:inline-block;background:#fff;border:3px solid #E2E8F0;border-radius:22px;padding:24px 28px;margin:10px;font-size:29px;font-weight:900;box-shadow:0 16px 34px rgba(15,23,42,.10);max-width:640px}
+.card.bad{border-color:#FECDD3;background:#FFF1F2;color:#BE123C}.card.good{border-color:#A7F3D0;background:#ECFDF5;color:#047857}
+.check{font-size:34px;font-weight:900;margin:20px 0}.check span{color:#059669}
+#caption{position:absolute;left:50%;transform:translateX(-50%);bottom:44px;max-width:1500px;background:rgba(11,59,69,.94);color:#fff;font-family:'Noto Sans Arabic','Noto Kufi Arabic',sans-serif;font-size:46px;font-weight:800;line-height:1.35;padding:18px 44px;border-radius:26px;text-align:center;direction:rtl;box-shadow:0 24px 54px rgba(11,59,69,.35);z-index:6;min-height:96px}
+#cta{display:none;position:absolute;inset:0;z-index:8;background:linear-gradient(140deg,#0B3B45,#0F766E 70%,#115E59);color:#fff;text-align:center;padding-top:190px}
+#cta h1{font-family:'Noto Sans Arabic',sans-serif;font-size:104px;font-weight:900}
+#cta p{font-size:36px;opacity:.9;margin:26px;padding:0 200px}
+#subbtn{display:inline-block;background:#DC2626;color:#fff;font-family:'Noto Sans Arabic',sans-serif;font-size:48px;font-weight:900;padding:26px 84px;border-radius:999px;box-shadow:0 26px 60px rgba(0,0,0,.35)}
+#bell{font-size:110px;display:inline-block;margin-left:34px;vertical-align:middle}
+</style></head><body>
+<div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+<header><div class="pill" id="partpill">PART 01 / 21</div><div class="dots" id="dots"></div><div class="series">MEDIA BUYER MASTERY · $500 COURSE FREE</div></header>
+<div id="headline"></div><div id="rehook"></div>
+<div id="hosts">
+ <div class="host" id="hostA"><div class="bubble" id="bubA"></div>
+  <svg viewBox="0 0 300 380"><ellipse cx="150" cy="368" rx="105" ry="14" fill="rgba(15,23,42,.14)"/>
+  <path d="M70 380 L84 238 Q150 208 216 238 L230 380 Z" fill="#F59E0B"/>
+  <path d="M84 252 L28 330" stroke="#F59E0B" stroke-width="34" stroke-linecap="round"/>
+  <path d="M216 252 L268 196" stroke="#F59E0B" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="28" cy="334" r="20" fill="#F2C49B"/><circle cx="272" cy="192" r="20" fill="#F2C49B"/>
+  <circle cx="150" cy="150" r="86" fill="#F2C49B"/>
+  <path d="M64 146 Q58 52 150 50 Q242 52 236 146 Q232 84 150 82 Q68 84 64 146" fill="#3B2314"/>
+  <circle cx="118" cy="148" r="11" fill="#0F172A"/><circle cx="182" cy="148" r="11" fill="#0F172A"/>
+  <circle cx="122" cy="144" r="4" fill="#fff"/><circle cx="186" cy="144" r="4" fill="#fff"/>
+  <path d="M100 122 Q118 110 136 122 M164 122 Q182 110 200 122" stroke="#3B2314" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <ellipse id="mouthA" cx="150" cy="196" rx="24" ry="10" fill="#7C2D12"/>
+  <circle cx="92" cy="182" r="14" fill="#FCA5A5" opacity=".65"/><circle cx="208" cy="182" r="14" fill="#FCA5A5" opacity=".65"/>
+  <path d="M118 238 L150 292 L182 238" fill="#FFF7ED"/></svg>
+  <div class="name">LAYLA · OWNER</div></div>
+ <div class="host" id="hostB"><div class="bubble" id="bubB"></div>
+  <svg viewBox="0 0 300 380"><ellipse cx="150" cy="368" rx="105" ry="14" fill="rgba(15,23,42,.14)"/>
+  <path d="M70 380 L84 238 Q150 208 216 238 L230 380 Z" fill="#0F766E"/>
+  <path d="M84 252 L34 198" stroke="#0F766E" stroke-width="34" stroke-linecap="round"/>
+  <path d="M216 252 L272 330" stroke="#0F766E" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="30" cy="194" r="20" fill="#C68642"/><circle cx="276" cy="334" r="20" fill="#C68642"/>
+  <circle cx="150" cy="150" r="86" fill="#C68642"/>
+  <path d="M66 138 Q70 56 150 54 Q230 56 234 138 L218 104 Q150 78 82 104 Z" fill="#111827"/>
+  <circle cx="118" cy="148" r="11" fill="#0F172A"/><circle cx="182" cy="148" r="11" fill="#0F172A"/>
+  <circle cx="122" cy="144" r="4" fill="#fff"/><circle cx="186" cy="144" r="4" fill="#fff"/>
+  <rect x="88" y="124" width="58" height="46" rx="14" fill="none" stroke="#0F172A" stroke-width="6"/>
+  <rect x="154" y="124" width="58" height="46" rx="14" fill="none" stroke="#0F172A" stroke-width="6"/>
+  <path d="M146 142 L154 142" stroke="#0F172A" stroke-width="6"/>
+  <ellipse id="mouthB" cx="150" cy="198" rx="22" ry="9" fill="#451A03"/>
+  <path d="M118 238 L150 292 L182 238" fill="#ECFDF5"/></svg>
+  <div class="name">OMAR · ANALYST</div></div>
+</div>
+<div id="dash"><div id="dashbar"><span class="tl" style="background:#F87171"></span><span class="tl" style="background:#FBBF24"></span><span class="tl" style="background:#34D399"></span><span style="margin-left:14px">LIVE DASHBOARD</span></div>
+<div id="stage"><div class="kpilabel" id="kpilabel"></div><div class="kpi" id="kpi"></div><div id="viz"></div></div></div>
+<div id="caption"></div>
+<div id="cta"><h1>اشتركوا في القناة</h1><p id="ctasub"></p>
+<div><span id="subbtn">اشترك الآن</span><span id="bell">🔔</span></div></div>
+<script src="gsap.min.js"></script>
+<script>
+const EP=__EPISODE_JSON__;
+const SCENES=EP.scenes;
+document.getElementById('partpill').textContent=EP.part_label;
+const COLORS=['#F59E0B','#38BDF8','#818CF8','#059669','#BE123C','#0F766E'];
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const items=s=>(s.viz_items&&s.viz_items.length?s.viz_items:[s.headline]);
+const VIZ={
+ funnel:s=>items(s).concat([s.kpi_label]).slice(0,4).map((l,i)=>`<div class="bar-row"><div class="lab">${esc(l)}</div><div class="track"><div class="fill" data-w="${[100,74,48,26][i]}" style="background:${COLORS[i]}"></div></div></div>`).join(''),
+ bars:s=>items(s).map((l,i)=>`<div class="bar-row"><div class="lab">${esc(l)}</div><div class="track"><div class="fill" data-w="${[92,68,84,55][i%4]}" style="background:${COLORS[i%6]}"></div></div></div>`).join(''),
+ gauge:s=>`<div class="bar-row"><div class="lab">${esc(s.kpi_label)}</div><div class="track"><div class="fill" data-w="72" style="background:#059669"></div></div><b>${esc(s.kpi)}</b></div>`+items(s).map(l=>`<div class="card good">${esc(l)}</div>`).join(''),
+ cards:s=>items(s).map((l,i)=>`<div class="card ${i==0?'good':''}">${esc(l)}</div>`).join(''),
+ departments:s=>items(s).map(l=>`<div class="card">${esc(l)}</div>`).join(''),
+ steps:s=>items(s).map((l,i)=>`<span class="step"><span class="n" style="background:${COLORS[i%6]}">${i+1}</span>${esc(l)}</span>`).join(''),
+ journey:s=>items(s).map((l,i)=>`<span class="step"><span class="n" style="background:${COLORS[i%6]}">${i+1}</span>${esc(l)}</span>`).join(''),
+ ladder:s=>items(s).map((l,i)=>`<span class="step"><span class="n" style="background:${COLORS[i%6]}">${i+1}</span>${esc(l)}</span>`).join(''),
+ vs:s=>items(s).map((l,i)=>`<div class="card ${i%2?'bad':'good'}">${esc(l)}</div>`).join(''),
+ inbox:s=>items(s).map((l,i)=>`<div class="card ${i?'good':'bad'}">${esc(l)}</div>`).join(''),
+ checklist:s=>items(s).map(l=>`<div class="check"><span>✓</span> ${esc(l)}</div>`).join(''),
+ cta:s=>''};
+let cur=-1,tl=null;
+function buildScene(i){
+ const s=SCENES[i];cur=i;
+ document.getElementById('dots').innerHTML=SCENES.map((_,j)=>`<span class="dot ${j==i?'on':''}"></span>`).join('');
+ headline.textContent=s.headline;rehook.textContent=s.rehook;
+ kpilabel.textContent=s.kpi_label;
+ kpi.innerHTML=esc(s.kpi).replace(/([%$a-z]+)$/i,'<span class="unit">$1</span>');
+ viz.innerHTML=(VIZ[s.template]||VIZ.cards)(s);
+ const speakingA=s.voice=='Laomedeia';
+ hostA.style.opacity=speakingA?1:.45;hostB.style.opacity=speakingA?.45:1;
+ bubA.style.opacity=speakingA?1:0;bubB.style.opacity=speakingA?0:1;
+ bubA.textContent=s.bubble||'';bubB.textContent=s.bubble||'';
+ cta.style.display=s.template=='cta'?'block':'none';
+ if(s.template=='cta')document.getElementById('ctasub').textContent=s.english;
+ tl=gsap.timeline({paused:true});
+ tl.fromTo('#headline',{y:36,opacity:0},{y:0,opacity:1,duration:.42,ease:'expo.out'},0)
+   .fromTo('#rehook',{scale:.7,opacity:0},{scale:1,opacity:1,duration:.3,ease:'back.out(1.6)'},.15)
+   .fromTo('#dash',{x:70,opacity:0},{x:0,opacity:1,duration:.5,ease:'expo.out'},0);
+ document.querySelectorAll('.fill').forEach((f,j)=>tl.fromTo(f,{width:0},{width:f.dataset.w+'%',duration:.65,ease:'power3.out'},.25+j*.18));
+ document.querySelectorAll('.card,.step,.check').forEach((c,j)=>tl.fromTo(c,{y:34,opacity:0,scale:.92},{y:0,opacity:1,scale:1,duration:.4,ease:'back.out(1.4)'},.25+j*.16));
+ if(s.template=='cta'){tl.fromTo('#subbtn',{scale:.6},{scale:1,duration:.45,ease:'back.out(2)'},.1)
+   .fromTo('#bell',{rotation:-24},{rotation:24,duration:.16,yoyo:true,repeat:7,transformOrigin:'top center'},.2);}
+}
+function frameAt(i,t,captionText){
+ if(i!==cur)buildScene(i);
+ if(tl)tl.seek(Math.min(t,tl.duration()));
+ const s=SCENES[i],speakingA=s.voice=='Laomedeia';
+ const bob=Math.sin(t*4.2)*7, bob2=Math.sin(t*3.4+1)*4;
+ hostA.style.transform=`translateY(${speakingA?bob:bob2}px)`;
+ hostB.style.transform=`translateY(${speakingA?bob2:bob}px)`;
+ const open=6+Math.abs(Math.sin(t*9))*11;
+ document.getElementById('mouthA').setAttribute('ry',speakingA?open:4);
+ document.getElementById('mouthB').setAttribute('ry',speakingA?4:open);
+ document.getElementById('g1').style.transform=`translate(${Math.sin(t*.5)*40}px,${Math.cos(t*.4)*30}px)`;
+ document.getElementById('g2').style.transform=`translate(${Math.cos(t*.45)*40}px,${Math.sin(t*.5)*30}px)`;
+ dash.style.transform=`scale(${1+Math.min(t,6)*0.004})`;
+ caption.textContent=captionText||'';
+ caption.style.opacity=captionText?1:0;
+ return true;
+}
+window.frameAt=frameAt;window.SCENES=SCENES;buildScene(0);frameAt(0,0.6,'');
+</script></body></html>
