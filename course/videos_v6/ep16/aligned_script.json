@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Part sixteen: manage, analyze, optimize. Read metrics as a ladder. C P M prices attention, C T R judges the hook, C P C prices the click, conversion rate judges the page, C P A and R O A S judge the business. Each number points to one lever.",
+    "arabic": "الجزء الستاشر إدارة وتحليل وتحسين. اقرأ المقاييس كسلم. تكلفة الألف بتسعر الانتباه ونسبة النقر بتحكم على الهوك وتكلفة النقرة بتسعر النقرة ونسبة التحويل بتحكم على الصفحة وتكلفة الاستحواذ والعائد بيحكموا على البيزنس. كل رقم بيشاور على رافعة واحدة.",
+    "headline": "CPM, CTR, CPC, CVR, CPA, ROAS",
+    "rehook": "BELIEVE THE BANK",
+    "kpi_label": "Metrics",
+    "kpi": "6",
+    "template": "funnel",
+    "viz_items": [
+      "CPM, CTR, CPC, CVR, CPA, ROAS",
+      "Each metric points to one lever"
+    ],
+    "bubble": "metric ladder",
+    "en_words": 49,
+    "ar_words": 38,
+    "ratio": 0.776
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Diagnose by stage. High C P M means audience, placement, or auction pressure. Low C T R means creative and hook. Good clicks but low conversion means offer, price, or landing page. Fix the stage that is broken, not the stage you enjoy.",
+    "arabic": "شخّص حسب المرحلة. تكلفة ألف عالية يعني جمهور أو مواضع أو ضغط مزاد. نسبة نقر واطية يعني كريتيف وهوك. نقرات كويسة وتحويل واطي يعني عرض أو سعر أو صفحة هبوط. صلّح المرحلة المكسورة مش المرحلة اللي بتستمتع بيها.",
+    "headline": "High CPM: audience or auction problem",
+    "rehook": "DIAGNOSE",
+    "kpi_label": "Stages",
+    "kpi": "4",
+    "template": "cards",
+    "viz_items": [
+      "High CPM: audience or auction problem",
+      "Low CTR: creative problem"
+    ],
+    "bubble": "diagnose",
+    "en_words": 43,
+    "ar_words": 38,
+    "ratio": 0.884
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Platforms overclaim credit, each one grading its own homework. Watch blended truth: M E R, total revenue divided by total marketing spend, plus new customer revenue and margin. If platform R O A S rises while bank revenue falls, believe the bank.",
+    "arabic": "المنصات بتبالغ في الادعاء وكل واحدة بتصحح واجبها. راقب الحقيقة المدمجة: كفاءة التسويق إجمالي الإيراد مقسوم على إجمالي صرف التسويق زائد إيراد عملاء جدد وهامش. لو عائد المنصة بيزيد وإيراد البنك بيقل صدّق البنك.",
+    "headline": "Platform ROAS overclaims",
+    "rehook": "MER",
+    "kpi_label": "MER",
+    "kpi": "4x",
+    "template": "steps",
+    "viz_items": [
+      "Platform ROAS overclaims",
+      "MER = total revenue / total spend"
+    ],
+    "bubble": "MER",
+    "en_words": 42,
+    "ar_words": 34,
+    "ratio": 0.81
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Lifetime value decides how much acquisition you can afford, and payback period decides whether your cash survives it. A campaign that looks unprofitable on first order can be brilliant on ninety day value. Know which game you are playing before judging.",
+    "arabic": "قيمة العمر بتقرر قد إيه استحواذ تقدر تتحمله وفترة الاسترداد بتقرر كاشك هينجو ولا لأ. حملة شكلها خسرانة في أول طلب ممكن تبقى عبقرية في قيمة تسعين يوم. اعرف أنهي لعبة بتلعبها قبل الحكم.",
+    "headline": "LTV decides allowable CAC",
+    "rehook": "LTV / CAC",
+    "kpi_label": "Payback",
+    "kpi": "60 days",
+    "template": "gauge",
+    "viz_items": [
+      "LTV decides allowable CAC",
+      "Payback period decides cash risk"
+    ],
+    "bubble": "LTV / CAC",
+    "en_words": 41,
+    "ar_words": 34,
+    "ratio": 0.829
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Attribution models are stories about credit, not truth. Test incrementality with geo splits, holdout audiences, and lift studies when spend justifies it. The question is never which platform gets credit. The question is what revenue disappears if you stop.",
+    "arabic": "نماذج الإسناد قصص عن الفضل مش حقيقة. اختبر الزيادة الحقيقية بتقسيمات جغرافية وجماهير محجوبة ودراسات رفع لما الصرف يبرر. السؤال عمره ما كان أنهي منصة تاخد الفضل. السؤال إيه الإيراد اللي هيختفي لو وقفت.",
+    "headline": "Last click is a story, not truth",
+    "rehook": "INCREMENTALITY",
+    "kpi_label": "Lift test",
+    "kpi": "1",
+    "template": "vs",
+    "viz_items": [
+      "Last click is a story, not truth",
+      "Geo tests, holdouts, lift studies"
+    ],
+    "bubble": "incrementality",
+    "en_words": 39,
+    "ar_words": 34,
+    "ratio": 0.872
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Run a rhythm: daily checks for delivery and spend anomalies, weekly decisions for budget and creative, monthly reviews for strategy. Change one lever at a time and log it with date and reason. Unlogged changes turn learning into superstition.",
+    "arabic": "شغّل إيقاع: فحوص يومية لشذوذ التسليم والصرف وقرارات أسبوعية للميزانية والكريتيف ومراجعات شهرية للاستراتيجية. غيّر رافعة واحدة كل مرة وسجلها بتاريخ وسبب. التغييرات غير المسجلة بتحول التعلم لخرافة.",
+    "headline": "Daily checks, weekly decisions",
+    "rehook": "RHYTHM",
+    "kpi_label": "Rhythm",
+    "kpi": "7 days",
+    "template": "bars",
+    "viz_items": [
+      "Daily checks, weekly decisions",
+      "One lever at a time, logged"
+    ],
+    "bubble": "rhythm",
+    "en_words": 39,
+    "ar_words": 28,
+    "ratio": 0.718
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Scale vertically with measured budget steps and patience for relearning, and horizontally with new angles, formats, and audiences. Winners need fresh creative behind them before fatigue. Scaling is not spending more on yesterday. It is funding tomorrow's winners.",
+    "arabic": "كبّر عموديا بخطوات ميزانية محسوبة وصبر لإعادة التعلم وأفقيا بزوايا وصيغ وجماهير جديدة. الفائزين محتاجين كريتيف جديد وراهم قبل التعب. التكبير مش صرف أكتر على امبارح. ده تمويل فائزين بكرة.",
+    "headline": "Vertical: budget steps with patience",
+    "rehook": "SCALING",
+    "kpi_label": "Scale levers",
+    "kpi": "2",
+    "template": "ladder",
+    "viz_items": [
+      "Vertical: budget steps with patience",
+      "Horizontal: new angles and audiences"
+    ],
+    "bubble": "scaling",
+    "en_words": 38,
+    "ar_words": 30,
+    "ratio": 0.789
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Your dashboard fits one page: spend, revenue, M E R, C P A, top creative, biggest leak, next test. Decisions logged, next test queued, kill rules respected. Operators do not stare at numbers hoping. They read, decide, act, and record.",
+    "arabic": "داشبوردك في صفحة واحدة: صرف وإيراد وكفاءة تسويق وتكلفة استحواذ وأقوى كريتيف وأكبر تسريب واختبار جاي. قرارات مسجلة واختبار جاي في الطابور وقواعد قتل محترمة. المشغلين مش بيبصوا للأرقام بيأملوا. بيقرأوا وبيقرروا وبيتصرفوا وبيسجلوا.",
+    "headline": "One page: spend, revenue, MER",
+    "rehook": "DASHBOARD",
+    "kpi_label": "Dashboard",
+    "kpi": "1 page",
+    "template": "checklist",
+    "viz_items": [
+      "One page: spend, revenue, MER",
+      "Decisions logged, next test queued"
+    ],
+    "bubble": "dashboard",
+    "en_words": 40,
+    "ar_words": 34,
+    "ratio": 0.85
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Ecommerce and Lead Gen Applications.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: تطبيقات التجارة والليدز.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 17",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 16,
+    "ar_words": 10,
+    "ratio": 0.625
+  }
+]
