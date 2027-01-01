@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Same product, same price. Why does one brand win? Competitive advantage answers three questions: why you, why now, why believe. It can be speed, proof, specialization, price architecture, service, or a story competitors cannot copy honestly.",
+    "arabic": "نفس المنتج ونفس السعر. ليه براند واحد بيكسب؟ الميزة التنافسية بتجاوب على تلات أسئلة: ليه انت وليه دلوقتي وليه نصدقك. ممكن تبقى سرعة أو دليل أو تخصص أو هيكل أسعار أو خدمة أو قصة المنافسين ما يقدروش يقلدوها بصدق.",
+    "headline": "Advantage must be provable",
+    "rehook": "POSITIONING BEATS BUDGET",
+    "kpi_label": "Questions",
+    "kpi": "3",
+    "template": "funnel",
+    "viz_items": [
+      "Advantage must be provable",
+      "Speed, proof, specialization, story"
+    ],
+    "bubble": "why you?",
+    "en_words": 36,
+    "ar_words": 39,
+    "ratio": 1.083
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Strengths and weaknesses are internal. Opportunities and threats are external. A S W O T is useless unless each line becomes a decision, a test, or a message. If it changes nothing, it is decoration for a presentation nobody remembers.",
+    "arabic": "نقاط القوة والضعف داخلية. والفرص والتهديدات خارجية. التحليل الرباعي ملوش قيمة لو كل سطر ما بقاش قرار أو اختبار أو رسالة. لو ما غيّرش حاجة يبقى زينة في عرض تقديمي محدش هيفتكره.",
+    "headline": "Internal versus external truth",
+    "rehook": "SWOT DECIDES",
+    "kpi_label": "Decisions",
+    "kpi": "4",
+    "template": "cards",
+    "viz_items": [
+      "Internal versus external truth",
+      "Every line becomes a decision"
+    ],
+    "bubble": "SWOT decides",
+    "en_words": 40,
+    "ar_words": 32,
+    "ratio": 0.8
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Split the market by need, budget, urgency, geography, and behavior. One message for everyone is a message that moves no one. Segments let you say the exact right thing to the exact right person at the exact right moment.",
+    "arabic": "قسّم السوق حسب الحاجة والميزانية والإلحاح والمكان والسلوك. رسالة واحدة للكل هي رسالة ما بتحركش حد. الشرائح بتخليك تقول الكلام الصح بالظبط للشخص الصح بالظبط في اللحظة الصح بالظبط.",
+    "headline": "Need, budget, urgency, behavior",
+    "rehook": "SEGMENT SHARP",
+    "kpi_label": "Segments",
+    "kpi": "5",
+    "template": "steps",
+    "viz_items": [
+      "Need, budget, urgency, behavior",
+      "One message moves no one"
+    ],
+    "bubble": "segment sharp",
+    "en_words": 39,
+    "ar_words": 29,
+    "ratio": 0.744
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "A persona is not age and gender. It is a person with a trigger, a fear, a desired identity, objections, and words they actually say at midnight. Write those words down. They become your hooks, your headlines, and your landing page.",
+    "arabic": "الشخصية مش سن ونوع. دي إنسان عنده محفز وخوف وهوية عايز يوصلها واعتراضات وكلمات بيقولها فعلا نص الليل. اكتب الكلمات دي. هتبقى الهوكات والعناوين وصفحة الهبوط بتاعتك.",
+    "headline": "Trigger, fear, desired identity",
+    "rehook": "REAL PERSONA",
+    "kpi_label": "Persona layers",
+    "kpi": "5",
+    "template": "gauge",
+    "viz_items": [
+      "Trigger, fear, desired identity",
+      "Words they actually say"
+    ],
+    "bubble": "real persona",
+    "en_words": 41,
+    "ar_words": 27,
+    "ratio": 0.659
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Targeting today flipped. Platforms find people using A I. You supply the signal: creative angle, landing page, offer, and clean conversion data. Broad targeting with sharp creative beats narrow targeting with weak creative almost every time now.",
+    "arabic": "الاستهداف اتقلب النهاردة. المنصات بتلاقي الناس بالذكاء الاصطناعي. وانت بتدي الإشارة: زاوية الكريتيف وصفحة الهبوط والعرض وبيانات تحويل نظيفة. استهداف واسع بكريتيف حاد بيكسب استهداف ضيق بكريتيف ضعيف تقريبا كل مرة دلوقتي.",
+    "headline": "Platforms find people for you",
+    "rehook": "SIGNAL > TARGETING",
+    "kpi_label": "Signal inputs",
+    "kpi": "4",
+    "template": "vs",
+    "viz_items": [
+      "Platforms find people for you",
+      "You supply signal and creative"
+    ],
+    "bubble": "signal > targeting",
+    "en_words": 37,
+    "ar_words": 32,
+    "ratio": 0.865
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Compress strategy into one positioning sentence: for this person, unlike that alternative, we deliver this outcome because of this proof. If the team cannot repeat it, the market will never remember it. Clarity is a media efficiency multiplier.",
+    "arabic": "اضغط الاستراتيجية في جملة تموضع واحدة: للشخص ده وعلى عكس البديل ده بنوصل النتيجة دي بسبب الدليل ده. لو الفريق ما يقدرش يكررها السوق عمره ما هيفتكرها. الوضوح مضاعف لكفاءة الميديا.",
+    "headline": "For who, unlike what, because",
+    "rehook": "ONE SENTENCE",
+    "kpi_label": "Sentence",
+    "kpi": "1",
+    "template": "bars",
+    "viz_items": [
+      "For who, unlike what, because",
+      "One sentence the team repeats"
+    ],
+    "bubble": "one sentence",
+    "en_words": 38,
+    "ar_words": 31,
+    "ratio": 0.816
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Test message market fit with small spend on one sharp segment. Watch response quality, not just clicks: comments, saves, qualified messages. A message that resonates cheaply at small scale is the one worth feeding real budget later.",
+    "arabic": "اختبر ملاءمة الرسالة للسوق بصرف صغير على شريحة حادة واحدة. راقب جودة الرد مش النقرات بس: تعليقات وحفظ ورسائل مؤهلة. الرسالة اللي بتلقى صدى رخيص على مقاس صغير هي اللي تستاهل ميزانية حقيقية بعدين.",
+    "headline": "Small spend, sharp segment",
+    "rehook": "TEST SMALL",
+    "kpi_label": "Test budget",
+    "kpi": "300 EGP",
+    "template": "ladder",
+    "viz_items": [
+      "Small spend, sharp segment",
+      "Response rate tells the truth"
+    ],
+    "bubble": "test small",
+    "en_words": 37,
+    "ar_words": 34,
+    "ratio": 0.919
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Put it on one page: advantage, segment, persona, positioning, message, metric. That page briefs every campaign, every creative, every landing page. Strategy stops being a meeting and becomes the filter for every decision you make daily.",
+    "arabic": "حطها في صفحة واحدة: ميزة وشريحة وشخصية وتموضع ورسالة ومقياس. الصفحة دي بتوجه كل حملة وكل كريتيف وكل صفحة هبوط. الاستراتيجية بتبطل تبقى اجتماع وبتبقى الفلتر لكل قرار بتاخده يوميا.",
+    "headline": "Advantage, segment, persona",
+    "rehook": "ONE PAGE",
+    "kpi_label": "Page",
+    "kpi": "1",
+    "template": "checklist",
+    "viz_items": [
+      "Advantage, segment, persona",
+      "Positioning, message, metric"
+    ],
+    "bubble": "one page",
+    "en_words": 36,
+    "ar_words": 30,
+    "ratio": 0.833
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Meta and TikTok Media Buying.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: شراء ميديا ميتا وتيك توك.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 04",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 16,
+    "ar_words": 12,
+    "ratio": 0.75
+  }
+]
