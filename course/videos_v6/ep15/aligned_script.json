@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Part fifteen: the campaign build S O P. Standard operating procedures turn launches from memory and mood into a repeatable system. Same quality, every account, every time, even at midnight before a sale. Checklists beat memory, especially under pressure.",
+    "arabic": "الجزء الخمستاشر إجراء بناء الحملة. الإجراءات القياسية بتحول الإطلاقات من ذاكرة ومزاج لنظام قابل للتكرار. نفس الجودة وكل حساب وكل مرة حتى نص الليل قبل تخفيض. القوائم بتكسب الذاكرة خصوصا تحت الضغط.",
+    "headline": "Same quality, every launch",
+    "rehook": "CHECKLISTS BEAT MEMORY",
+    "kpi_label": "SOP",
+    "kpi": "1",
+    "template": "funnel",
+    "viz_items": [
+      "Same quality, every launch",
+      "Checklists beat memory under pressure"
+    ],
+    "bubble": "SOP",
+    "en_words": 39,
+    "ar_words": 32,
+    "ratio": 0.821
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Every build starts with a one page brief: objective, audience, offer, budget, dates, landing page, and one success metric written down. If the brief cannot be written, the campaign cannot be judged. No brief, no build, no exceptions for urgent requests.",
+    "arabic": "كل بناء بيبدأ بموجز صفحة واحدة: هدف وجمهور وعرض وميزانية وتواريخ وصفحة هبوط ومقياس نجاح واحد مكتوب. لو الموجز ما يتكتبش الحملة ما تتحكمش. مفيش موجز مفيش بناء ومفيش استثناءات لطلبات عاجلة.",
+    "headline": "Objective, audience, offer, budget",
+    "rehook": "BRIEF",
+    "kpi_label": "Brief",
+    "kpi": "1 page",
+    "template": "cards",
+    "viz_items": [
+      "Objective, audience, offer, budget",
+      "One success metric, written down"
+    ],
+    "bubble": "brief",
+    "en_words": 41,
+    "ar_words": 32,
+    "ratio": 0.78
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Install tracking before creative: Google Tag Manager, platform pixels, Conversions A P I or server events, and enhanced conversions where available. Fire test events, verify deduplication and value, and screenshot the proof. Spending before tracking works is donating to the platform.",
+    "arabic": "ركّب التتبع قبل الكريتيف: مدير علامات جوجل وبكسلات المنصات وواجهة تحويلات الخادم أو أحداث خادم وتحويلات محسنة لما متاحة. أطلق أحداث اختبار واتأكد من إزالة التكرار والقيمة وصوّر الدليل. الصرف قبل ما التتبع يشتغل تبرع للمنصة.",
+    "headline": "GTM, pixel, CAPI, server events",
+    "rehook": "TRACKING",
+    "kpi_label": "Test events",
+    "kpi": "5",
+    "template": "steps",
+    "viz_items": [
+      "GTM, pixel, CAPI, server events",
+      "Test events before spending"
+    ],
+    "bubble": "tracking",
+    "en_words": 41,
+    "ar_words": 36,
+    "ratio": 0.878
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Use one U T M template everywhere: source, medium, campaign, content, term. Name campaigns so a human and a spreadsheet both understand them months later: platform, objective, audience, offer, date. Future you is a different person. Leave them a map.",
+    "arabic": "استخدم قالب تتبع روابط واحد في كل مكان: مصدر ووسيط وحملة ومحتوى ومصطلح. سمّي الحملات بحيث إنسان وجدول بيانات يفهموها بعد شهور: منصة وهدف وجمهور وعرض وتاريخ. نفسك في المستقبل شخص مختلف. سيب لهم خريطة.",
+    "headline": "utm_source/medium/campaign/content",
+    "rehook": "UTM + NAMING",
+    "kpi_label": "UTM fields",
+    "kpi": "5",
+    "template": "gauge",
+    "viz_items": [
+      "utm_source/medium/campaign/content",
+      "Names humans and spreadsheets read"
+    ],
+    "bubble": "UTM + naming",
+    "en_words": 40,
+    "ar_words": 35,
+    "ratio": 0.875
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Quality check every asset: specs, safe zones, captions, spelling, claims, and prices. Then test the landing page on a real phone: speed, layout, form submission, thank you page, and tracking firing. Most campaign failures are boring technical failures wearing a creative costume.",
+    "arabic": "افحص جودة كل أصل: مواصفات ومناطق آمنة وكابشن وإملاء وادعاءات وأسعار. بعدين اختبر صفحة الهبوط على موبايل حقيقي: سرعة وتخطيط وإرسال نموذج وصفحة شكر وإطلاق تتبع. أغلب فشل الحملات فشل تقني ممل لابس بدلة كريتيف.",
+    "headline": "Specs, safe zones, captions, claims",
+    "rehook": "QA",
+    "kpi_label": "QA checks",
+    "kpi": "10",
+    "template": "vs",
+    "viz_items": [
+      "Specs, safe zones, captions, claims",
+      "Page speed, mobile, form test"
+    ],
+    "bubble": "QA",
+    "en_words": 42,
+    "ar_words": 35,
+    "ratio": 0.833
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Set budget, schedule, and guardrails deliberately: daily caps, start and end dates, location and placement exclusions, and automated alerts for overspend or zero conversions. Guardrails are what let you sleep while campaigns run. Without them, you are the alert system.",
+    "arabic": "حط ميزانية وجدول وحواجز بقصد: سقوف يومية وتواريخ بداية ونهاية واستبعادات مكان ومواضع وتنبيهات تلقائية لصرف زائد أو صفر تحويلات. الحواجز هي اللي بتخليك تنام والحملات شغالة. من غيرها انت نظام التنبيه.",
+    "headline": "Daily caps, start/end dates",
+    "rehook": "GUARDRAILS",
+    "kpi_label": "Alerts",
+    "kpi": "3",
+    "template": "bars",
+    "viz_items": [
+      "Daily caps, start/end dates",
+      "Alerts for spend and zero conversions"
+    ],
+    "bubble": "guardrails",
+    "en_words": 40,
+    "ar_words": 32,
+    "ratio": 0.8
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Launch in sequence: soft launch at controlled budget, verify delivery, impressions, clicks, and tracked events in analytics, then open the budget. The first hours are for catching mistakes cheaply. Scaling an unverified campaign just makes the same mistake bigger.",
+    "arabic": "أطلق بتسلسل: إطلاق هادي بميزانية متحكم فيها واتأكد من التسليم والظهور والنقرات والأحداث المتتبعة في التحليلات وبعدين افتح الميزانية. أول ساعات لاصطياد الأخطاء رخيص. تكبير حملة غير متأكد منها بيكبر نفس الخطأ بس.",
+    "headline": "Soft launch, verify delivery",
+    "rehook": "SOFT LAUNCH",
+    "kpi_label": "Soft launch",
+    "kpi": "1 day",
+    "template": "ladder",
+    "viz_items": [
+      "Soft launch, verify delivery",
+      "Scale only after signal check"
+    ],
+    "bubble": "soft launch",
+    "en_words": 39,
+    "ar_words": 33,
+    "ratio": 0.846
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Close with a build log: links, settings, owners, kill and scale rules, and reporting cadence. The test of a real S O P is simple. Another operator can run the account from your document without calling you. That is how agencies scale.",
+    "arabic": "اقفل بسجل بناء: روابط وإعدادات ومالكين وقواعد قتل وتكبير وإيقاع تقارير. اختبار الإجراء الحقيقي بسيط. مشغل تاني يقدر يدير الحساب من مستندك من غير ما يكلمك. كده الوكالات بتكبر.",
+    "headline": "Build log, links, owners",
+    "rehook": "HANDOVER",
+    "kpi_label": "Handover",
+    "kpi": "100%",
+    "template": "checklist",
+    "viz_items": [
+      "Build log, links, owners",
+      "Anyone can run it without you"
+    ],
+    "bubble": "handover",
+    "en_words": 42,
+    "ar_words": 29,
+    "ratio": 0.69
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Manage, Analyze, Optimize: Metrics.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: إدارة وتحليل وتحسين المقاييس.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 16",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 15,
+    "ar_words": 11,
+    "ratio": 0.733
+  }
+]
