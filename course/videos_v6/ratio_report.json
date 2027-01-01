@@ -1,0 +1,233 @@
+[
+  {
+    "episode": 1,
+    "title": "From Zero to First Client",
+    "scenes": 9,
+    "en": 329,
+    "ar": 272,
+    "ratio": 0.827,
+    "min_ratio": 0.721,
+    "max_ratio": 0.949,
+    "out_of_gate": []
+  },
+  {
+    "episode": 2,
+    "title": "Study the Business First",
+    "scenes": 9,
+    "en": 312,
+    "ar": 253,
+    "ratio": 0.811,
+    "min_ratio": 0.684,
+    "max_ratio": 0.917,
+    "out_of_gate": []
+  },
+  {
+    "episode": 3,
+    "title": "Marketing Strategy Core",
+    "scenes": 9,
+    "en": 320,
+    "ar": 266,
+    "ratio": 0.831,
+    "min_ratio": 0.659,
+    "max_ratio": 1.083,
+    "out_of_gate": []
+  },
+  {
+    "episode": 4,
+    "title": "Meta and TikTok Media Buying",
+    "scenes": 9,
+    "en": 311,
+    "ar": 259,
+    "ratio": 0.833,
+    "min_ratio": 0.714,
+    "max_ratio": 0.943,
+    "out_of_gate": []
+  },
+  {
+    "episode": 5,
+    "title": "Content Creator System",
+    "scenes": 9,
+    "en": 316,
+    "ar": 266,
+    "ratio": 0.842,
+    "min_ratio": 0.667,
+    "max_ratio": 1.0,
+    "out_of_gate": []
+  },
+  {
+    "episode": 6,
+    "title": "Ads Creative and Offers",
+    "scenes": 9,
+    "en": 309,
+    "ar": 253,
+    "ratio": 0.819,
+    "min_ratio": 0.643,
+    "max_ratio": 1.0,
+    "out_of_gate": []
+  },
+  {
+    "episode": 7,
+    "title": "Grow the Brand",
+    "scenes": 9,
+    "en": 293,
+    "ar": 240,
+    "ratio": 0.819,
+    "min_ratio": 0.643,
+    "max_ratio": 0.909,
+    "out_of_gate": []
+  },
+  {
+    "episode": 8,
+    "title": "The Operator Playbook",
+    "scenes": 9,
+    "en": 308,
+    "ar": 265,
+    "ratio": 0.86,
+    "min_ratio": 0.714,
+    "max_ratio": 0.941,
+    "out_of_gate": []
+  },
+  {
+    "episode": 9,
+    "title": "Marketing Foundations Deep",
+    "scenes": 9,
+    "en": 328,
+    "ar": 261,
+    "ratio": 0.796,
+    "min_ratio": 0.703,
+    "max_ratio": 0.854,
+    "out_of_gate": []
+  },
+  {
+    "episode": 10,
+    "title": "Meta Ads 2026: Andromeda and Advantage+",
+    "scenes": 9,
+    "en": 348,
+    "ar": 284,
+    "ratio": 0.816,
+    "min_ratio": 0.727,
+    "max_ratio": 0.972,
+    "out_of_gate": []
+  },
+  {
+    "episode": 11,
+    "title": "Google Ads: AI Max and Performance Max",
+    "scenes": 9,
+    "en": 350,
+    "ar": 275,
+    "ratio": 0.786,
+    "min_ratio": 0.711,
+    "max_ratio": 1.0,
+    "out_of_gate": []
+  },
+  {
+    "episode": 12,
+    "title": "TikTok Ads: Smart+ and GMV Max",
+    "scenes": 9,
+    "en": 325,
+    "ar": 279,
+    "ratio": 0.858,
+    "min_ratio": 0.718,
+    "max_ratio": 1.028,
+    "out_of_gate": []
+  },
+  {
+    "episode": 13,
+    "title": "Snapchat Ads",
+    "scenes": 9,
+    "en": 352,
+    "ar": 273,
+    "ratio": 0.776,
+    "min_ratio": 0.6,
+    "max_ratio": 0.857,
+    "out_of_gate": []
+  },
+  {
+    "episode": 14,
+    "title": "LinkedIn Ads for B2B",
+    "scenes": 9,
+    "en": 338,
+    "ar": 254,
+    "ratio": 0.751,
+    "min_ratio": 0.714,
+    "max_ratio": 0.806,
+    "out_of_gate": []
+  },
+  {
+    "episode": 15,
+    "title": "Campaign Build SOP",
+    "scenes": 9,
+    "en": 339,
+    "ar": 275,
+    "ratio": 0.811,
+    "min_ratio": 0.69,
+    "max_ratio": 0.878,
+    "out_of_gate": []
+  },
+  {
+    "episode": 16,
+    "title": "Manage, Analyze, Optimize: Metrics",
+    "scenes": 9,
+    "en": 347,
+    "ar": 280,
+    "ratio": 0.807,
+    "min_ratio": 0.625,
+    "max_ratio": 0.884,
+    "out_of_gate": []
+  },
+  {
+    "episode": 17,
+    "title": "Ecommerce and Lead Gen Applications",
+    "scenes": 9,
+    "en": 316,
+    "ar": 263,
+    "ratio": 0.832,
+    "min_ratio": 0.647,
+    "max_ratio": 1.0,
+    "out_of_gate": []
+  },
+  {
+    "episode": 18,
+    "title": "Pharma Supplements Compliant + Local Business",
+    "scenes": 9,
+    "en": 311,
+    "ar": 263,
+    "ratio": 0.846,
+    "min_ratio": 0.725,
+    "max_ratio": 1.0,
+    "out_of_gate": []
+  },
+  {
+    "episode": 19,
+    "title": "Apps and B2B Applications",
+    "scenes": 9,
+    "en": 316,
+    "ar": 271,
+    "ratio": 0.858,
+    "min_ratio": 0.706,
+    "max_ratio": 1.0,
+    "out_of_gate": []
+  },
+  {
+    "episode": 20,
+    "title": "AI Tools, Smart Assistant, Community Updates",
+    "scenes": 9,
+    "en": 321,
+    "ar": 271,
+    "ratio": 0.844,
+    "min_ratio": 0.706,
+    "max_ratio": 1.0,
+    "out_of_gate": []
+  },
+  {
+    "episode": 21,
+    "title": "BONUS: Retention Marketing + Best Sources",
+    "scenes": 9,
+    "en": 330,
+    "ar": 267,
+    "ratio": 0.809,
+    "min_ratio": 0.675,
+    "max_ratio": 0.952,
+    "out_of_gate": []
+  }
+]
