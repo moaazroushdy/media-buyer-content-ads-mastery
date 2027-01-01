@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Great product, dead ad. Which one is broken? Value rises with dream outcome and belief, and falls with time and effort. Improve the offer before you raise the budget, because budget only amplifies the equation you already have.",
+    "arabic": "منتج عظيم وإعلان ميت. أنهي فيهم المكسور؟ القيمة بتزيد بالنتيجة الحلم والتصديق وبتقل بالوقت والمجهود. حسّن العرض قبل ما تعلي الميزانية لأن الميزانية بتكبر المعادلة اللي عندك خلاص بس.",
+    "headline": "Dream outcome times belief",
+    "rehook": "OFFER BEFORE BUDGET",
+    "kpi_label": "Value levers",
+    "kpi": "4",
+    "template": "funnel",
+    "viz_items": [
+      "Dream outcome times belief",
+      "Divided by time and effort"
+    ],
+    "bubble": "value equation",
+    "en_words": 38,
+    "ar_words": 29,
+    "ratio": 0.763
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Claims attract attention, proof converts it. Stack demonstration, numbers, testimonials, guarantees, and process transparency in that order. Every claim in the ad should have a proof asset ready on the page it lands on. No orphan claims.",
+    "arabic": "الادعاءات بتشد الانتباه والدليل بيحوله. رص العرض العملي والأرقام والشهادات والضمانات وشفافية العملية بالترتيب ده. كل ادعاء في الإعلان لازم يكون له أصل دليل جاهز في الصفحة اللي بينزل عليها. مفيش ادعاءات يتيمة.",
+    "headline": "Demo, numbers, testimonials",
+    "rehook": "PROOF CONVERTS",
+    "kpi_label": "Proof layers",
+    "kpi": "5",
+    "template": "cards",
+    "viz_items": [
+      "Demo, numbers, testimonials",
+      "Guarantee and process transparency"
+    ],
+    "bubble": "proof converts",
+    "en_words": 37,
+    "ar_words": 33,
+    "ratio": 0.892
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "A guarantee must be specific, conditional, and survivable for the business. Money back if no first client works because the outcome is clear and the risk feels removed. Vague guarantees create suspicion. Precise guarantees create buyers.",
+    "arabic": "الضمان لازم يكون محدد ومشروط وقابل للتحمل للبيزنس. استرداد الفلوس لو مفيش أول عميل بيشتغل لأن النتيجة واضحة والمخاطرة شكلها اتشالت. الضمانات الغامضة بتخلق شك. والضمانات الدقيقة بتخلق مشترين.",
+    "headline": "Specific, conditional, survivable",
+    "rehook": "PRECISE GUARANTEE",
+    "kpi_label": "Guarantee",
+    "kpi": "100%",
+    "template": "steps",
+    "viz_items": [
+      "Specific, conditional, survivable",
+      "Risk removed, trust created"
+    ],
+    "bubble": "precise guarantee",
+    "en_words": 36,
+    "ar_words": 29,
+    "ratio": 0.806
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Ad promise, page headline, and first screen must say the same thing in the same words. Mismatch is a silent tax on every click you paid for. Message match is the cheapest conversion lift in all of media buying.",
+    "arabic": "وعد الإعلان وعنوان الصفحة وأول شاشة لازم يقولوا نفس الحاجة بنفس الكلمات. عدم التطابق ضريبة صامتة على كل نقرة دفعت تمنها. تطابق الرسالة أرخص رفع تحويل في الميديا باينج كله.",
+    "headline": "Ad promise equals page headline",
+    "rehook": "MESSAGE MATCH",
+    "kpi_label": "Match",
+    "kpi": "100%",
+    "template": "gauge",
+    "viz_items": [
+      "Ad promise equals page headline",
+      "Mismatch is a silent tax"
+    ],
+    "bubble": "message match",
+    "en_words": 39,
+    "ar_words": 30,
+    "ratio": 0.769
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Build an angles bank before fatigue forces you: pain, myth, comparison, demonstration, founder story, customer story. Each angle is a different door into the same offer. When one door closes, you open another instead of panicking.",
+    "arabic": "ابني بنك زوايا قبل ما التعب يجبرك: ألم وخرافة ومقارنة وعرض عملي وقصة مؤسس وقصة عميل. كل زاوية باب مختلف لنفس العرض. لما باب يقفل بتفتح غيره بدل ما تذعر.",
+    "headline": "Pain, myth, comparison, demo",
+    "rehook": "ANGLES BANK",
+    "kpi_label": "Angles",
+    "kpi": "6",
+    "template": "vs",
+    "viz_items": [
+      "Pain, myth, comparison, demo",
+      "Founder story, customer story"
+    ],
+    "bubble": "angles bank",
+    "en_words": 36,
+    "ar_words": 30,
+    "ratio": 0.833
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Design the first frame like a thumbnail: readable muted, in one second, product, problem, and promise visible. Most impressions never become views. The frame zero is your real headline, and it works while the sound is still off.",
+    "arabic": "صمم أول فريم زي الثمبنيل: يتقري صامت في ثانية واحدة والمنتج والمشكلة والوعد باينين. أغلب مرات الظهور عمرها ما بتبقى مشاهدات. الفريم صفر هو عنوانك الحقيقي وبيشتغل والصوت لسه مقفول.",
+    "headline": "Readable muted, in one second",
+    "rehook": "FRAME ZERO",
+    "kpi_label": "Read time",
+    "kpi": "1s",
+    "template": "bars",
+    "viz_items": [
+      "Readable muted, in one second",
+      "Product, problem, promise visible"
+    ],
+    "bubble": "frame zero",
+    "en_words": 38,
+    "ar_words": 30,
+    "ratio": 0.789
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "When frequency rises and response falls, do not beg the algorithm. Ship new angles, new faces, new proof, new formats. Fatigue is a production problem with a production solution. Winners always need replacements warming up behind them.",
+    "arabic": "لما التكرار يعلى والرد يقل ما تتحايلش على الخوارزمية. انشر زوايا جديدة ووجوه جديدة ودليل جديد وصيغ جديدة. التعب مشكلة إنتاج وحلها إنتاج. الفائزين دايما محتاجين بدلاء بيسخنوا وراهم.",
+    "headline": "Frequency up, response down",
+    "rehook": "FATIGUE = PRODUCE",
+    "kpi_label": "Fresh angles",
+    "kpi": "5",
+    "template": "ladder",
+    "viz_items": [
+      "Frequency up, response down",
+      "Ship new angles, not excuses"
+    ],
+    "bubble": "fatigue = produce",
+    "en_words": 37,
+    "ar_words": 29,
+    "ratio": 0.784
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Checklist before spend: offer equation improved, proof stacked, guarantee precise, page matched, angles banked, frame zero readable. Then budget becomes fuel instead of tuition. Creative and offer together are the real targeting system now.",
+    "arabic": "قائمة قبل الصرف: معادلة عرض محسنة ودليل مترص وضمان دقيق وصفحة متطابقة وزوايا في البنك وفريم صفر يتقري. بعدين الميزانية بتبقى وقود بدل مصاريف تعليم. الكريتيف والعرض مع بعض هم نظام الاستهداف الحقيقي دلوقتي.",
+    "headline": "Equation, proof, guarantee",
+    "rehook": "CHECKLIST",
+    "kpi_label": "Checks",
+    "kpi": "6",
+    "template": "checklist",
+    "viz_items": [
+      "Equation, proof, guarantee",
+      "Match, angles, frame zero"
+    ],
+    "bubble": "checklist",
+    "en_words": 34,
+    "ar_words": 34,
+    "ratio": 1.0
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Grow the Brand.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: نمو البراند.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 07",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 14,
+    "ar_words": 9,
+    "ratio": 0.643
+  }
+]
