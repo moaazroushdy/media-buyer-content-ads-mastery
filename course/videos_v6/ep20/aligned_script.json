@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "A I does the ads now. What is left for the media buyer? Automation runs delivery, bidding, and variant generation. Humans own strategy, offer, taste, ethics, and the final call. The job moved up the value chain, not out of existence.",
+    "arabic": "الذكاء الاصطناعي بيعمل الإعلانات دلوقتي. إيه اللي فاضل للميديا باير؟ الأتمتة بتدير التسليم والمزايدة وتوليد النسخ. البشر مالكين الاستراتيجية والعرض والذوق والأخلاق والقرار الأخير. الشغل طلع في سلسلة القيمة مش خرج من الوجود.",
+    "headline": "Automation runs delivery",
+    "rehook": "JUDGMENT IS THE JOB",
+    "kpi_label": "Automated",
+    "kpi": "90%",
+    "template": "funnel",
+    "viz_items": [
+      "Automation runs delivery",
+      "Humans own strategy and taste"
+    ],
+    "bubble": "job moved up",
+    "en_words": 41,
+    "ar_words": 33,
+    "ratio": 0.805
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Use A I for angles, scripts, hooks, and variant production at speed. Humans pick winners, enforce brand guardrails, and verify every claim and price. Generated options are cheap. Judgment about which option deserves budget is the scarce skill.",
+    "arabic": "استخدم الذكاء الاصطناعي للزوايا والسكريبتات والهوكات وإنتاج النسخ بسرعة. البشر بيختاروا الفائزين وبيفرضوا حدود البراند وبيتحققوا من كل ادعاء وسعر. الخيارات المولدة رخيصة. الحكم على أنهي خيار يستاهل ميزانية هو المهارة النادرة.",
+    "headline": "Angles, scripts, variants at speed",
+    "rehook": "AI DRAFTS, HUMAN PICKS",
+    "kpi_label": "Variants",
+    "kpi": "20",
+    "template": "cards",
+    "viz_items": [
+      "Angles, scripts, variants at speed",
+      "Human picks, brand guardrails"
+    ],
+    "bubble": "AI drafts, human picks",
+    "en_words": 38,
+    "ar_words": 32,
+    "ratio": 0.842
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "A I mines competitors, reviews, and comments in minutes, and summarizes performance patterns you would miss. Always check sources before acting, because fluent summaries can hide invented details. Speed plus verification beats speed alone, every time.",
+    "arabic": "الذكاء الاصطناعي بينقب المنافسين والتقييمات والتعليقات في دقايق وبيلخص أنماط أداء كنت هتفوتها. اتأكد دايما من المصادر قبل التصرف لأن ملخصات سلسة تقدر تخبي تفاصيل مخترعة. سرعة زائد تحقق بيكسب سرعة لوحدها كل مرة.",
+    "headline": "Competitor mining, review mining",
+    "rehook": "VERIFY SOURCES",
+    "kpi_label": "Research time",
+    "kpi": "10 min",
+    "template": "steps",
+    "viz_items": [
+      "Competitor mining, review mining",
+      "Summaries with source checking"
+    ],
+    "bubble": "verify sources",
+    "en_words": 36,
+    "ar_words": 34,
+    "ratio": 0.944
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Build a smart assistant on your own S O Ps: briefs drafted, checklists generated, reports summarized, naming applied. Train it on your documents and examples, not generic internet advice. Your system, accelerated, is worth more than a new tool weekly.",
+    "arabic": "ابني مساعد ذكي على إجراءاتك انت: موجزات مسودة وقوائم مولدة وتقارير ملخصة وتسمية مطبقة. دربه على مستنداتك وأمثلتك مش نصايح إنترنت عامة. نظامك وهو متسرع قيمته أكتر من أداة جديدة أسبوعيا.",
+    "headline": "Briefs, checklists, reports drafted",
+    "rehook": "YOUR SOPS, FASTER",
+    "kpi_label": "Tasks assisted",
+    "kpi": "12",
+    "template": "gauge",
+    "viz_items": [
+      "Briefs, checklists, reports drafted",
+      "Templates trained on your SOPs"
+    ],
+    "bubble": "your SOPs, faster",
+    "en_words": 40,
+    "ar_words": 31,
+    "ratio": 0.775
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Guardrails are non negotiable: no fake proof, no fake reviews, no invented numbers, disclose A I where required, verify claims, stay compliant. One dishonest shortcut can burn the brand and the ad account together. Trust is the asset.",
+    "arabic": "الحواجز غير قابلة للتفاوض: مفيش دليل مزيف ولا تقييمات مزيفة ولا أرقام مخترعة وافصح عن الذكاء الاصطناعي لما مطلوب واتحقق من الادعاءات وافضل ممتثل. اختصار غير صادق واحد يقدر يحرق البراند وحساب الإعلانات مع بعض. الثقة هي الأصل.",
+    "headline": "No fake proof, no fake reviews",
+    "rehook": "NO FAKE PROOF",
+    "kpi_label": "Fake proof",
+    "kpi": "0",
+    "template": "vs",
+    "viz_items": [
+      "No fake proof, no fake reviews",
+      "Disclose, verify, stay compliant"
+    ],
+    "bubble": "no fake proof",
+    "en_words": 38,
+    "ar_words": 38,
+    "ratio": 1.0
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Communities are your early warning system: platform groups, practitioner chats, local media buyer circles. Algorithm changes, bugs, and policy shifts surface there before official blogs. Contribute value, ask precise questions, and verify before you rebuild campaigns.",
+    "arabic": "المجتمعات نظام إنذارك المبكر: مجموعات منصات وشاتات ممارسين ودوائر ميديا باير محلية. تغييرات خوارزمية وأعطال وتحولات سياسة بتظهر هناك قبل المدونات الرسمية. ساهم بقيمة واسأل أسئلة دقيقة واتحقق قبل ما تعيد بناء حملات.",
+    "headline": "Platform groups, practitioner chats",
+    "rehook": "EARLY WARNING",
+    "kpi_label": "Communities",
+    "kpi": "5",
+    "template": "bars",
+    "viz_items": [
+      "Platform groups, practitioner chats",
+      "Changes surface there first"
+    ],
+    "bubble": "early warning",
+    "en_words": 36,
+    "ar_words": 33,
+    "ratio": 0.917
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Stay current with a system, not anxiety: weekly changelog review, monthly test of one new feature with a small budget, quarterly strategy reset. New features are hypotheses until your numbers prove them on your account, your market, your margin.",
+    "arabic": "افضل محدث بنظام مش قلق: مراجعة سجل تغييرات أسبوعية واختبار شهري لميزة جديدة واحدة بميزانية صغيرة وإعادة ضبط استراتيجية ربع سنوية. الميزات الجديدة فرضيات لحد ما أرقامك تثبتها على حسابك وسوقك وهامشك.",
+    "headline": "Weekly platform changelog review",
+    "rehook": "TEST, DON'T CHASE",
+    "kpi_label": "Features tested",
+    "kpi": "1/month",
+    "template": "ladder",
+    "viz_items": [
+      "Weekly platform changelog review",
+      "Monthly test of one new feature"
+    ],
+    "bubble": "test, don't chase",
+    "en_words": 39,
+    "ar_words": 32,
+    "ratio": 0.821
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "The operator's future is strategy, creative judgment, numbers, and trust, amplified by A I and community. Course complete, practice begins. Build the map, run the tests, log the decisions, and let evidence, not hype, promote you.",
+    "arabic": "مستقبل المشغل استراتيجية وحكم كريتيف وأرقام وثقة متضخمة بالذكاء الاصطناعي والمجتمع. الكورس خلص والممارسة بتبدأ. ابني الخريطة وشغّل الاختبارات وسجل القرارات وخلي الدليل مش الضجيج يرقيك.",
+    "headline": "Strategy, creative, numbers, trust",
+    "rehook": "PRACTICE BEGINS",
+    "kpi_label": "Course parts",
+    "kpi": "20",
+    "template": "checklist",
+    "viz_items": [
+      "Strategy, creative, numbers, trust",
+      "Course complete, practice begins"
+    ],
+    "bubble": "practice begins",
+    "en_words": 36,
+    "ar_words": 26,
+    "ratio": 0.722
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: BONUS: Retention Marketing + Best Sources.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: بونص تسويق الاحتفاظ وأحسن المصادر.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 21",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 17,
+    "ar_words": 12,
+    "ratio": 0.706
+  }
+]
