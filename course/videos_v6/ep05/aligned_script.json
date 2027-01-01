@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Posting daily, growing never. What is missing? Decide who you are on camera: expert, friend, challenger, or storyteller. One character, repeated clearly, becomes a brand asset people recognize in half a second while scrolling at full speed.",
+    "arabic": "بتنشر كل يوم ومش بتكبر أبدا. إيه الناقص؟ قرر انت مين قدام الكاميرا: خبير ولا صديق ولا متحدي ولا راوي قصص. شخصية واحدة بتتكرر بوضوح بتبقى أصل براند الناس تعرفه في نص ثانية وهي بتقلب بسرعة كاملة.",
+    "headline": "Expert, friend, challenger, storyteller",
+    "rehook": "CHARACTER BEATS VOLUME",
+    "kpi_label": "Persona",
+    "kpi": "1",
+    "template": "funnel",
+    "viz_items": [
+      "Expert, friend, challenger, storyteller",
+      "One character, repeated clearly"
+    ],
+    "bubble": "one character",
+    "en_words": 37,
+    "ar_words": 37,
+    "ratio": 1.0
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Build fifty hooks from pains, myths, mistakes, comparisons, and before and after stories. A hook is a promise, and the video must pay it fast. A bank of hooks means you never stare at a blank screen on filming day again.",
+    "arabic": "ابني خمسين هوك من الآلام والخرافات والأخطاء والمقارنات وقصص قبل وبعد. الهوك وعد والفيديو لازم يدفعه بسرعة. بنك الهوكات يعني عمرك ما هتقف قدام شاشة فاضية يوم التصوير تاني.",
+    "headline": "Fifty hooks from real pains",
+    "rehook": "50 HOOKS",
+    "kpi_label": "Hooks",
+    "kpi": "50",
+    "template": "cards",
+    "viz_items": [
+      "Fifty hooks from real pains",
+      "Myths, mistakes, comparisons"
+    ],
+    "bubble": "50 hooks",
+    "en_words": 41,
+    "ar_words": 29,
+    "ratio": 0.707
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Even a thirty second ad needs structure: problem, tension, attempt, twist, lesson, call to action. Without a turn, it is just an announcement, and announcements get skipped. The twist is where attention turns into memory and shares.",
+    "arabic": "حتى إعلان تلاتين ثانية محتاج هيكل: مشكلة وتوتر ومحاولة وانقلاب ودرس ودعوة لاتخاذ إجراء. من غير انقلاب ده مجرد إعلان والإعلانات بتتخطى. الانقلاب هو مكان ما الانتباه بيتحول لذاكرة ومشاركات.",
+    "headline": "Problem, tension, attempt, twist",
+    "rehook": "NEED A TWIST",
+    "kpi_label": "Beats",
+    "kpi": "6",
+    "template": "steps",
+    "viz_items": [
+      "Problem, tension, attempt, twist",
+      "Lesson, then call to action"
+    ],
+    "bubble": "need a twist",
+    "en_words": 37,
+    "ar_words": 30,
+    "ratio": 0.811
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Film five hooks for one idea in one session. Cut winners into shorts, carousels, stories, and ads. Content is inventory, not daily panic. Batching protects quality, energy, and the calendar when client work explodes without warning.",
+    "arabic": "صوّر خمسة هوك لفكرة واحدة في جلسة واحدة. قطّع الفائزين لفيديوهات قصيرة وكاروسيل وستوري وإعلانات. المحتوى مخزون مش ذعر يومي. التصوير المجمع بيحمي الجودة والطاقة والتقويم لما شغل العملاء ينفجر من غير تحذير.",
+    "headline": "Film five hooks, one idea",
+    "rehook": "BATCH IT",
+    "kpi_label": "Hooks per idea",
+    "kpi": "5",
+    "template": "gauge",
+    "viz_items": [
+      "Film five hooks, one idea",
+      "Cut winners into every format"
+    ],
+    "bubble": "batch it",
+    "en_words": 36,
+    "ar_words": 33,
+    "ratio": 0.917
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Watch where people leave, second by second. Fix the exact moment, not the whole video. Shares and saves tell you identity value. Comments tell you the next episode. Retention graphs are free creative direction from thousands of strangers.",
+    "arabic": "شوف الناس بتخرج فين ثانية بثانية. صلّح اللحظة بالظبط مش الفيديو كله. المشاركات والحفظ بيقولولك قيمة الهوية. والتعليقات بتقولك الحلقة الجاية. رسوم الاحتفاظ توجيه كريتيف مجاني من آلاف الغرباء.",
+    "headline": "Where do people leave?",
+    "rehook": "FIX THAT SECOND",
+    "kpi_label": "Leave point",
+    "kpi": "7s",
+    "template": "vs",
+    "viz_items": [
+      "Where do people leave?",
+      "Fix the exact second"
+    ],
+    "bubble": "fix that second",
+    "en_words": 38,
+    "ar_words": 29,
+    "ratio": 0.763
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Repurpose the idea, never the exact file. TikTok wants native speed and sound, Reels wants polish and saves, Shorts wants loops and clarity. Same truth, three native dialects. Platforms reward content that feels born there, not imported.",
+    "arabic": "أعد استخدام الفكرة وعمرك ما تعيد استخدام نفس الملف. تيك توك عايز سرعة وصوت طبيعي وريلز عايز صقل وحفظ وشورتس عايز تكرار ووضوح. نفس الحقيقة بتلات لهجات طبيعية. المنصات بتكافئ المحتوى اللي شكله مولود هناك مش مستورد.",
+    "headline": "Same idea, native language",
+    "rehook": "NATIVE DIALECT",
+    "kpi_label": "Dialects",
+    "kpi": "3",
+    "template": "bars",
+    "viz_items": [
+      "Same idea, native language",
+      "Captions, sounds, pacing differ"
+    ],
+    "bubble": "native dialect",
+    "en_words": 37,
+    "ar_words": 37,
+    "ratio": 1.0
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "A creator face builds trust faster than a logo. When organic content wins, whitelist it into ads with permission and keep the social proof attached. Your content system and media buying system become one flywheel instead of two departments.",
+    "arabic": "وش صانع المحتوى بيبني ثقة أسرع من اللوجو. لما المحتوى العضوي يكسب حوّله لإعلانات بإذن وخلي الدليل الاجتماعي مربوط. نظام المحتوى ونظام الميديا باينج بيبقوا عجلة واحدة بدل إدارتين.",
+    "headline": "Face builds trust faster",
+    "rehook": "FACE = TRUST",
+    "kpi_label": "Trust speed",
+    "kpi": "2x",
+    "template": "ladder",
+    "viz_items": [
+      "Face builds trust faster",
+      "Whitelist winners into ads"
+    ],
+    "bubble": "face = trust",
+    "en_words": 39,
+    "ar_words": 29,
+    "ratio": 0.744
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "The weekly engine: pull from the hook bank, batch film, post native, measure retention, turn winners into next scripts and ads. Repeat calmly for ninety days. Consistency with feedback beats intensity without learning every single time.",
+    "arabic": "المحرك الأسبوعي: اسحب من بنك الهوكات وصوّر مجمع وانشر طبيعي وقيس الاحتفاظ وحوّل الفائزين لسكريبتات وإعلانات جاية. كرر بهدوء تسعين يوم. الاستمرارية مع تغذية راجعة بتكسب الحماس من غير تعلم كل مرة.",
+    "headline": "Bank, batch, post, measure",
+    "rehook": "90-DAY ENGINE",
+    "kpi_label": "Engine days",
+    "kpi": "90",
+    "template": "checklist",
+    "viz_items": [
+      "Bank, batch, post, measure",
+      "Winners become next scripts"
+    ],
+    "bubble": "90-day engine",
+    "en_words": 36,
+    "ar_words": 32,
+    "ratio": 0.889
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Ads Creative and Offers.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: كريتيف الإعلانات والعروض.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 06",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 15,
+    "ar_words": 10,
+    "ratio": 0.667
+  }
+]
