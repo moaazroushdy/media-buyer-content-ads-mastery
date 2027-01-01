@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Part ten: Meta Ads in twenty twenty six. Delivery is now an A I stack. Andromeda retrieves candidate ads, GEM ranks them with generative models, and GenRecs personalizes recommendations. Your job moved from micro targeting to feeding the machine better signals and creative.",
+    "arabic": "الجزء العاشر إعلانات ميتا في ألفين ستة وعشرين. التسليم دلوقتي منظومة ذكاء اصطناعي. أندروميدا بيجيب الإعلانات المرشحة وجيم بيرتبها بنماذج توليدية وجين ريكس بيخصص التوصيات. شغلك اتنقل من الاستهداف الدقيق لتغذية الماكينة بإشارات وكريتيف أحسن.",
+    "headline": "Andromeda retrieval + GEM ranking",
+    "rehook": "CREATIVE DIVERSITY IS TARGETING",
+    "kpi_label": "AI layers",
+    "kpi": "3",
+    "template": "funnel",
+    "viz_items": [
+      "Andromeda retrieval + GEM ranking",
+      "GenRecs recommendations at scale"
+    ],
+    "bubble": "Andromeda",
+    "en_words": 43,
+    "ar_words": 35,
+    "ratio": 0.814
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Since the October twenty twenty six updates, creative diversity is rewarded directly. Ten versions of the same ad count as one idea. Different angles, hooks, formats, and faces open different pockets of audience. Diversity is the new targeting, so brief for variety, not volume alone.",
+    "arabic": "من تحديثات أكتوبر ألفين ستة وعشرين تنوع الكريتيف بيكافأ مباشرة. عشر نسخ من نفس الإعلان بتتحسب فكرة واحدة. زوايا وهوكات وصيغ ووجوه مختلفة بتفتح جيوب جمهور مختلفة. التنوع هو الاستهداف الجديد فاطلب تنوع مش حجم بس.",
+    "headline": "Different angles, formats, hooks",
+    "rehook": "DIVERSITY",
+    "kpi_label": "Angles",
+    "kpi": "5+",
+    "template": "cards",
+    "viz_items": [
+      "Different angles, formats, hooks",
+      "October 2026: diversity rewarded"
+    ],
+    "bubble": "diversity",
+    "en_words": 45,
+    "ar_words": 36,
+    "ratio": 0.8
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Advantage plus sales campaigns combine broad audiences, automated placements, and budget optimization. Connect a clean product catalog for dynamic ads that match people to the exact item they viewed. Give it budget room and conversion volume, then judge on revenue, not clicks.",
+    "arabic": "حملات المبيعات المتقدمة بتجمع جماهير واسعة ومواضع تلقائية وتحسين ميزانية. وصّل كتالوج منتجات نظيف لإعلانات ديناميكية بتطابق الناس بالمنتج بالظبط اللي شافوه. اديها مساحة ميزانية وحجم تحويل وبعدين احكم بالإيراد مش النقرات.",
+    "headline": "Broad audiences, automated placements",
+    "rehook": "ADVANTAGE+",
+    "kpi_label": "Placements",
+    "kpi": "6",
+    "template": "steps",
+    "viz_items": [
+      "Broad audiences, automated placements",
+      "Catalog for dynamic product ads"
+    ],
+    "bubble": "Advantage+",
+    "en_words": 42,
+    "ar_words": 32,
+    "ratio": 0.762
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Static to video generation is now generally available, turning images into motion ads automatically. Use A I variants for testing speed, but keep brand guardrails: real product, honest claims, readable text. Automation produces options. Your judgment still picks the winner.",
+    "arabic": "توليد فيديو من صورة ثابتة بقى متاح عموما دلوقتي وبيحول الصور لإعلانات متحركة تلقائيا. استخدم نسخ الذكاء الاصطناعي لسرعة الاختبار بس حافظ على حدود البراند: منتج حقيقي وادعاءات صادقة ونص يتقري. الأتمتة بتنتج خيارات. وحكمك لسه بيختار الفائز.",
+    "headline": "Static-to-video now generally available",
+    "rehook": "STATIC-TO-VIDEO",
+    "kpi_label": "Variants",
+    "kpi": "20",
+    "template": "gauge",
+    "viz_items": [
+      "Static-to-video now generally available",
+      "Generate variants, keep brand guardrails"
+    ],
+    "bubble": "static-to-video",
+    "en_words": 40,
+    "ar_words": 38,
+    "ratio": 0.95
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Signal quality decides who the algorithm finds. Install the pixel and the Conversions A P I together, deduplicate events, and send value, currency, and customer parameters. High event match quality is no longer a technical nicety. It is a ranking input.",
+    "arabic": "جودة الإشارة بتقرر الخوارزمية هتلاقي مين. ركّب البكسل وواجهة تحويلات الخادم مع بعض وشيل تكرار الأحداث وابعت القيمة والعملة وبيانات العميل. جودة مطابقة أحداث عالية ما بقتش رفاهية تقنية. دي مدخل ترتيب.",
+    "headline": "Pixel + Conversions API, deduplicated",
+    "rehook": "CAPI",
+    "kpi_label": "Match quality",
+    "kpi": "9/10",
+    "template": "vs",
+    "viz_items": [
+      "Pixel + Conversions API, deduplicated",
+      "Event match quality is a ranking input"
+    ],
+    "bubble": "CAPI",
+    "en_words": 41,
+    "ar_words": 32,
+    "ratio": 0.78
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Structure for learning speed: fewer, bigger campaigns instead of twenty tiny ad sets. Consolidation concentrates conversions, exits learning faster, and stabilizes delivery. Separate only by real business differences, like country, margin, or objective, never by habit.",
+    "arabic": "هيكل لسرعة التعلم: حملات أقل وأكبر بدل عشرين مجموعة إعلانية صغيرة. التجميع بيركز التحويلات وبيخرج من التعلم أسرع وبيثبت التسليم. افصل بس باختلافات بيزنس حقيقية زي البلد أو الهامش أو الهدف وعمرك ما تفصل بالعادة.",
+    "headline": "Fewer, bigger campaigns",
+    "rehook": "CONSOLIDATE",
+    "kpi_label": "Campaigns",
+    "kpi": "3",
+    "template": "bars",
+    "viz_items": [
+      "Fewer, bigger campaigns",
+      "Consolidate to exit learning faster"
+    ],
+    "bubble": "consolidate",
+    "en_words": 36,
+    "ar_words": 35,
+    "ratio": 0.972
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Test creative like a scientist. Hook in the first two seconds, one variable per test, and a kill rule based on spend versus your target cost per result. Feelings lie, thresholds do not. Winners graduate into the scaling campaign with fresh variants behind them.",
+    "arabic": "اختبر الكريتيف زي عالم. هوك في أول ثانيتين ومتغير واحد كل اختبار وقاعدة قتل مبنية على الصرف مقابل تكلفة النتيجة المستهدفة. المشاعر بتكذب والعتبات لأ. الفائزين بيترقوا لحملة التكبير ونسخ جديدة وراهم.",
+    "headline": "Hook in first two seconds",
+    "rehook": "TEST RULES",
+    "kpi_label": "Hook window",
+    "kpi": "2s",
+    "template": "ladder",
+    "viz_items": [
+      "Hook in first two seconds",
+      "Kill by spend threshold, not feelings"
+    ],
+    "bubble": "test rules",
+    "en_words": 44,
+    "ar_words": 32,
+    "ratio": 0.727
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Meta checklist: diverse creative bank, clean pixel and C A P I, consolidated Advantage plus structure, catalog connected, and written kill and scale rules. Feed Andromeda variety and truth, and it will find buyers you could never target manually.",
+    "arabic": "قائمة ميتا: بنك كريتيف متنوع وبكسل وواجهة تحويلات نظيفة وهيكل متقدم مجمع وكتالوج موصول وقواعد قتل وتكبير مكتوبة. غذّي أندروميدا بتنوع وحقيقة وهيلاقي مشترين عمرك ما كنت هتستهدفهم يدويا.",
+    "headline": "Diverse creative bank ready",
+    "rehook": "CHECKLIST",
+    "kpi_label": "Checks",
+    "kpi": "5",
+    "template": "checklist",
+    "viz_items": [
+      "Diverse creative bank ready",
+      "Signals clean, structure simple"
+    ],
+    "bubble": "checklist",
+    "en_words": 39,
+    "ar_words": 29,
+    "ratio": 0.744
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Google Ads: AI Max and Performance Max.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: إعلانات جوجل والذكاء الاصطناعي الأقصى والأداء الأقصى كامل.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 11",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 18,
+    "ar_words": 15,
+    "ratio": 0.833
+  }
+]
