@@ -1,0 +1,188 @@
+{
+  "episode": 7,
+  "part_label": "PART 07 / 21",
+  "title": "Grow the Brand",
+  "subtitle": "From campaigns to a company people choose",
+  "stakes": "MEMORY IS THE MOAT",
+  "hook": "Sales today, forgotten tomorrow. How do brands stick?",
+  "summary_ar": "نمو البراند: ذاكرة لحظة الشراء، عجلة من الإعلان للمنتج للتقييم لخفض التكلفة، سلّم أسعار، ومجتمع وثقة بتتراكم. أصول مميزة تتعرف من غير لوجو، وتوازن بين حصاد الطلب وخلقه، وتكبير بس لما العمليات تستوعب النجاح.",
+  "checklist": [
+    "Distinctive assets defined",
+    "Offer ladder priced",
+    "Community rhythm running",
+    "Brand scoreboard monthly"
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "voice": "Laomedeia",
+      "english": "Sales today, forgotten tomorrow. How do brands stick? Brand is what people recall at the buying moment. Distinctive colors, voice, character, and repeated associations build that memory long before the purchase decision ever happens.",
+      "arabic": "مبيعات النهاردة ومنسي بكرة. البراندات بتثبت إزاي؟ البراند هو اللي الناس بتفتكره لحظة الشراء. ألوان مميزة وصوت وشخصية وارتباطات متكررة بيبنوا الذاكرة دي قبل قرار الشراء بكتير.",
+      "headline": "Recall at the buying moment",
+      "rehook": "MEMORY IS THE MOAT",
+      "kpi_label": "Recall",
+      "kpi": "1 moment",
+      "template": "funnel",
+      "viz_items": [
+        "Recall at the buying moment",
+        "Colors, voice, character, repetition"
+      ],
+      "bubble": "memory wins",
+      "en_words": 34,
+      "ar_words": 27,
+      "ratio": 0.794
+    },
+    {
+      "scene_id": "S02",
+      "voice": "Charon",
+      "english": "Ads bring buyers. Product experience creates reviews. Reviews lower acquisition cost. Lower cost funds more content. That is a flywheel, and it spins faster every quarter if you protect product quality like it is a media channel.",
+      "arabic": "الإعلانات بتجيب مشترين. وتجربة المنتج بتخلق تقييمات. والتقييمات بتقلل تكلفة الاستحواذ. والتكلفة الأقل بتمول محتوى أكتر. دي عجلة وبتدور أسرع كل ربع سنة لو حميت جودة المنتج كأنها قناة ميديا.",
+      "headline": "Ads bring buyers, product delights",
+      "rehook": "FLYWHEEL",
+      "kpi_label": "Flywheel",
+      "kpi": "4 steps",
+      "template": "cards",
+      "viz_items": [
+        "Ads bring buyers, product delights",
+        "Reviews lower acquisition cost"
+      ],
+      "bubble": "flywheel",
+      "en_words": 37,
+      "ar_words": 30,
+      "ratio": 0.811
+    },
+    {
+      "scene_id": "S03",
+      "voice": "Laomedeia",
+      "english": "Build a ladder: entry offer, core offer, premium offer. A ladder lets happy customers spend more without new acquisition cost. Pricing architecture is marketing, because the right ladder turns one campaign into years of revenue.",
+      "arabic": "ابني سلم: عرض دخول وعرض أساسي وعرض بريميوم. السلم بيخلي العملاء السعداء يصرفوا أكتر من غير تكلفة استحواذ جديدة. هيكل الأسعار تسويق لأن السلم الصح بيحول حملة واحدة لسنين إيراد.",
+      "headline": "Entry, core, premium offers",
+      "rehook": "OFFER LADDER",
+      "kpi_label": "Ladder steps",
+      "kpi": "3",
+      "template": "steps",
+      "viz_items": [
+        "Entry, core, premium offers",
+        "Happy customers spend more"
+      ],
+      "bubble": "offer ladder",
+      "en_words": 35,
+      "ar_words": 30,
+      "ratio": 0.857
+    },
+    {
+      "scene_id": "S04",
+      "voice": "Charon",
+      "english": "Answer comments, show behind the scenes, admit fixes, celebrate customers publicly. Trust compounds slower than ads and lasts much longer. Community is the channel competitors cannot copy with a bigger budget next week.",
+      "arabic": "رد على التعليقات وورّي الكواليس واعترف بالإصلاحات واحتفل بالعملاء علنا. الثقة بتتراكم أبطأ من الإعلانات وبتعيش أطول بكتير. المجتمع هو القناة اللي المنافسين ما يقدروش يقلدوها بميزانية أكبر الأسبوع الجاي.",
+      "headline": "Answer, show, admit, celebrate",
+      "rehook": "TRUST COMPOUNDS",
+      "kpi_label": "Trust",
+      "kpi": "365 days",
+      "template": "gauge",
+      "viz_items": [
+        "Answer, show, admit, celebrate",
+        "Trust compounds slower, lasts longer"
+      ],
+      "bubble": "trust compounds",
+      "en_words": 33,
+      "ar_words": 30,
+      "ratio": 0.909
+    },
+    {
+      "scene_id": "S05",
+      "voice": "Laomedeia",
+      "english": "Own distinctive assets: a color, a sound, a phrase, a character, a format. If people recognize your ad with the logo covered, you own memory. If not, you are renting attention at auction prices forever.",
+      "arabic": "امتلك أصول مميزة: لون وصوت وعبارة وشخصية وصيغة. لو الناس عرفت إعلانك واللوجو متغطي انت مالك الذاكرة. لو لأ انت بتأجر انتباه بأسعار مزاد للأبد.",
+      "headline": "Own a color, sound, phrase",
+      "rehook": "OWN THE ASSET",
+      "kpi_label": "Assets",
+      "kpi": "5",
+      "template": "vs",
+      "viz_items": [
+        "Own a color, sound, phrase",
+        "Recognizable without the logo"
+      ],
+      "bubble": "own the asset",
+      "en_words": 35,
+      "ar_words": 25,
+      "ratio": 0.714
+    },
+    {
+      "scene_id": "S06",
+      "voice": "Charon",
+      "english": "Performance harvests demand that exists today. Brand creates demand that will exist next quarter. Starve either one and growth stalls: all harvest empties the field, all planting starves the present. Balance is the strategy.",
+      "arabic": "الأداء بيحصد طلب موجود النهاردة. والبراند بيخلق طلب هيوجد الربع الجاي. جوّع أي واحد فيهم والنمو بيقف: حصاد كله بيفرغ الحقل وزرع كله بيجوّع الحاضر. التوازن هو الاستراتيجية.",
+      "headline": "Activation harvests demand",
+      "rehook": "BALANCE BOTH",
+      "kpi_label": "Balance",
+      "kpi": "60/40",
+      "template": "bars",
+      "viz_items": [
+        "Activation harvests demand",
+        "Brand creates future demand"
+      ],
+      "bubble": "balance both",
+      "en_words": 34,
+      "ar_words": 28,
+      "ratio": 0.824
+    },
+    {
+      "scene_id": "S07",
+      "voice": "Laomedeia",
+      "english": "Scale spend only when operations, cash flow, creative supply, and support can absorb success. Growth that breaks delivery destroys the brand it built, in public, with screenshots. Capacity planning is a growth skill, not an operations detail.",
+      "arabic": "كبّر الصرف بس لما العمليات والتدفق النقدي وإمداد الكريتيف والدعم يقدروا يستوعبوا النجاح. النمو اللي بيكسر التسليم بيدمر البراند اللي بناه علنا بلقطات شاشة. تخطيط السعة مهارة نمو مش تفصيلة عمليات.",
+      "headline": "Operations, cash, creative, support",
+      "rehook": "ABSORB SUCCESS",
+      "kpi_label": "Capacity checks",
+      "kpi": "4",
+      "template": "ladder",
+      "viz_items": [
+        "Operations, cash, creative, support",
+        "Absorb success before buying it"
+      ],
+      "bubble": "absorb success",
+      "en_words": 37,
+      "ar_words": 31,
+      "ratio": 0.838
+    },
+    {
+      "scene_id": "S08",
+      "voice": "Charon",
+      "english": "Score the brand monthly: recall, repeat rate, referrals, price premium, margin. Campaigns report weekly, brands compound quarterly. Protect the scoreboard and every campaign gets cheaper, because memory does half the selling before the click.",
+      "arabic": "قيّم البراند شهريا: تذكر ومعدل تكرار وإحالات وعلاوة سعر وهامش. الحملات بتتبلغ أسبوعيا والبراندات بتتراكم ربع سنويا. احمي لوحة النتائج وكل حملة هترخص لأن الذاكرة بتعمل نص البيع قبل النقرة.",
+      "headline": "Recall, repeat, referral, margin",
+      "rehook": "BRAND SCOREBOARD",
+      "kpi_label": "Brand metrics",
+      "kpi": "5",
+      "template": "checklist",
+      "viz_items": [
+        "Recall, repeat, referral, margin",
+        "Reviewed monthly, protected daily"
+      ],
+      "bubble": "brand scoreboard",
+      "en_words": 34,
+      "ar_words": 30,
+      "ratio": 0.882
+    },
+    {
+      "scene_id": "S09",
+      "voice": "Laomedeia",
+      "english": "Subscribe to the channel and turn on the bell. Next episode: The Operator Playbook.",
+      "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: دليل المشغل.",
+      "headline": "اشتركوا في القناة",
+      "rehook": "NEXT: PART 08",
+      "kpi_label": "Subscribe",
+      "kpi": "▶",
+      "template": "cta",
+      "viz_items": [
+        "Subscribe",
+        "Turn on the bell"
+      ],
+      "bubble": "Subscribe!",
+      "en_words": 14,
+      "ar_words": 9,
+      "ratio": 0.643
+    }
+  ]
+}
