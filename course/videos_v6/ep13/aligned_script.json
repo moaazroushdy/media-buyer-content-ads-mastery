@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Part thirteen: Snapchat Ads. Snapchat owns a young, mobile first, camera native audience, and it is especially strong in Gulf markets. If your buyer is under thirty five and buys from their phone, ignoring Snap means ignoring a real pocket of demand.",
+    "arabic": "الجزء التالت عشر إعلانات سناب شات. سناب شات مالك جمهور شاب موبايل الأول وكاميرا طبيعية وهو قوي خصوصا في أسواق الخليج. لو مشتريك تحت خمسة وتلاتين وبيشتري من موبايله تجاهل سناب يعني تجاهل جيب طلب حقيقي.",
+    "headline": "Young, mobile-first, camera-native",
+    "rehook": "YOUNG AUDIENCE, REAL MONEY",
+    "kpi_label": "Under",
+    "kpi": "35",
+    "template": "funnel",
+    "viz_items": [
+      "Young, mobile-first, camera-native",
+      "Strong in Gulf and youth markets"
+    ],
+    "bubble": "young audience",
+    "en_words": 42,
+    "ar_words": 36,
+    "ratio": 0.857
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Core formats are single image and video Snap Ads, Story Ads with multiple tiles, and collection or catalog formats for commerce. Design vertical, full screen, sound optional, brand visible early. A cropped horizontal video tells the user this ad is not for them.",
+    "arabic": "الصيغ الأساسية إعلانات سناب صورة وفيديو واحدة وإعلانات قصة ببلاطات متعددة وصيغ مجموعة أو كتالوج للتجارة. صمم عمودي ملء الشاشة والصوت اختياري والبراند باين بدري. فيديو أفقي مقصوص بيقول للمستخدم الإعلان ده مش ليك.",
+    "headline": "Single image/video, Story Ads",
+    "rehook": "FORMATS",
+    "kpi_label": "Formats",
+    "kpi": "4",
+    "template": "cards",
+    "viz_items": [
+      "Single image/video, Story Ads",
+      "Collection and catalog formats"
+    ],
+    "bubble": "formats",
+    "en_words": 43,
+    "ar_words": 34,
+    "ratio": 0.791
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Sponsored Snaps place a brand message inside the chat inbox, next to friends. That is extremely high attention, so use it sparingly for launches, offers, and events, with a clear value exchange. Abuse the inbox and users will punish the brand, not the format.",
+    "arabic": "السناب الممول بيحط رسالة براند جوه صندوق شات جنب الأصحاب. ده انتباه عالي جدا فاستخدمه باعتدال للإطلاقات والعروض والفعاليات بتبادل قيمة واضح. أسئ استخدام الصندوق والمستخدمين هيعاقبوا البراند مش الصيغة.",
+    "headline": "Brand message inside the chat inbox",
+    "rehook": "SPONSORED SNAPS",
+    "kpi_label": "Attention",
+    "kpi": "100%",
+    "template": "steps",
+    "viz_items": [
+      "Brand message inside the chat inbox",
+      "High attention, use sparingly"
+    ],
+    "bubble": "Sponsored Snaps",
+    "en_words": 44,
+    "ar_words": 30,
+    "ratio": 0.682
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Reminder Ads let users ask to be reminded before a launch, sale, or premiere, then notify them when it happens. They turn passive interest into a scheduled return visit. Pair them with a real deadline, because urgency without a date is just noise.",
+    "arabic": "إعلانات التذكير بتخلي المستخدمين يطلبوا يتفكروا قبل إطلاق أو تخفيض أو عرض أول وبعدين تنبههم لما يحصل. بتحول اهتمام سلبي لزيارة رجوع مجدولة. اربطها بموعد نهائي حقيقي لأن الإلحاح من غير تاريخ مجرد ضوضاء.",
+    "headline": "Remind users before a launch or event",
+    "rehook": "REMINDER ADS",
+    "kpi_label": "Reminders",
+    "kpi": "1 tap",
+    "template": "gauge",
+    "viz_items": [
+      "Remind users before a launch or event",
+      "Built for drops, sales, premieres"
+    ],
+    "bubble": "Reminder Ads",
+    "en_words": 43,
+    "ar_words": 34,
+    "ratio": 0.791
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Augmented reality lenses let users try on, play with, and share your product. A good lens earns organic reach every time someone sends it to a friend. For beauty, eyewear, watches, and local events, A R can outperform plain video on memory.",
+    "arabic": "عدسات الواقع المعزز بتخلي المستخدمين يجربوا ويلعبوا ويشاركوا منتجك. عدسة كويسة بتكسب وصول عضوي كل مرة حد يبعتها لصاحبه. للجمال والنظارات والساعات والفعاليات المحلية الواقع المعزز يقدر يتفوق على فيديو عادي في الذاكرة.",
+    "headline": "Try-on, play, share",
+    "rehook": "AR LENSES",
+    "kpi_label": "AR shares",
+    "kpi": "1000",
+    "template": "vs",
+    "viz_items": [
+      "Try-on, play, share",
+      "AR drives earned reach"
+    ],
+    "bubble": "AR lenses",
+    "en_words": 42,
+    "ar_words": 33,
+    "ratio": 0.786
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Target by demographics, interests, behaviors, and precise location for local businesses. Install the Snap Pixel and Conversions A P I, send purchase value, and build custom audiences from site visitors and customer lists. Broad plus strong creative usually beats narrow plus weak creative.",
+    "arabic": "استهدف بالديموغرافيا والاهتمامات والسلوكيات ومكان دقيق للبيزنس المحلي. ركّب بكسل سناب وواجهة تحويلات الخادم وابعت قيمة الشراء وابني جماهير مخصصة من زوار الموقع وقوائم العملاء. واسع مع كريتيف قوي عادة بيكسب ضيق مع كريتيف ضعيف.",
+    "headline": "Demographics, interests, location",
+    "rehook": "SNAP PIXEL",
+    "kpi_label": "Geo radius",
+    "kpi": "5 km",
+    "template": "bars",
+    "viz_items": [
+      "Demographics, interests, location",
+      "Snap Pixel + Conversions API"
+    ],
+    "bubble": "Snap Pixel",
+    "en_words": 43,
+    "ar_words": 35,
+    "ratio": 0.814
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Snap creative rules: the first frame is your thumbnail, captions carry the message silently, logo appears early, and one clear swipe up action ends it. Shoot like a friend showing something interesting, not like a television commercial squeezed into a phone.",
+    "arabic": "قواعد كريتيف سناب: أول فريم هو ثمبنيلك والكابشن بيشيل الرسالة صامت واللوجو بيظهر بدري وحركة مسح لفوق واحدة واضحة بتختمها. صوّر زي صديق بيوري حاجة مثيرة مش إعلان تلفزيون مضغوط في موبايل.",
+    "headline": "First frame is the thumbnail",
+    "rehook": "CREATIVE RULES",
+    "kpi_label": "Frame zero",
+    "kpi": "1s",
+    "template": "ladder",
+    "viz_items": [
+      "First frame is the thumbnail",
+      "Captions, logo, one action"
+    ],
+    "bubble": "creative rules",
+    "en_words": 41,
+    "ar_words": 32,
+    "ratio": 0.78
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Snapchat checklist: vertical native assets, pixel and Conversions A P I verified, geo targeting for local offers, Sponsored Snaps and Reminders reserved for real moments, and an A R idea if the product can be tried or played with.",
+    "arabic": "قائمة سناب شات: أصول عمودية طبيعية وبكسل وواجهة تحويلات متأكد منها واستهداف جغرافي للعروض المحلية وسناب ممول وتذكيرات محجوزة للحظات حقيقية وفكرة واقع معزز لو المنتج يتجرب أو يتلعب بيه.",
+    "headline": "Vertical native assets",
+    "rehook": "CHECKLIST",
+    "kpi_label": "Checks",
+    "kpi": "5",
+    "template": "checklist",
+    "viz_items": [
+      "Vertical native assets",
+      "Pixel, CAPI, geo and offers"
+    ],
+    "bubble": "checklist",
+    "en_words": 39,
+    "ar_words": 30,
+    "ratio": 0.769
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: LinkedIn Ads for B2B.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: إعلانات لينكدإن.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 14",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 15,
+    "ar_words": 9,
+    "ratio": 0.6
+  }
+]
