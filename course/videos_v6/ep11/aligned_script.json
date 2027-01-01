@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Part eleven: Google Ads. Social creates demand, Google captures it. Someone typing a query is raising their hand right now. Your job is to be the best answer at that moment, with an ad and landing page that match the intent exactly.",
+    "arabic": "الجزء الحادي عشر إعلانات جوجل. السوشيال بيخلق الطلب وجوجل بيصطاده. حد بيكتب استعلام بيرفع إيده دلوقتي حالا. شغلك تبقى أحسن إجابة في اللحظة دي بإعلان وصفحة هبوط بيطابقوا النية بالظبط.",
+    "headline": "Search = demand already exists",
+    "rehook": "INTENT IS MONEY",
+    "kpi_label": "Intent",
+    "kpi": "100%",
+    "template": "funnel",
+    "viz_items": [
+      "Search = demand already exists",
+      "Different job than social discovery"
+    ],
+    "bubble": "intent",
+    "en_words": 42,
+    "ar_words": 30,
+    "ratio": 0.714
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "A I Max for Search left beta in April twenty twenty six. It expands keyword matching, generates and adapts assets, and can send clicks to the most relevant page on your site. You keep controls like brand exclusions and locations, the A I expands reach inside them.",
+    "arabic": "الذكاء الاصطناعي الأقصى للبحث خرج من التجريبي في أبريل ألفين ستة وعشرين. بيوسع مطابقة الكلمات وبيولد وبيكيّف الأصول ويقدر يبعت النقرات لأنسب صفحة في موقعك. انت بتحتفظ بتحكمات زي استبعاد البراند والأماكن والذكاء بيوسع الوصول جواها.",
+    "headline": "Out of beta April 2026",
+    "rehook": "AI MAX",
+    "kpi_label": "AI Max",
+    "kpi": "2026",
+    "template": "cards",
+    "viz_items": [
+      "Out of beta April 2026",
+      "Expands matching, assets, final URL"
+    ],
+    "bubble": "AI Max",
+    "en_words": 47,
+    "ar_words": 36,
+    "ratio": 0.766
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "Dynamic Search Ads are being upgraded into A I Max, so plan the migration instead of being surprised by it. Carry over your negative lists, review asset reports, and watch search terms closely in the first weeks. Automation expands, your guardrails must expand with it.",
+    "arabic": "إعلانات البحث الديناميكي بتترقى للذكاء الأقصى فخطط للترحيل بدل ما تتفاجئ بيه. انقل قوائم الاستبعاد وراجع تقارير الأصول وراقب مصطلحات البحث عن قرب في الأسابيع الأولى. الأتمتة بتتوسع وحواجزك لازم تتوسع معاها.",
+    "headline": "DSA campaigns upgrade into AI Max",
+    "rehook": "DSA UPGRADE",
+    "kpi_label": "Migration",
+    "kpi": "1 plan",
+    "template": "steps",
+    "viz_items": [
+      "DSA campaigns upgrade into AI Max",
+      "Plan the migration, keep negatives"
+    ],
+    "bubble": "DSA upgrade",
+    "en_words": 45,
+    "ar_words": 32,
+    "ratio": 0.711
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Performance Max runs across Search, YouTube, Display, Discover, Gmail, and Maps from one campaign. Build asset groups by theme and audience signal, with strong video, images, and headlines. Weak assets do not stay neutral, they cap the whole campaign.",
+    "arabic": "الأداء الأقصى بيشتغل عبر البحث ويوتيوب والعرض والاكتشاف وجيميل والخرائط من حملة واحدة. ابني مجموعات أصول حسب الموضوع وإشارة الجمهور بفيديو وصور وعناوين قوية. الأصول الضعيفة مش محايدة دي بتسقف الحملة كلها.",
+    "headline": "Search, YouTube, Display, Discover, Maps",
+    "rehook": "PERFORMANCE MAX",
+    "kpi_label": "Channels",
+    "kpi": "6",
+    "template": "gauge",
+    "viz_items": [
+      "Search, YouTube, Display, Discover, Maps",
+      "Asset groups by theme and audience"
+    ],
+    "bubble": "Performance Max",
+    "en_words": 39,
+    "ar_words": 32,
+    "ratio": 0.821
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Performance Max channel reporting finally shows where budget and conversions come from, channel by channel. Use it to spot waste, like heavy Display spend with no assisted value, and to defend budget when YouTube is quietly feeding your Search results.",
+    "arabic": "تقارير قنوات الأداء الأقصى أخيرا بتوري الميزانية والتحويلات جاية منين قناة قناة. استخدمها تكتشف الهدر زي صرف عرض تقيل من غير قيمة مساعدة وتدافع عن الميزانية لما يوتيوب بيغذي نتائج بحثك في هدوء.",
+    "headline": "PMax channel-level reporting",
+    "rehook": "CHANNEL REPORTING",
+    "kpi_label": "Channels seen",
+    "kpi": "6",
+    "template": "vs",
+    "viz_items": [
+      "PMax channel-level reporting",
+      "See where budget really goes"
+    ],
+    "bubble": "channel reporting",
+    "en_words": 40,
+    "ar_words": 33,
+    "ratio": 0.825
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "For commerce, the product feed is half the campaign. Clean titles, images, prices, and availability in Merchant Center beat clever bidding. Add Demand Gen for visual discovery on YouTube and Discover when you need demand before the search happens.",
+    "arabic": "للتجارة فيد المنتج نص الحملة. عناوين وصور وأسعار وتوفر نظيف في مركز التجار بيكسب المزايدة الذكية. ضيف توليد الطلب للاكتشاف البصري على يوتيوب والاكتشاف لما تحتاج طلب قبل ما البحث يحصل.",
+    "headline": "Clean feed = free performance",
+    "rehook": "FEED QUALITY",
+    "kpi_label": "Feed health",
+    "kpi": "98%",
+    "template": "bars",
+    "viz_items": [
+      "Clean feed = free performance",
+      "Demand Gen for visual discovery"
+    ],
+    "bubble": "feed quality",
+    "en_words": 39,
+    "ar_words": 31,
+    "ratio": 0.795
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Bid toward truth. Start with maximize conversions, then move to target C P A or target R O A S once volume is stable. Import offline conversions from your C R M so Google optimizes for customers and revenue, not cheap form fills.",
+    "arabic": "زايد ناحية الحقيقة. ابدأ بتعظيم التحويلات وبعدين اتنقل لتكلفة استحواذ مستهدفة أو عائد مستهدف لما الحجم يستقر. استورد تحويلات أوفلاين من نظام العملاء عشان جوجل يحسّن لعملاء وإيراد مش تعبئة نماذج رخيصة.",
+    "headline": "Maximize conversions, then tCPA/tROAS",
+    "rehook": "BIDDING",
+    "kpi_label": "Offline events",
+    "kpi": "3",
+    "template": "ladder",
+    "viz_items": [
+      "Maximize conversions, then tCPA/tROAS",
+      "Import offline conversions"
+    ],
+    "bubble": "bidding",
+    "en_words": 43,
+    "ar_words": 32,
+    "ratio": 0.744
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "Google checklist: intent mapped keywords and landing pages, A I Max with brand and location guardrails, Performance Max with themed asset groups, clean feed, and offline conversion import. Capture intent precisely, then let automation widen the net safely.",
+    "arabic": "قائمة جوجل: كلمات وصفحات هبوط مرسومة على النية وذكاء أقصى بحواجز براند ومكان وأداء أقصى بمجموعات أصول موضوعية وفيد نظيف واستيراد تحويلات أوفلاين. اصطاد النية بدقة وبعدين خلي الأتمتة توسع الشبكة بأمان.",
+    "headline": "Intent-mapped keywords and pages",
+    "rehook": "CHECKLIST",
+    "kpi_label": "Checks",
+    "kpi": "5",
+    "template": "checklist",
+    "viz_items": [
+      "Intent-mapped keywords and pages",
+      "AI Max guardrails, PMax assets"
+    ],
+    "bubble": "checklist",
+    "en_words": 38,
+    "ar_words": 32,
+    "ratio": 0.842
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: TikTok Ads: Smart+ and GMV Max.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: إعلانات تيك توك سمارت بلس وجي إم في ماكس للمتجر.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 12",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 17,
+    "ar_words": 17,
+    "ratio": 1.0
+  }
+]
