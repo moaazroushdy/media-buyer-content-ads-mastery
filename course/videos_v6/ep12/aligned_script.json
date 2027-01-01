@@ -1,0 +1,173 @@
+[
+  {
+    "scene_id": "S01",
+    "voice": "Laomedeia",
+    "english": "Part twelve: TikTok Ads. This is a creative platform first and a media platform second. Native, human, fast content beats polished brand film. If the first second does not stop the thumb, no targeting setting will save the ad.",
+    "arabic": "الجزء التاني عشر إعلانات تيك توك. دي منصة كريتيف الأول ومنصة ميديا التاني. المحتوى الطبيعي والإنساني والسريع بيكسب فيلم براند مصقول. لو أول ثانية ما وقفتش الإبهام مفيش إعداد استهداف هينقذ الإعلان.",
+    "headline": "Native beats polished",
+    "rehook": "FIRST SECOND DECIDES",
+    "kpi_label": "Hook window",
+    "kpi": "1s",
+    "template": "funnel",
+    "viz_items": [
+      "Native beats polished",
+      "Hook in the first second"
+    ],
+    "bubble": "native first",
+    "en_words": 39,
+    "ar_words": 32,
+    "ratio": 0.821
+  },
+  {
+    "scene_id": "S02",
+    "voice": "Charon",
+    "english": "Smart plus campaigns automate targeting, bidding, placement, and creative selection. You supply the goal, the budget, and a pool of strong assets. The system tests combinations faster than any human, so your advantage is asset quality and offer strength.",
+    "arabic": "حملات سمارت بلس بتأتمت الاستهداف والمزايدة والمواضع واختيار الكريتيف. انت بتدي الهدف والميزانية ومجموعة أصول قوية. النظام بيختبر تركيبات أسرع من أي إنسان فميزتك جودة الأصول وقوة العرض.",
+    "headline": "Automated targeting, bidding, creative",
+    "rehook": "SMART+",
+    "kpi_label": "Automated",
+    "kpi": "90%",
+    "template": "cards",
+    "viz_items": [
+      "Automated targeting, bidding, creative",
+      "You supply goals and assets"
+    ],
+    "bubble": "Smart+",
+    "en_words": 39,
+    "ar_words": 28,
+    "ratio": 0.718
+  },
+  {
+    "scene_id": "S03",
+    "voice": "Laomedeia",
+    "english": "G M V Max is built for TikTok Shop. It optimizes total gross merchandise value across ads, affiliate content, and organic shop traffic together. Judge it on shop revenue and margin, not on last click inside one ad set.",
+    "arabic": "جي إم في ماكس مبني لمتجر تيك توك. بيحسّن إجمالي قيمة البضاعة عبر الإعلانات ومحتوى المسوقين وترافيك المتجر العضوي مع بعض. احكم عليه بإيراد المتجر والهامش مش بآخر نقرة جوه مجموعة إعلانية واحدة.",
+    "headline": "Optimizes gross merchandise value",
+    "rehook": "GMV MAX",
+    "kpi_label": "GMV",
+    "kpi": "100%",
+    "template": "steps",
+    "viz_items": [
+      "Optimizes gross merchandise value",
+      "Ads + affiliates + organic together"
+    ],
+    "bubble": "GMV Max",
+    "en_words": 39,
+    "ar_words": 33,
+    "ratio": 0.846
+  },
+  {
+    "scene_id": "S04",
+    "voice": "Charon",
+    "english": "Symphony, TikTok's A I creative suite, can generate videos up to thirty seconds, with avatars, dubbing, and automatic fixes for weak openings. Use it to multiply proven concepts into variants, then let real creators and real proof carry the trust.",
+    "arabic": "سيمفوني مجموعة الكريتيف بالذكاء الاصطناعي في تيك توك تقدر تولد فيديوهات لحد تلاتين ثانية بأفاتار ودبلجة وإصلاحات تلقائية للافتتاحيات الضعيفة. استخدمها تضاعف مفاهيم مثبتة لنسخ وبعدين خلي صناع حقيقيين ودليل حقيقي يشيلوا الثقة.",
+    "headline": "Symphony generates up to 30s video",
+    "rehook": "SYMPHONY 30S",
+    "kpi_label": "Symphony",
+    "kpi": "30s",
+    "template": "gauge",
+    "viz_items": [
+      "Symphony generates up to 30s video",
+      "Avatars, dubbing, smart fixes"
+    ],
+    "bubble": "Symphony 30s",
+    "en_words": 40,
+    "ar_words": 33,
+    "ratio": 0.825
+  },
+  {
+    "scene_id": "S05",
+    "voice": "Laomedeia",
+    "english": "Promi and the built in creative tools help with setup, trends, sounds, and templates inside Ads Manager. Treat suggestions as drafts, not decisions. Check every claim, price, and product shot before launch, because automation has no reputation to lose. You do.",
+    "arabic": "برومي وأدوات الكريتيف المدمجة بتساعد في الإعداد والترندات والأصوات والقوالب جوه مدير الإعلانات. اتعامل مع الاقتراحات كمسودات مش قرارات. اتأكد من كل ادعاء وسعر ولقطة منتج قبل الإطلاق لأن الأتمتة ماعندهاش سمعة تخسرها. انت عندك.",
+    "headline": "Promi assists campaign setup",
+    "rehook": "PROMI",
+    "kpi_label": "Checks",
+    "kpi": "3",
+    "template": "vs",
+    "viz_items": [
+      "Promi assists campaign setup",
+      "Trends, sounds, and templates"
+    ],
+    "bubble": "Promi",
+    "en_words": 41,
+    "ar_words": 35,
+    "ratio": 0.854
+  },
+  {
+    "scene_id": "S06",
+    "voice": "Charon",
+    "english": "Spark Ads boost organic posts that already proved themselves, keeping social proof attached. Whitelist creators with clear permission and usage terms. On TikTok, borrowed trust from a real face usually outsells a brand talking about itself.",
+    "arabic": "إعلانات سبارك بتعزز منشورات عضوية أثبتت نفسها خلاص وبتخلي الدليل الاجتماعي مربوط. رخّص صناع محتوى بإذن وشروط استخدام واضحة. على تيك توك الثقة المستعارة من وش حقيقي عادة بتبيع أكتر من براند بيتكلم عن نفسه.",
+    "headline": "Boost organic winners as Spark Ads",
+    "rehook": "SPARK ADS",
+    "kpi_label": "Spark winners",
+    "kpi": "5",
+    "template": "bars",
+    "viz_items": [
+      "Boost organic winners as Spark Ads",
+      "Whitelist creators with permission"
+    ],
+    "bubble": "Spark Ads",
+    "en_words": 36,
+    "ar_words": 35,
+    "ratio": 0.972
+  },
+  {
+    "scene_id": "S07",
+    "voice": "Laomedeia",
+    "english": "Test at TikTok speed: many hooks, small budgets, fast reads, constant refresh. Creative fatigue arrives in days, not weeks. Keep a weekly production rhythm so winners always have replacements ready before performance falls off a cliff.",
+    "arabic": "اختبر بسرعة تيك توك: هوكات كتير وميزانيات صغيرة وقراءات سريعة وتجديد مستمر. تعب الكريتيف بييجي في أيام مش أسابيع. حافظ على إيقاع إنتاج أسبوعي عشان الفائزين دايما عندهم بدلاء جاهزين قبل ما الأداء يقع من على جرف.",
+    "headline": "Many hooks, small budgets, fast reads",
+    "rehook": "FATIGUE",
+    "kpi_label": "Fatigue",
+    "kpi": "3 days",
+    "template": "ladder",
+    "viz_items": [
+      "Many hooks, small budgets, fast reads",
+      "Fatigue arrives in days, not weeks"
+    ],
+    "bubble": "fatigue",
+    "en_words": 36,
+    "ar_words": 37,
+    "ratio": 1.028
+  },
+  {
+    "scene_id": "S08",
+    "voice": "Charon",
+    "english": "TikTok checklist: native first assets, Smart plus for leads and sales or G M V Max for Shop, Symphony variants, Spark Ads from organic winners, and a refresh calendar. Win the first second, then let the system scale what people already love.",
+    "arabic": "قائمة تيك توك: أصول طبيعية الأول وسمارت بلس لليدز والمبيعات أو جي إم في ماكس للمتجر ونسخ سيمفوني وإعلانات سبارك من فائزين عضويين وتقويم تجديد. اكسب أول ثانية وبعدين خلي النظام يكبر اللي الناس بتحبه خلاص.",
+    "headline": "Native assets, Smart+ or GMV Max",
+    "rehook": "CHECKLIST",
+    "kpi_label": "Checks",
+    "kpi": "5",
+    "template": "checklist",
+    "viz_items": [
+      "Native assets, Smart+ or GMV Max",
+      "Shop, creators, refresh calendar"
+    ],
+    "bubble": "checklist",
+    "en_words": 42,
+    "ar_words": 36,
+    "ratio": 0.857
+  },
+  {
+    "scene_id": "S09",
+    "voice": "Laomedeia",
+    "english": "Subscribe to the channel and turn on the bell. Next episode: Snapchat Ads.",
+    "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: إعلانات سناب شات.",
+    "headline": "اشتركوا في القناة",
+    "rehook": "NEXT: PART 13",
+    "kpi_label": "Subscribe",
+    "kpi": "▶",
+    "template": "cta",
+    "viz_items": [
+      "Subscribe",
+      "Turn on the bell"
+    ],
+    "bubble": "Subscribe!",
+    "en_words": 13,
+    "ar_words": 10,
+    "ratio": 0.769
+  }
+]
