@@ -1,0 +1,188 @@
+{
+  "episode": 18,
+  "part_label": "PART 18 / 21",
+  "title": "Pharma Supplements Compliant + Local Business",
+  "subtitle": "Compliant claims, doctor trust, local demand",
+  "stakes": "COMPLIANCE IS THE STRATEGY",
+  "hook": "Great supplement, banned ad. How do you sell without breaking rules?",
+  "summary_ar": "المكملات بتتباع بالامتثال والثقة: مفيش ادعاء علاج، أصول ثقة حقيقية من تسجيل وعلبة طبيعية وتثقيف طبي، وقناة دكتور وصيدلية متوافقة مع الأونلاين. المحلي بيكسب الخريطة والتقييمات، وواتساب بسكريبت سريع بيقفل، والقياس على إعادة الطلب وبيع الصيدليات.",
+  "checklist": [
+    "Claims legally reviewed",
+    "Real pack assets, natural size",
+    "Education content pillars live",
+    "Local listings and WhatsApp script ready"
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "voice": "Laomedeia",
+      "english": "Great supplement, banned ad. How do you sell without breaking rules? No cure claims, no disease promises, no before and after miracles. Use structure and function language, approved wording, and disclaimers. Compliance is not a brake. It is the strategy.",
+      "arabic": "مكمل عظيم وإعلان محظور. تبيع إزاي من غير ما تكسر القواعد؟ مفيش ادعاءات علاج ولا وعود مرض ولا معجزات قبل وبعد. استخدم لغة بنية ووظيفة وصياغة معتمدة وتنبيهات. الامتثال مش فرامل. ده الاستراتيجية.",
+      "headline": "No cure or disease claims",
+      "rehook": "COMPLIANCE IS THE STRATEGY",
+      "kpi_label": "Cure claims",
+      "kpi": "0",
+      "template": "funnel",
+      "viz_items": [
+        "No cure or disease claims",
+        "Structure/function language only"
+      ],
+      "bubble": "compliance first",
+      "en_words": 40,
+      "ar_words": 33,
+      "ratio": 0.825
+    },
+    {
+      "scene_id": "S02",
+      "voice": "Charon",
+      "english": "Trust assets sell supplements: registration numbers, pharmacist and doctor education, real pack shots at natural size, readable labels. Show the actual product, never an invented giant box. In health categories, credibility converts better than hype ever will.",
+      "arabic": "أصول الثقة بتبيع المكملات: أرقام تسجيل وتعليم صيدلي وطبيب وصور علبة حقيقية بمقاس طبيعي وملصقات تتقري. ورّي المنتج الفعلي وعمرك ما توري علبة عملاقة مخترعة. في فئات الصحة المصداقية بتحول أحسن من الضجيج دايما.",
+      "headline": "Registration, pharmacist, doctor",
+      "rehook": "TRUST ASSETS",
+      "kpi_label": "Trust assets",
+      "kpi": "4",
+      "template": "cards",
+      "viz_items": [
+        "Registration, pharmacist, doctor",
+        "Real pack, real size, real label"
+      ],
+      "bubble": "trust assets",
+      "en_words": 37,
+      "ar_words": 34,
+      "ratio": 0.919
+    },
+    {
+      "scene_id": "S03",
+      "voice": "Laomedeia",
+      "english": "Build an education engine: the problem explained simply, the ingredient's role, how to use it correctly, who it fits and who should ask a doctor first. Education pre sells and pre qualifies, so ads meet informed buyers instead of skeptics.",
+      "arabic": "ابني محرك تعليم: المشكلة مشروحة ببساطة ودور المكون وإزاي تستخدمه صح ويناسب مين ومين لازم يسأل طبيب الأول. التعليم بيبيع مسبقا وبيأهل مسبقا فالإعلانات بتقابل مشترين فاهمين بدل مشككين.",
+      "headline": "Problem education, ingredient role",
+      "rehook": "EDUCATE FIRST",
+      "kpi_label": "Content pillars",
+      "kpi": "4",
+      "template": "steps",
+      "viz_items": [
+        "Problem education, ingredient role",
+        "How to use, who it fits"
+      ],
+      "bubble": "educate first",
+      "en_words": 40,
+      "ar_words": 29,
+      "ratio": 0.725
+    },
+    {
+      "scene_id": "S04",
+      "voice": "Charon",
+      "english": "The doctor and pharmacy channel still decides supplement success in many markets: samples, visits, scientific material, availability. Offline trust feeds online demand, because patients search for what their doctor mentioned. Align both channels with one message.",
+      "arabic": "قناة الطبيب والصيدلية لسه بتقرر نجاح المكملات في أسواق كتير: عينات وزيارات ومواد علمية وتوفر. الثقة أوفلاين بتغذي الطلب أونلاين لأن المرضى بيدوروا على اللي طبيبهم ذكره. وحّد القناتين برسالة واحدة.",
+      "headline": "Samples, visits, scientific material",
+      "rehook": "DOCTOR CHANNEL",
+      "kpi_label": "Channels",
+      "kpi": "2",
+      "template": "gauge",
+      "viz_items": [
+        "Samples, visits, scientific material",
+        "Offline trust feeds online demand"
+      ],
+      "bubble": "doctor channel",
+      "en_words": 36,
+      "ar_words": 31,
+      "ratio": 0.861
+    },
+    {
+      "scene_id": "S05",
+      "voice": "Laomedeia",
+      "english": "Local business is a different sport: tight geo radius, call and direction actions, reviews, real photos, opening hours always correct. A clinic, pharmacy, or store wins the map before it wins the feed. Local intent is hot intent.",
+      "arabic": "البيزنس المحلي رياضة مختلفة: نطاق جغرافي ضيق وحركات اتصال واتجاهات وتقييمات وصور حقيقية وساعات عمل صح دايما. عيادة أو صيدلية أو متجر بيكسب الخريطة قبل ما يكسب الخلاصة. النية المحلية نية سخنة.",
+      "headline": "Geo radius, calls, directions",
+      "rehook": "WIN THE MAP",
+      "kpi_label": "Radius",
+      "kpi": "5 km",
+      "template": "vs",
+      "viz_items": [
+        "Geo radius, calls, directions",
+        "Reviews and photos close locally"
+      ],
+      "bubble": "win the map",
+      "en_words": 38,
+      "ar_words": 32,
+      "ratio": 0.842
+    },
+    {
+      "scene_id": "S06",
+      "voice": "Charon",
+      "english": "Click to WhatsApp with a prepared script and fast human replies closes local and pharma inquiries better than forms. Prepare answers for price, usage, delivery, and safety questions. Speed plus accuracy builds the trust that compliance demands.",
+      "arabic": "النقر لواتساب بسكريبت مجهز وردود إنسانية سريعة بيقفل استفسارات محلية وصيدلانية أحسن من النماذج. جهز إجابات لأسئلة السعر والاستخدام والتسليم والسلامة. السرعة زائد الدقة بيبنوا الثقة اللي الامتثال بيطلبها.",
+      "headline": "Click to WhatsApp with script",
+      "rehook": "WHATSAPP FUNNEL",
+      "kpi_label": "Reply time",
+      "kpi": "5 min",
+      "template": "bars",
+      "viz_items": [
+        "Click to WhatsApp with script",
+        "Fast human reply closes"
+      ],
+      "bubble": "WhatsApp funnel",
+      "en_words": 37,
+      "ar_words": 29,
+      "ratio": 0.784
+    },
+    {
+      "scene_id": "S07",
+      "voice": "Laomedeia",
+      "english": "Measure what matters without medical claims: qualified inquiries, repeat orders, pharmacy sell through, doctor reorders. Likes do not restock shelves. The scoreboard is distribution and repeat purchase, tracked honestly month after month.",
+      "arabic": "قيس اللي يهم من غير ادعاءات طبية: استفسارات مؤهلة وطلبات متكررة وبيع الصيدلية الفعلي وإعادة طلب الأطباء. الإعجاب مش بيعيد ملء الرفوف. لوحة النتائج توزيع وشراء متكرر متتبع بصدق شهر بعد شهر.",
+      "headline": "Qualified inquiries, repeat orders",
+      "rehook": "SELL-THROUGH",
+      "kpi_label": "Repeat orders",
+      "kpi": "40%",
+      "template": "ladder",
+      "viz_items": [
+        "Qualified inquiries, repeat orders",
+        "Pharmacy sell-through, not likes"
+      ],
+      "bubble": "sell-through",
+      "en_words": 32,
+      "ar_words": 32,
+      "ratio": 1.0
+    },
+    {
+      "scene_id": "S08",
+      "voice": "Charon",
+      "english": "Checklist: claims reviewed, assets real, education engine running, doctor channel aligned, local presence exact, WhatsApp script ready. Compliant growth is slower to start and much harder to kill. In health, the trusted brand wins the decade.",
+      "arabic": "قائمة: ادعاءات مراجعة وأصول حقيقية ومحرك تعليم شغال وقناة طبيب متوحدة وحضور محلي دقيق وسكريبت واتساب جاهز. النمو الممتثل أبطأ في البداية وأصعب بكتير في القتل. في الصحة البراند الموثوق بيكسب العقد.",
+      "headline": "Claims reviewed, assets real",
+      "rehook": "TRUSTED WINS",
+      "kpi_label": "Checks",
+      "kpi": "6",
+      "template": "checklist",
+      "viz_items": [
+        "Claims reviewed, assets real",
+        "Education, channel, local, WhatsApp"
+      ],
+      "bubble": "trusted wins",
+      "en_words": 36,
+      "ar_words": 32,
+      "ratio": 0.889
+    },
+    {
+      "scene_id": "S09",
+      "voice": "Laomedeia",
+      "english": "Subscribe to the channel and turn on the bell. Next episode: Apps and B2B Applications.",
+      "arabic": "اشتركوا في القناة وفعلوا الجرس. الحلقة الجاية: تطبيقات التطبيقات وبيزنس لبيزنس.",
+      "headline": "اشتركوا في القناة",
+      "rehook": "NEXT: PART 19",
+      "kpi_label": "Subscribe",
+      "kpi": "▶",
+      "template": "cta",
+      "viz_items": [
+        "Subscribe",
+        "Turn on the bell"
+      ],
+      "bubble": "Subscribe!",
+      "en_words": 15,
+      "ar_words": 11,
+      "ratio": 0.733
+    }
+  ]
+}
